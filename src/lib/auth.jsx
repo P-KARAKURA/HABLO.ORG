@@ -1,6 +1,7 @@
 // Sign-in for HABLO: Google, or an account with email and password.
 // Uses Supabase when it is set up (lib/backend.js); otherwise "device mode" keeps accounts on this phone.
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
+import { Capacitor } from '@capacitor/core'
 import { getClient, hasServer } from './backend'
 
 const AuthContext = createContext(null)
@@ -104,6 +105,9 @@ const serverAuth = {
     return { user: fromSupabase(data.user) }
   },
   async signInWithGoogle() {
+    // Google does not allow its sign-in page inside an app's web view. Opening it in the phone's
+    // browser and returning to the app needs a deep link (next step for the team).
+    if (Capacitor.isNativePlatform()) throw new AuthError('Google sign-in is coming soon in the Android app. Please use your email for now, or use HABLO in Chrome.')
     const supabase = await getClient()
     const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: homeUrl() } })
     if (error) throw new AuthError(error.message)

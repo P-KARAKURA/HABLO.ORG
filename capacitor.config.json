@@ -1,0 +1,8 @@
+{
+  "appId": "org.hablo.app",
+  "appName": "HABLO",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#14532d"
+  }
+}

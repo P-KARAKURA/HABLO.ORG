@@ -28,6 +28,40 @@ npm run build    # production build in dist/
 npm run lint
 ```
 
+## The Android app
+
+HABLO is also an Android app, made from this same code with [Capacitor](https://capacitorjs.com). The `android/` folder is the Android project. Microphone permission for the speaking test is already in it.
+
+### Get the APK without installing anything (recommended)
+
+Every push to GitHub builds the APK automatically (`.github/workflows/android-apk.yml`).
+
+1. Push your code to GitHub.
+2. On GitHub, open the repository, then **Actions** > **Android APK** > the latest run (green tick).
+3. Under **Artifacts**, download **hablo-android-apk**. Unzip it to get `app-debug.apk`.
+4. Send `app-debug.apk` to an Android phone (USB cable, Google Drive or WhatsApp) and open it. Allow "install unknown apps" when the phone asks.
+
+This is a test build. For the Play Store the team will later make a signed release build (`./gradlew bundleRelease` with a signing key).
+
+### Build the APK on your own computer (optional)
+
+Needs Android Studio (it brings the Android SDK) and Java 21. Then:
+
+```bash
+npm run android:apk
+# the APK is at android/app/build/outputs/apk/debug/app-debug.apk
+```
+
+After changing the web code, run `npm run android:sync` to copy it into the Android project, or open it in Android Studio with `npx cap open android`.
+
+### Install from the website (PWA)
+
+Once the web app is online (for example on Cloudflare Pages), learners can open it in Chrome and tap **Install app** or **Add to Home screen**. It then opens like an app and keeps working with weak internet.
+
+### Known limit
+
+Google blocks its sign-in page inside apps' built-in browsers. In the Android app, Google sign-in shows "coming soon" for now and learners use email. Fixing it needs a deep link back to the app (next step for Developer C).
+
 ## Two modes: device mode and server mode
 
 **Device mode (default).** With no server keys, everything works on one device: accounts and progress are saved in the browser. Good for building and testing. Google sign-in shows a message that it needs the server.
