@@ -1,8 +1,8 @@
 // Sign-in for HABLO: Google, or an account with email and password.
 // Uses Supabase when it is set up (lib/backend.js); otherwise "device mode" keeps accounts on this phone.
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
-import { Capacitor } from '@capacitor/core'
 import { getClient, hasServer } from './backend'
+import { ANDROID_CALLBACK, DESKTOP_CALLBACK, platform } from './platform'
 
 const AuthContext = createContext(null)
 
@@ -69,6 +69,9 @@ const deviceAuth = {
   onChange() {
     return () => {}
   },
+  listenForAppSignIn() {
+    return () => {}
+  },
 }
 
 // ---------- Supabase ----------
@@ -105,13 +108,49 @@ const serverAuth = {
     return { user: fromSupabase(data.user) }
   },
   async signInWithGoogle() {
-    // Google does not allow its sign-in page inside an app's web view. Opening it in the phone's
-    // browser and returning to the app needs a deep link (next step for the team).
-    if (Capacitor.isNativePlatform() || !window.location.protocol.startsWith('http'))
-      throw new AuthError('Google sign-in is coming soon in the HABLO app. Please use your email for now, or use HABLO in Chrome.')
     const supabase = await getClient()
-    const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: homeUrl() } })
+    if (platform === 'web') {
+      const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: homeUrl() } })
+      if (error) throw new AuthError(error.message)
+      return
+    }
+    // Google does not allow its sign-in page inside an app's own window, so the apps open it in the
+    // phone's or computer's browser. Google then sends the learner back to the app with a code.
+    const redirectTo = platform === 'desktop' ? DESKTOP_CALLBACK : ANDROID_CALLBACK
+    const { data, error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo, skipBrowserRedirect: true } })
     if (error) throw new AuthError(error.message)
+    if (platform === 'desktop') {
+      await window.habloDesktop.openExternal(data.url)
+    } else {
+      const { Browser } = await import('@capacitor/browser')
+      await Browser.open({ url: data.url })
+    }
+  },
+  // The apps receive the code from Google here and turn it into a signed-in session.
+  listenForAppSignIn(onError) {
+    const finish = async (code, error) => {
+      if (error || !code) return onError(error || 'Google sign-in was cancelled.')
+      const supabase = await getClient()
+      const res = await supabase.auth.exchangeCodeForSession(code)
+      if (res.error) onError(res.error.message)
+    }
+    if (platform === 'desktop') {
+      return window.habloDesktop.onAuthCallback(({ code, error }) => finish(code, error))
+    }
+    if (platform === 'android') {
+      let handle
+      import('@capacitor/app').then(({ App }) =>
+        App.addListener('appUrlOpen', async ({ url }) => {
+          if (!url.startsWith(ANDROID_CALLBACK)) return
+          const { Browser } = await import('@capacitor/browser')
+          Browser.close().catch(() => {})
+          const params = new URL(url.replace(ANDROID_CALLBACK, 'https://callback')).searchParams
+          finish(params.get('code'), params.get('error_description') || params.get('error'))
+        }).then((h) => (handle = h)),
+      )
+      return () => handle?.remove()
+    }
+    return () => {}
   },
   async resetPassword(email) {
     const supabase = await getClient()
@@ -152,6 +191,9 @@ const backend = hasServer ? serverAuth : deviceAuth
 
 export function AuthProvider({ children }) {
   const [state, setState] = useState({ status: 'loading', user: null, recovering: false })
+  const [appSignInError, setAppSignInError] = useState(null)
+
+  useEffect(() => backend.listenForAppSignIn(setAppSignInError), [])
 
   useEffect(() => {
     backend.current().then((user) => setState((s) => ({ ...s, status: user ? 'signedIn' : 'signedOut', user })))
@@ -197,6 +239,7 @@ export function AuthProvider({ children }) {
     () => ({
       ...state,
       hasServer,
+      appSignInError,
       signUp,
       signIn,
       signOut,
@@ -205,7 +248,7 @@ export function AuthProvider({ children }) {
       signInWithGoogle: backend.signInWithGoogle,
       resetPassword: backend.resetPassword,
     }),
-    [state, signUp, signIn, signOut, updateProfile, updatePassword],
+    [state, appSignInError, signUp, signIn, signOut, updateProfile, updatePassword],
   )
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
 }

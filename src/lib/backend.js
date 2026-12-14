@@ -12,7 +12,7 @@ export const hasServer = Boolean(url && anonKey)
 let clientPromise = null
 export function getClient() {
   if (!hasServer) return Promise.resolve(null)
-  clientPromise ??= import('@supabase/supabase-js').then(({ createClient }) => createClient(url, anonKey))
+  clientPromise ??= import('@supabase/supabase-js').then(({ createClient }) => createClient(url, anonKey, { auth: { flowType: 'pkce' } }))
   return clientPromise
 }
 

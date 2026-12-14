@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useAuth } from '../lib/auth'
-import { Spinner } from '../components/ui'
+import { Alert, Spinner } from '../components/ui'
+import { platform } from '../lib/platform'
 
 function GoogleMark() {
   return (
@@ -14,22 +15,26 @@ function GoogleMark() {
 }
 
 export default function GoogleButton({ onError }) {
-  const { signInWithGoogle } = useAuth()
+  const { signInWithGoogle, appSignInError } = useAuth()
   const [busy, setBusy] = useState(false)
   const click = async () => {
     setBusy(true)
     onError?.(null)
     try {
-      await signInWithGoogle() // leaves the page and comes back signed in
+      await signInWithGoogle() // the website leaves the page and comes back signed in
+      if (platform !== 'web') setBusy(false) // the apps open the browser and wait for Google
     } catch (e) {
       onError?.(e.message)
       setBusy(false)
     }
   }
   return (
-    <button onClick={click} disabled={busy} className="flex min-h-12 w-full items-center justify-center gap-3 rounded-xl border border-slate-300 bg-white px-5 font-semibold text-slate-800 active:bg-slate-50">
-      {busy ? <Spinner /> : <GoogleMark />}
-      Continue with Google
-    </button>
+    <>
+      {appSignInError && <Alert>{appSignInError}</Alert>}
+      <button onClick={click} disabled={busy} className="flex min-h-12 w-full items-center justify-center gap-3 rounded-xl border border-slate-300 bg-white px-5 font-semibold text-slate-800 active:bg-slate-50">
+        {busy ? <Spinner /> : <GoogleMark />}
+        Continue with Google
+      </button>
+    </>
   )
 }

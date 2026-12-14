@@ -34,6 +34,7 @@ The same app runs as a desktop program with [Electron](https://www.electronjs.or
 
 ```bash
 npm run desktop          # open HABLO in its own window (for testing)
+npm run desktop:dir      # build the app folder release/linux-unpacked (no installing needed)
 npm run desktop:linux    # build release/hablo_<version>_amd64.deb and an AppImage
 sudo apt install ./release/hablo_0.1.0_amd64.deb   # install on Ubuntu; HABLO appears in the app menu
 ```
@@ -70,10 +71,6 @@ After changing the web code, run `npm run android:sync` to copy it into the Andr
 
 Once the web app is online (for example on Cloudflare Pages), learners can open it in Chrome and tap **Install app** or **Add to Home screen**. It then opens like an app and keeps working with weak internet.
 
-### Known limit
-
-Google blocks its sign-in page inside apps' built-in browsers. In the Android app, Google sign-in shows "coming soon" for now and learners use email. Fixing it needs a deep link back to the app (next step for Developer C).
-
 ## Two modes: device mode and server mode
 
 **Device mode (default).** With no server keys, everything works on one device: accounts and progress are saved in the browser. Good for building and testing. Google sign-in shows a message that it needs the server.
@@ -82,9 +79,10 @@ Google blocks its sign-in page inside apps' built-in browsers. In the Android ap
 
 ### Turning on server mode
 
+Full step-by-step guide: see the "Connect Supabase" message in the HABLO project. In short:
+
 1. Create a free project at [supabase.com](https://supabase.com).
-2. In **Project Settings > API**, copy the Project URL and the `anon` public key. Copy `.env.example` to `.env.local` and paste them in. Never commit `.env.local`.
-3. In **SQL Editor**, run this once to create the progress table:
+2. In **SQL Editor**, run this once to create the progress table:
 
    ```sql
    create table public.progress (
@@ -101,9 +99,20 @@ Google blocks its sign-in page inside apps' built-in browsers. In the Android ap
      for update using (auth.uid() = user_id);
    ```
 
-4. **Google sign-in.** In Google Cloud Console, create an OAuth client (type: Web application) and add the redirect URL that Supabase shows in **Authentication > Providers > Google**. Paste the client ID and secret into that Supabase page and turn Google on.
-5. In **Authentication > URL Configuration**, set the Site URL to where the app runs (for example `http://localhost:5173` while testing, then the real address) and add it under Redirect URLs.
-6. Restart `npm run dev`. The "Device mode" notes disappear when the keys are set.
+3. **Authentication > Sign In / Providers > Email**: turn off "Confirm email" (the apps cannot open confirmation links yet).
+4. **Authentication > URL Configuration**: Site URL `http://localhost:5173`. Redirect URLs, one per line:
+   - `http://localhost:5173/**` (website while developing; add the real website address later)
+   - `http://127.0.0.1:47321/**` (desktop app)
+   - `org.hablo.app://auth-callback` (Android app)
+5. **Google**: in Google Cloud Console make an OAuth client (Web application) whose redirect URI is the Callback URL shown on Supabase's Google provider page. Paste its Client ID and secret into **Authentication > Sign In / Providers > Google** and turn it on.
+6. Copy the Project URL and the anon (publishable) key into `.env.local` (copy `.env.example`). Never commit `.env.local`.
+7. For the Android APK built on GitHub, add the same two values as repository secrets named `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (Settings > Secrets and variables > Actions).
+
+How Google sign-in works in each version:
+
+- **Website**: the page goes to Google and comes back.
+- **Desktop app**: the app serves itself at `http://127.0.0.1:47321`, opens Google in the computer's browser, and Google sends the browser back to `/auth/callback` on that address, which hands the code to the app.
+- **Android app**: opens Google in the phone's browser; Google sends it back to `org.hablo.app://auth-callback`, which opens the app.
 
 The Supabase library is only downloaded when the keys are set, so device mode stays small.
 
