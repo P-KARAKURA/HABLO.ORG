@@ -8,7 +8,7 @@ const inputClass = 'min-h-11 rounded-lg border border-slate-300 bg-white px-2 te
 function isCorrect(kind, item, answer) {
   if (kind === 'fill') return item.blanks.every((accepted, b) => matches(answer?.[b], accepted))
   if (kind === 'choose') return answer === item.answer
-  if (kind === 'correct') return matches(answer, item.answers)
+  if (kind === 'correct' || kind === 'rewrite') return matches(answer, item.answers)
   return false
 }
 
@@ -66,11 +66,11 @@ function ChooseItem({ item, order, value, onChange, disabled }) {
   )
 }
 
-function CorrectItem({ item, value = '', onChange, disabled }) {
+function CorrectItem({ item, value = '', onChange, disabled, strike }) {
   return (
     <div className="space-y-2">
-      <p className="text-slate-700 line-through decoration-gold-500">{item.prompt}</p>
-      <input className={`${inputClass} w-full`} value={value} disabled={disabled} autoComplete="off" placeholder="Write the correct sentence" onChange={(e) => onChange(e.target.value)} />
+      <p className={strike ? 'text-slate-700 line-through decoration-gold-500' : 'font-semibold'}>{item.prompt}</p>
+      <input className={`${inputClass} w-full`} value={value} disabled={disabled} autoComplete="off" placeholder={strike ? 'Write the correct sentence' : 'Write the question'} onChange={(e) => onChange(e.target.value)} />
     </div>
   )
 }
@@ -119,7 +119,8 @@ export default function Practice({ lesson, done, complete, next }) {
                   <span className="text-xs font-semibold text-slate-500">Question {i + 1}</span>
                   {ex.kind === 'fill' && <FillItem {...props} />}
                   {ex.kind === 'choose' && <ChooseItem {...props} order={orders[key]} />}
-                  {ex.kind === 'correct' && <CorrectItem {...props} />}
+                  {ex.kind === 'correct' && <CorrectItem {...props} strike />}
+                  {ex.kind === 'rewrite' && <CorrectItem {...props} />}
                   {checked && !ok && <p className="mt-1 text-sm text-gold-700">Answer: {rightAnswer(ex.kind, item)}</p>}
                 </li>
               )

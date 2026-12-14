@@ -26,7 +26,7 @@ export default function Quiz({ lesson, done, complete, next }) {
 
   return (
     <div className="space-y-4">
-      <StepTitle hint={`${total} questions about the story. You need ${PASS_PERCENT}% to continue.`}>Quiz</StepTitle>
+      <StepTitle hint={`${total} questions${lesson.quizTitle ? '' : ' about the story'}. You need ${PASS_PERCENT}% to pass.`}>{lesson.quizTitle ?? 'Quiz'}</StepTitle>
       {checked && <ScoreBanner correct={correct} total={total} pass={pass} />}
 
       {lesson.quiz.map((q, i) => (

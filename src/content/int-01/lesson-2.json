@@ -1,0 +1,676 @@
+{
+  "id": "int-01-l2",
+  "course": "int-01",
+  "number": 2,
+  "title": "The Weaverbird and the Monkey",
+  "summary": "Questions in the simple present, might, may, will, would and could, and possessive and reflexive pronouns.",
+  "moral": "Prepare today for tomorrow.",
+  "warmup": [
+    "What do you do every day to prepare for your future?",
+    "Do you usually finish your work early or at the last minute?"
+  ],
+  "story": {
+    "title": "The Weaverbird and the Monkey",
+    "paragraphs": [
+      "Mutesi is a small weaverbird. She lives in a tall tree near a village. Every day in the dry season, she flies to the field, picks long pieces of grass and weaves them into a nest. Nobody helps her. She does everything herself. Her nest is small, but it is strong.",
+      "A monkey called Bisi lives in the same tree. He doesn't work much. He plays, he eats bananas and he sleeps in the sun. Every afternoon, he watches Mutesi and laughs.",
+      "\"Why do you work so hard?\" he asks. \"The sky is blue. It might not rain for many weeks.\"",
+      "\"It may rain soon,\" says Mutesi. \"The rainy season always comes. I want a dry home, so I build it myself.\"",
+      "\"I don't need a nest,\" says Bisi. \"I will build mine later. Maybe I won't need one at all.\"",
+      "One afternoon, dark clouds cover the sky. The wind blows hard and the rain begins. Mutesi flies into her nest. It is warm and dry inside.",
+      "Bisi sits on a branch. He is wet and cold, and he shakes. \"Mutesi,\" he calls, \"would you let me come into your nest? Could I stay with you tonight?\"",
+      "\"I'm sorry, Bisi,\" she says. \"This nest is mine, and it is very small. You are too big for it. But I will help you tomorrow. I can show you how to make a shelter of big leaves.\"",
+      "The next morning, the sun shines. Mutesi and Bisi work together, and Bisi learns quickly. By evening, he has a shelter of his own.",
+      "\"Is that shelter yours now?\" Mutesi asks.",
+      "\"Yes, it's mine!\" says Bisi. \"I am proud of myself. Next dry season, I will start early.\""
+    ],
+    "moral": "Prepare yourself today for tomorrow. Do your work before you need it."
+  },
+  "vocabulary": [
+    {
+      "word": "weave",
+      "type": "v",
+      "meaning": "to make something by crossing long pieces over and under each other",
+      "example": "...weaves them into a nest."
+    },
+    {
+      "word": "nest",
+      "type": "n",
+      "meaning": "a home that a bird builds",
+      "example": "Her nest is small, but it is strong."
+    },
+    {
+      "word": "dry season",
+      "type": "n",
+      "meaning": "the months with little or no rain",
+      "example": "Every day in the dry season..."
+    },
+    {
+      "word": "rainy season",
+      "type": "n",
+      "meaning": "the months with a lot of rain",
+      "example": "The rainy season always comes."
+    },
+    {
+      "word": "field",
+      "type": "n",
+      "meaning": "an open area of land with grass or crops",
+      "example": "...she flies to the field."
+    },
+    {
+      "word": "branch",
+      "type": "n",
+      "meaning": "the arm of a tree",
+      "example": "Bisi sits on a branch."
+    },
+    {
+      "word": "shake",
+      "type": "v",
+      "meaning": "to move quickly from side to side, for example because you are cold",
+      "example": "He is wet and cold, and he shakes."
+    },
+    {
+      "word": "shelter",
+      "type": "n",
+      "meaning": "a place that protects you from rain, wind or danger",
+      "example": "...a shelter of big leaves."
+    },
+    {
+      "word": "prepare",
+      "type": "v",
+      "meaning": "to get ready for something",
+      "example": "Prepare yourself today for tomorrow."
+    },
+    {
+      "word": "proud",
+      "type": "adj",
+      "meaning": "happy about something good you did",
+      "example": "I am proud of myself."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Simple present: questions and short answers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Lesson 1 showed habits and facts. Lesson 2 adds questions, the main way we talk with other people about routines."
+        },
+        {
+          "type": "p",
+          "text": "Yes / no questions: Do / Does + subject + base verb."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Question",
+            "Short answer"
+          ],
+          "rows": [
+            [
+              "Does Mutesi work hard?",
+              "Yes, she does."
+            ],
+            [
+              "Does Bisi work hard?",
+              "No, he doesn't."
+            ],
+            [
+              "Do the animals live in the same tree?",
+              "Yes, they do."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Wh- questions: question word + do / does + subject + base verb."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"Why do you work so hard?\"",
+            "\"Where does Mutesi live?\" (She lives in a tall tree.)",
+            "\"What does Bisi eat?\" (He eats bananas.)"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Questions with be do not use do / does: \"Is that shelter yours now?\" \"Are you cold?\""
+        },
+        {
+          "type": "p",
+          "text": "Frequency words go before the main verb but after be: \"The rainy season always comes.\" \"Bisi is often lazy.\""
+        }
+      ]
+    },
+    {
+      "title": "Modal verbs: might, may, will, would, could",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These modals help us talk about the future, about how sure we are, and about asking politely."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Modal",
+            "Meaning",
+            "From the story"
+          ],
+          "rows": [
+            [
+              "might / may",
+              "possibility (maybe yes, maybe no)",
+              "\"It might not rain for many weeks.\" · \"It may rain soon.\""
+            ],
+            [
+              "will",
+              "prediction or decision about the future",
+              "\"Next dry season, I will start early.\""
+            ],
+            [
+              "will",
+              "a promise or an offer",
+              "\"I will help you tomorrow.\""
+            ],
+            [
+              "won't (will not)",
+              "negative prediction",
+              "\"Maybe I won't need one at all.\""
+            ],
+            [
+              "would",
+              "a very polite request",
+              "\"Would you let me come into your nest?\""
+            ],
+            [
+              "could",
+              "a polite request for permission",
+              "\"Could I stay with you tonight?\""
+            ],
+            [
+              "can",
+              "ability (from Lesson 1)",
+              "\"I can show you how to make a shelter.\""
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "How sure are you?"
+        },
+        {
+          "type": "table",
+          "head": [
+            "How sure",
+            "Example"
+          ],
+          "rows": [
+            [
+              "100% sure",
+              "It will rain."
+            ],
+            [
+              "About 50%",
+              "It may rain."
+            ],
+            [
+              "Less than 50%",
+              "It might rain."
+            ],
+            [
+              "100% sure it won't",
+              "It won't rain."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The three rules from Lesson 1 still apply: modal + base verb, no to, and no -s (\"She will help\", not will helps)."
+        }
+      ]
+    },
+    {
+      "title": "Possessive pronouns and reflexive pronouns",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A possessive pronoun stands alone and replaces possessive adjective + noun. A reflexive pronoun shows that the subject does the action to itself, or does it with no help."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Subject",
+            "Possessive adjective",
+            "Possessive pronoun",
+            "Reflexive pronoun"
+          ],
+          "rows": [
+            [
+              "I",
+              "my",
+              "mine",
+              "myself"
+            ],
+            [
+              "you",
+              "your",
+              "yours",
+              "yourself / yourselves"
+            ],
+            [
+              "he",
+              "his",
+              "his",
+              "himself"
+            ],
+            [
+              "she",
+              "her",
+              "hers",
+              "herself"
+            ],
+            [
+              "it",
+              "its",
+              "(not used)",
+              "itself"
+            ],
+            [
+              "we",
+              "our",
+              "ours",
+              "ourselves"
+            ],
+            [
+              "they",
+              "their",
+              "theirs",
+              "themselves"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "Possessive pronoun: \"This nest is mine.\" (= my nest) \"Is that shelter yours?\" (= your shelter) \"I will build mine later.\" (= my nest)",
+            "Reflexive, action to yourself: \"I am proud of myself.\" \"Prepare yourself today.\"",
+            "Reflexive, with no help: \"She does everything herself.\" \"I build it myself.\""
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Possessive pronouns never take an apostrophe: yours, hers, ours, theirs (not your's, her's). Say himself and themselves, not hisself or theirselves."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Questions",
+      "instructions": "Make a question in the simple present. Use the words given.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Mutesi / live / in a tall tree?",
+          "answers": [
+            "Does Mutesi live in a tall tree?"
+          ]
+        },
+        {
+          "prompt": "Bisi / work / hard?",
+          "answers": [
+            "Does Bisi work hard?"
+          ]
+        },
+        {
+          "prompt": "What / Bisi / eat?",
+          "answers": [
+            "What does Bisi eat?"
+          ]
+        },
+        {
+          "prompt": "Where / Mutesi / get / the grass?",
+          "answers": [
+            "Where does Mutesi get the grass?"
+          ]
+        },
+        {
+          "prompt": "you / finish / your homework early?",
+          "answers": [
+            "Do you finish your homework early?"
+          ]
+        },
+        {
+          "prompt": "Why / the monkey / laugh?",
+          "answers": [
+            "Why does the monkey laugh?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Modals",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Look at those dark clouds. It ___ rain soon, I'm sure.",
+          "options": [
+            "will",
+            "would"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I'm not sure, but I ___ visit my uncle on Sunday.",
+          "options": [
+            "might",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ you like some tea?\" \"Yes, please.\"",
+          "options": [
+            "Would",
+            "Will"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ I use your phone, please?\"",
+          "options": [
+            "Could",
+            "Might"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don't worry. I ___ help you with your project. I promise.",
+          "options": [
+            "will",
+            "may not"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Bisi ___ need a nest, he thinks.",
+          "options": [
+            "won't",
+            "can't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Take an umbrella. It ___ rain this afternoon.",
+          "options": [
+            "may",
+            "will not"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ you speak more slowly, please?\"",
+          "options": [
+            "Could",
+            "Must"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Possessive pronouns",
+      "instructions": "Replace the words in brackets with one word.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "This book is ___. (my book)",
+          "blanks": [
+            [
+              "mine"
+            ]
+          ]
+        },
+        {
+          "prompt": "Is this bag ___? (your bag)",
+          "blanks": [
+            [
+              "yours"
+            ]
+          ]
+        },
+        {
+          "prompt": "The nest is ___. (Mutesi's nest)",
+          "blanks": [
+            [
+              "hers"
+            ]
+          ]
+        },
+        {
+          "prompt": "The shelter is ___. (Bisi's shelter)",
+          "blanks": [
+            [
+              "his"
+            ]
+          ]
+        },
+        {
+          "prompt": "That house is ___. (our house)",
+          "blanks": [
+            [
+              "ours"
+            ]
+          ]
+        },
+        {
+          "prompt": "Those bananas are ___. (the monkeys' bananas)",
+          "blanks": [
+            [
+              "theirs"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Reflexive pronouns",
+      "instructions": "Complete the sentences.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Mutesi builds her nest ___.",
+          "blanks": [
+            [
+              "herself"
+            ]
+          ]
+        },
+        {
+          "prompt": "Bisi is proud of ___.",
+          "blanks": [
+            [
+              "himself"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Children, please help ___ to some water.\"",
+          "blanks": [
+            [
+              "yourselves"
+            ]
+          ]
+        },
+        {
+          "prompt": "I teach ___ English with HABLO.",
+          "blanks": [
+            [
+              "myself"
+            ]
+          ]
+        },
+        {
+          "prompt": "The animals prepare ___ for the rainy season.",
+          "blanks": [
+            [
+              "themselves"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Be careful! You might hurt ___.\"",
+          "blanks": [
+            [
+              "yourself",
+              "yourselves"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What kind of animal is Mutesi?",
+      "options": [
+        "A monkey",
+        "A weaverbird",
+        "A deer"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does Mutesi make her nest from?",
+      "options": [
+        "Long pieces of grass",
+        "Big leaves",
+        "Small stones"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who helps Mutesi build her nest?",
+      "options": [
+        "Bisi",
+        "Her family",
+        "Nobody, she does it herself"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What does Bisi do every afternoon?",
+      "options": [
+        "He builds a shelter",
+        "He watches Mutesi and laughs",
+        "He flies to the field"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does Bisi say about the rain?",
+      "options": [
+        "It might not rain for many weeks",
+        "It will rain today",
+        "He loves the rain"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "When does Bisi want to build a home?",
+      "options": [
+        "Today",
+        "Later",
+        "Never"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What happens one afternoon?",
+      "options": [
+        "The sun shines",
+        "Dark clouds come and the rain begins",
+        "Mutesi leaves the tree"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why can't Bisi stay in the nest?",
+      "options": [
+        "Mutesi is angry",
+        "The nest is too small for him",
+        "The nest is wet"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does Mutesi offer to do?",
+      "options": [
+        "Give him her nest",
+        "Show him how to make a shelter",
+        "Find him bananas"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does Bisi promise at the end?",
+      "options": [
+        "To start early next dry season",
+        "To leave the tree",
+        "To build a nest for Mutesi"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the story of Mutesi and Bisi in your own words. Then say: what will you do this week to prepare for your future?",
+    "mustUse": [
+      "at least one simple present question or short answer",
+      "at least three different modals (one of might / may, one of will / won't, one of would / could)",
+      "at least one possessive pronoun and one reflexive pronoun"
+    ],
+    "modelAnswer": "Mutesi is a weaverbird. Every day in the dry season, she builds her nest herself. Bisi the monkey doesn't work. He laughs and says it might not rain, so he will build his home later. Then the rain comes. Bisi asks, could I stay in your nest? But the nest is hers and it is too small. The next day, she helps him, and he builds a shelter of his own. What do I learn from this story? I learn that I should prepare early. This week, I will study English every evening, and I might join a speaking club. I want to be proud of myself.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  }
+}

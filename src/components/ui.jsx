@@ -45,3 +45,33 @@ export function ScoreBanner({ correct, total, pass }) {
     </div>
   )
 }
+
+export function TextField({ label, error, className = '', ...props }) {
+  return (
+    <label className={`block ${className}`}>
+      <span className="mb-1 block text-sm font-semibold text-forest-900">{label}</span>
+      <input
+        className={`min-h-12 w-full rounded-xl border bg-white px-3 text-base focus:border-forest-500 focus:outline-none ${error ? 'border-gold-500' : 'border-slate-300'}`}
+        {...props}
+      />
+      {error && <span className="mt-1 block text-sm text-gold-700">{error}</span>}
+    </label>
+  )
+}
+
+export function Alert({ tone = 'warn', children }) {
+  const styles = { warn: 'bg-gold-100 text-gold-700', ok: 'bg-forest-100 text-forest-900', info: 'bg-white text-slate-700 border border-forest-100' }
+  return <div className={`rounded-xl p-3 text-sm ${styles[tone]}`} role={tone === 'warn' ? 'alert' : 'status'}>{children}</div>
+}
+
+export function Logo({ className = 'text-3xl' }) {
+  return (
+    <span className={`font-black tracking-wide ${className}`}>
+      HAB<span className="text-gold-500">LO</span>
+    </span>
+  )
+}
+
+export function Spinner() {
+  return <span className="inline-block size-5 animate-spin rounded-full border-2 border-current border-t-transparent align-middle" aria-hidden="true" />
+}

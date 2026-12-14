@@ -1,0 +1,268 @@
+{
+  "id": "int-01-final",
+  "course": "int-01",
+  "number": 3,
+  "kind": "final",
+  "title": "Course review and final test",
+  "summary": "A short review, then 20 written questions (75% to pass) and a 45-second speaking task (12 out of 20 to pass).",
+  "steps": [
+    {
+      "id": "review",
+      "label": "Review"
+    },
+    {
+      "id": "quiz",
+      "label": "Written test"
+    },
+    {
+      "id": "speaking",
+      "label": "Speaking"
+    }
+  ],
+  "review": {
+    "instructions": "Read this short paragraph. Find 5 simple present verbs, 5 modal verbs and 5 pronouns. Then check your answers.",
+    "text": "Every evening, Kalisa visits the tall tree. She likes Mutesi, and Mutesi likes her. \"Can you teach me to weave?\" Kalisa asks. \"I might try it myself.\" Mutesi laughs. \"You don't have a beak! But you could help me. You may carry the grass, and I will weave it.\" Kalisa says, \"We should work together more often. Your nest is yours, but this friendship is ours.\"",
+    "answers": [
+      {
+        "label": "Simple present (any 5)",
+        "text": "visits, likes, asks, laughs, don't have, says, is"
+      },
+      {
+        "label": "Modals (any 5)",
+        "text": "can, might, could, may, will, should"
+      },
+      {
+        "label": "Pronouns (any 5)",
+        "text": "she, her, me, I, myself, you, it, we, yours, ours (your is a possessive adjective)"
+      }
+    ]
+  },
+  "quizTitle": "Final written test",
+  "quiz": [
+    {
+      "q": "My brother ___ football every Saturday.",
+      "options": [
+        "play",
+        "plays",
+        "playing"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Kalisa ___ alone in the forest.",
+      "options": [
+        "doesn't walk",
+        "don't walk",
+        "doesn't walks"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "___ the weaverbird build her nest herself?",
+      "options": [
+        "Do",
+        "Is",
+        "Does"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "\"Do you like fables?\" \"Yes, I ___.\"",
+      "options": [
+        "like",
+        "do",
+        "am"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "The sun ___ in the east.",
+      "options": [
+        "rise",
+        "rises",
+        "is rise"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "You ___ wear a seatbelt in the car. It's the law.",
+      "options": [
+        "must",
+        "might",
+        "could"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "\"___ you pass me the salt, please?\"",
+      "options": [
+        "Must",
+        "Could",
+        "Should"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "I'm not sure. I ___ go to the party.",
+      "options": [
+        "might",
+        "must",
+        "will"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "You have a cough. You ___ see a doctor.",
+      "options": [
+        "should",
+        "may",
+        "would"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "My grandmother is 80, but she ___ still walk 5 km.",
+      "options": [
+        "must",
+        "can",
+        "should"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "\"___ I come in?\" \"Yes, please come in.\"",
+      "options": [
+        "Must",
+        "May",
+        "Will"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Don't worry, I ___ call you tomorrow. I promise.",
+      "options": [
+        "might",
+        "will",
+        "could"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Which sentence is correct?",
+      "options": [
+        "She can sings.",
+        "She cans sing.",
+        "She can sing."
+      ],
+      "answer": 2
+    },
+    {
+      "q": "___ is my best friend.",
+      "options": [
+        "Her",
+        "She",
+        "Hers"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "The teacher gives ___ a lot of homework.",
+      "options": [
+        "we",
+        "our",
+        "us"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "The deer and ___ mother walk to the river.",
+      "options": [
+        "her",
+        "she",
+        "hers"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "That phone isn't mine. Is it ___?",
+      "options": [
+        "your",
+        "yours",
+        "you"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "The children made the cake ___.",
+      "options": [
+        "themselves",
+        "theirselves",
+        "them"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "The dog wants ___ food.",
+      "options": [
+        "it's",
+        "its",
+        "it"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "I am proud of ___.",
+      "options": [
+        "me",
+        "mine",
+        "myself"
+      ],
+      "answer": 2
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Choose one of the two fables, Kalisa the deer or Mutesi the weaverbird. Which one teaches the most important lesson for young people in Rwanda today? Say why, and give one example from your own life.",
+    "mustUse": [
+      "the simple present",
+      "at least three different modals",
+      "at least four pronouns of two or more kinds"
+    ],
+    "modelAnswer": "I choose the story of Mutesi. She works every day in the dry season, and she builds her nest herself. Bisi laughs at her, but when the rain comes, he has no home. I think this lesson is very important for young people. We must prepare for our future now, not later. For example, I want to get a good job, so I study English every day. Some days I feel tired and I might want to stop, but I know I will be proud of myself one day. My future is mine, so I should work for it.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  }
+}

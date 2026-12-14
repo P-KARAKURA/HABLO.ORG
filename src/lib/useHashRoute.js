@@ -1,13 +1,10 @@
-// Tiny router: #/ is home, #/lesson/<lessonId>/<stepNumber> is a lesson step.
+// Tiny router using the part of the address after #, e.g. #/courses or #/lesson/int-01-l1/3.
 // Hash routes work on any static host with no server setup.
 import { useEffect, useState } from 'react'
 
 function parse() {
-  const parts = window.location.hash.replace(/^#\/?/, '').split('/').filter(Boolean)
-  if (parts[0] === 'lesson' && parts[1]) {
-    return { page: 'lesson', lessonId: parts[1], step: Math.max(1, Number(parts[2]) || 1) }
-  }
-  return { page: 'home' }
+  const [page = 'home', ...params] = window.location.hash.replace(/^#\/?/, '').split('/').filter(Boolean)
+  return { page, params }
 }
 
 export function useHashRoute() {

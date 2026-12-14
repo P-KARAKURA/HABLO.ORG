@@ -100,7 +100,7 @@ function SelfCheck({ rubric, passMark, onSubmit }) {
   )
 }
 
-export default function Speaking({ lesson, done, score, complete, next }) {
+export default function Speaking({ lesson, done, score, complete, next, last }) {
   const { speaking } = lesson
   const rec = useRecorder(speaking.seconds)
   const [selfScore, setSelfScore] = useState(score?.selfScore ?? null)
@@ -163,9 +163,9 @@ export default function Speaking({ lesson, done, score, complete, next }) {
           ) : (
             <>
               <p className="rounded-xl bg-forest-100 p-3 text-forest-900">
-                Your score: <span className="font-bold">{selfScore} / 20</span>. Well done! You finished this lesson.
+                Your score: <span className="font-bold">{selfScore} / 20</span>. Well done! You finished {lesson.kind === 'final' ? 'the course' : 'this lesson'}.
               </p>
-              <Button className="w-full" onClick={next}>Back to my lessons</Button>
+              <Button className="w-full" onClick={next}>{last ? 'Back to the course' : 'Continue'}</Button>
             </>
           )}
         </>
