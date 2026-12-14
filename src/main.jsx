@@ -11,7 +11,7 @@ createRoot(document.getElementById('root')).render(
 )
 
 // On the website, install the offline helper (service worker) so HABLO can be added to the home screen
-// and keeps working with weak internet. The Android app already has its files on the phone.
-if (!Capacitor.isNativePlatform() && import.meta.env.PROD) {
+// and keeps working with weak internet. The Android and desktop apps already have their files on the device.
+if (!Capacitor.isNativePlatform() && window.location.protocol.startsWith('http') && import.meta.env.PROD) {
   import('virtual:pwa-register').then(({ registerSW }) => registerSW({ immediate: true }))
 }

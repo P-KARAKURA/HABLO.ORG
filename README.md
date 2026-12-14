@@ -28,6 +28,18 @@ npm run build    # production build in dist/
 npm run lint
 ```
 
+## The desktop app (Ubuntu, Windows, Mac)
+
+The same app runs as a desktop program with [Electron](https://www.electronjs.org) (`electron/main.cjs`).
+
+```bash
+npm run desktop          # open HABLO in its own window (for testing)
+npm run desktop:linux    # build release/hablo_<version>_amd64.deb and an AppImage
+sudo apt install ./release/hablo_0.1.0_amd64.deb   # install on Ubuntu; HABLO appears in the app menu
+```
+
+For Windows, run `npx electron-builder --win` on a Windows computer.
+
 ## The Android app
 
 HABLO is also an Android app, made from this same code with [Capacitor](https://capacitorjs.com). The `android/` folder is the Android project. Microphone permission for the speaking test is already in it.

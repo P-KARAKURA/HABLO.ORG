@@ -107,7 +107,8 @@ const serverAuth = {
   async signInWithGoogle() {
     // Google does not allow its sign-in page inside an app's web view. Opening it in the phone's
     // browser and returning to the app needs a deep link (next step for the team).
-    if (Capacitor.isNativePlatform()) throw new AuthError('Google sign-in is coming soon in the Android app. Please use your email for now, or use HABLO in Chrome.')
+    if (Capacitor.isNativePlatform() || !window.location.protocol.startsWith('http'))
+      throw new AuthError('Google sign-in is coming soon in the HABLO app. Please use your email for now, or use HABLO in Chrome.')
     const supabase = await getClient()
     const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: homeUrl() } })
     if (error) throw new AuthError(error.message)

@@ -9,7 +9,9 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "android:sync": "npm run build && npx cap sync android",
-    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug"
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleDebug",
+    "desktop": "npm run build && electron .",
+    "desktop:linux": "npm run build && electron-builder --linux AppImage deb"
   },
   "dependencies": {
     "@capacitor/android": "^8.7.1",
@@ -24,9 +26,45 @@
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.3.0",
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
     "oxlint": "^1.94.0",
     "tailwindcss": "^4.3.5",
     "vite": "^8.4.0",
     "vite-plugin-pwa": "^2.0.0"
+  },
+  "main": "electron/main.cjs",
+  "description": "HABLO: Learn. Progress. Succeed. English through HABLO fables.",
+  "author": "HABLO",
+  "build": {
+    "appId": "org.hablo.app",
+    "productName": "HABLO",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "build/icon.png",
+      "!node_modules/**/*"
+    ],
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "category": "Education",
+      "icon": "build/icon.png",
+      "maintainer": "HABLO <hello@hablo.org>",
+      "synopsis": "Learn English through HABLO fables"
+    },
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    },
+    "mac": {
+      "category": "public.app-category.education",
+      "icon": "build/icon.png"
+    }
   }
 }
