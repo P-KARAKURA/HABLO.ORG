@@ -1,0 +1,186 @@
+{
+  "id": "int-01-l1",
+  "course": "int-01",
+  "number": 1,
+  "title": "The Deer and the Tiger",
+  "summary": "Simple present for habits and facts, five modal verbs (can, could, must, should, may), and subject pronouns, object pronouns and possessive adjectives.",
+  "moral": "Be kind, but be wise.",
+  "warmup": [
+    "Who gives you good advice? Do you always listen to it?",
+    "Is it always good to help a stranger? Why or why not?"
+  ],
+  "story": {
+    "title": "The Deer and the Tiger",
+    "paragraphs": [
+      "Kalisa is a young deer. She lives near a big forest with her mother and the other deer of the herd. Every morning, they walk to the river together. They drink the cool water and they eat the green grass by the river.",
+      "Kalisa's mother always says, \"You must stay with the herd. You should never walk alone in the forest. A tiger lives there.\"",
+      "Kalisa loves her mother, but she does not always listen to her. She can run very fast, and she thinks, \"No animal can catch me.\"",
+      "One morning, Kalisa hears a sad voice in the trees. \"Help me, please! Can you help me?\" She looks, and she sees a tiger. He lies on the ground. His eyes are tired and his voice is weak.",
+      "\"I am old and sick,\" the tiger says. \"I cannot hunt anymore. Could you bring me some water? Then you may drink from my part of the river.\"",
+      "Kalisa feels sorry for him. She wants to help. But she remembers her mother's words. \"I can bring you water,\" she says, \"but I must not come close to you. My mother says I should stay far from tigers.\"",
+      "\"Your mother is wrong,\" says the tiger. \"Look at me. I am weak. I can't hurt you. Come closer. We can be friends.\"",
+      "Kalisa takes one step. Then she sees his claws. They are long and sharp, and they move slowly in the grass. Suddenly the tiger jumps! But Kalisa is fast. She runs and runs, and the tiger cannot catch her.",
+      "That evening, Kalisa tells her mother everything. Her mother holds her close. \"You have a kind heart,\" she says. \"Kindness is good. But you must also be wise. We should help others, but we should always use our eyes and our heads.\"",
+      "Now Kalisa still runs fast. But she listens, too."
+    ],
+    "moral": "Be kind, but be wise. Good advice can save your life."
+  },
+  "vocabulary": [
+    { "word": "herd", "type": "n", "meaning": "a big group of animals that live together", "example": "...the other deer of the herd." },
+    { "word": "forest", "type": "n", "meaning": "a large area with many trees", "example": "You should never walk alone in the forest." },
+    { "word": "hunt", "type": "v", "meaning": "to chase and catch animals for food", "example": "I cannot hunt anymore." },
+    { "word": "weak", "type": "adj", "meaning": "not strong", "example": "His voice is weak." },
+    { "word": "stranger", "type": "n", "meaning": "a person or animal you do not know", "example": "Is it always good to help a stranger?" },
+    { "word": "feel sorry for", "type": "v", "meaning": "to feel sad for someone who has a problem", "example": "Kalisa feels sorry for him." },
+    { "word": "claws", "type": "n", "meaning": "the sharp nails of an animal", "example": "Then she sees his claws." },
+    { "word": "sharp", "type": "adj", "meaning": "able to cut easily", "example": "They are long and sharp." },
+    { "word": "suddenly", "type": "adv", "meaning": "quickly and without warning", "example": "Suddenly the tiger jumps!" },
+    { "word": "wise", "type": "adj", "meaning": "able to make good decisions", "example": "You must also be wise." }
+  ],
+  "grammar": [
+    {
+      "title": "Simple present",
+      "blocks": [
+        { "type": "p", "text": "We use the simple present for habits (things we do again and again) and facts (things that are always true)." },
+        { "type": "list", "items": ["Habit: \"Every morning, they walk to the river together.\"", "Fact: \"A tiger lives there.\""] },
+        { "type": "p", "text": "Form. With I / you / we / they, use the base verb. With he / she / it, add -s or -es." },
+        { "type": "table", "head": ["Subject", "Positive", "Negative", "Question"], "rows": [
+          ["I / you / we / they", "They drink the water.", "They do not (don't) drink the water.", "Do they drink the water?"],
+          ["he / she / it", "She runs fast.", "She does not (doesn't) listen.", "Does she listen?"]
+        ] },
+        { "type": "p", "text": "Spelling of -s. Most verbs add -s (lives, loves). Verbs ending in -s, -sh, -ch, -x, -o add -es (watches, goes). Consonant + y becomes -ies (cry, cries). Have becomes has." },
+        { "type": "note", "text": "After does or doesn't, the verb has no -s: \"She does not always listen\" (not listens)." },
+        { "type": "p", "text": "Time words that go with the simple present: always, usually, often, sometimes, never, every morning, every day." }
+      ]
+    },
+    {
+      "title": "Modal verbs: can, could, must, should, may",
+      "blocks": [
+        { "type": "p", "text": "Modal verbs add meaning to the main verb: ability, permission, obligation or advice." },
+        { "type": "table", "head": ["Modal", "Meaning", "From the story"], "rows": [
+          ["can", "ability", "\"She can run very fast.\""],
+          ["can / could", "request (could is more polite)", "\"Can you help me?\" · \"Could you bring me some water?\""],
+          ["cannot (can't)", "no ability", "\"I cannot hunt anymore.\""],
+          ["may", "permission (formal)", "\"Then you may drink from my part of the river.\""],
+          ["must", "strong obligation, a rule", "\"You must stay with the herd.\""],
+          ["must not", "it is not allowed", "\"I must not come close to you.\""],
+          ["should", "advice, the right thing to do", "\"We should help others.\""]
+        ] },
+        { "type": "p", "text": "Three rules for every modal:" },
+        { "type": "list", "items": [
+          "Modal + base verb, with no to: \"She can run\" (not can to run).",
+          "No -s with he / she / it: \"She can run\" (not cans), \"He must stay\" (not musts).",
+          "Make the negative with not and the question by moving the modal first: \"You should not go.\" \"Should I go?\""
+        ] }
+      ]
+    },
+    {
+      "title": "Personal pronouns",
+      "blocks": [
+        { "type": "table", "head": ["Subject", "Object", "Possessive adjective"], "rows": [
+          ["I", "me", "my"], ["you", "you", "your"], ["he", "him", "his"], ["she", "her", "her"],
+          ["it", "it", "its"], ["we", "us", "our"], ["they", "them", "their"]
+        ] },
+        { "type": "list", "items": [
+          "A subject pronoun does the action and comes before the verb: \"She looks, and she sees a tiger.\"",
+          "An object pronoun comes after a verb or a preposition: \"Kalisa feels sorry for him.\" \"Her mother holds her close.\"",
+          "A possessive adjective comes before a noun: \"His eyes are tired.\" \"Your mother is wrong.\""
+        ] },
+        { "type": "note", "text": "Its (no apostrophe) shows possession: \"The deer drinks with its herd.\" It's means it is." }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Simple present",
+      "instructions": "Write the correct form of the verb.",
+      "kind": "fill",
+      "items": [
+        { "prompt": "Kalisa ___ (live) near a big forest.", "blanks": [["lives"]] },
+        { "prompt": "The deer ___ (drink) at the river every morning.", "blanks": [["drink"]] },
+        { "prompt": "The tiger ___ (watch) the deer from the trees.", "blanks": [["watches"]] },
+        { "prompt": "Kalisa ___ (not / listen) to her mother at first.", "blanks": [["does not listen", "doesn't listen"]] },
+        { "prompt": "___ the tiger ___ (tell) the truth?", "blanks": [["does"], ["tell"]] },
+        { "prompt": "Her mother ___ (have) a lot of experience.", "blanks": [["has"]] },
+        { "prompt": "We ___ (not / walk) alone at night.", "blanks": [["do not walk", "don't walk"]] },
+        { "prompt": "A baby deer ___ (cry) when it is hungry.", "blanks": [["cries"]] }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Modals",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        { "prompt": "Kalisa ___ run faster than many animals.", "options": ["can", "must"], "answer": 0 },
+        { "prompt": "\"___ you open the window, please?\"", "options": ["Could", "Must"], "answer": 0 },
+        { "prompt": "Children ___ listen to good advice.", "options": ["should", "can't"], "answer": 0 },
+        { "prompt": "You ___ cross the road when the light is red.", "options": ["must not", "can"], "answer": 0 },
+        { "prompt": "\"___ I sit here?\" \"Yes, of course.\"", "options": ["May", "Should"], "answer": 0 },
+        { "prompt": "The old tiger ___ hunt anymore.", "options": ["can't", "must"], "answer": 0 },
+        { "prompt": "You look tired. You ___ go to bed early.", "options": ["should", "may not"], "answer": 0 },
+        { "prompt": "Students ___ bring their ID card to the exam. It is the rule.", "options": ["must", "could"], "answer": 0 }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Pronouns",
+      "instructions": "Complete with a pronoun or possessive adjective.",
+      "kind": "fill",
+      "items": [
+        { "prompt": "Kalisa loves ___ mother.", "blanks": [["her"]] },
+        { "prompt": "The tiger asks Kalisa to help ___.", "blanks": [["him"]] },
+        { "prompt": "Kalisa says, \"___ can bring you water.\"", "blanks": [["I"]] },
+        { "prompt": "The deer go to the river with ___ babies.", "blanks": [["their"]] },
+        { "prompt": "\"Mother, can you help ___?\" asks Kalisa.", "blanks": [["me"]] },
+        { "prompt": "The tiger shows ___ claws.", "blanks": [["his"]] },
+        { "prompt": "Kalisa and her mother walk home. ___ are happy.", "blanks": [["they"]] },
+        { "prompt": "\"Our teacher is kind. We like ___ very much.\"", "blanks": [["him", "her"]] }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        { "prompt": "She run very fast.", "answers": ["She runs very fast."] },
+        { "prompt": "The tiger can hunts.", "answers": ["The tiger can hunt."] },
+        { "prompt": "You should to listen to your mother.", "answers": ["You should listen to your mother."] },
+        { "prompt": "Does Kalisa listens to her mother?", "answers": ["Does Kalisa listen to her mother?"] },
+        { "prompt": "Him is old and sick.", "answers": ["He is old and sick."] },
+        { "prompt": "Kalisa feels sorry for he.", "answers": ["Kalisa feels sorry for him."] }
+      ]
+    }
+  ],
+  "quiz": [
+    { "q": "Where does Kalisa live?", "options": ["In a village", "Near a big forest", "In the mountains"], "answer": 1 },
+    { "q": "What does the herd do every morning?", "options": ["They walk to the river", "They sleep", "They hunt"], "answer": 0 },
+    { "q": "What is the mother's rule?", "options": ["Run fast", "Stay with the herd", "Talk to tigers"], "answer": 1 },
+    { "q": "Why does Kalisa think she is safe?", "options": ["She is big", "She can run very fast", "The tiger is her friend"], "answer": 1 },
+    { "q": "What does the tiger ask for?", "options": ["Food", "Water", "A place to sleep"], "answer": 1 },
+    { "q": "Why does the tiger say he cannot hunt?", "options": ["He is old and sick", "He is busy", "He is a friend of deer"], "answer": 0 },
+    { "q": "What does Kalisa see that makes her stop?", "options": ["His tired eyes", "His long, sharp claws", "Her mother"], "answer": 1 },
+    { "q": "What happens when the tiger jumps?", "options": ["He catches Kalisa", "Kalisa runs away", "Kalisa fights him"], "answer": 1 },
+    { "q": "How does her mother react?", "options": ["She is angry", "She holds Kalisa close", "She laughs"], "answer": 1 },
+    { "q": "What is the moral?", "options": ["Never help anyone", "Be kind, but be wise", "Run fast every day"], "answer": 1 }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the story of Kalisa in your own words. Then say: what should we do when a stranger asks us for help?",
+    "mustUse": [
+      "at least three simple present verbs with he / she (-s)",
+      "at least two different modals",
+      "at least three pronouns"
+    ],
+    "modelAnswer": "Kalisa is a young deer. She lives with her mother near a forest, and her mother always tells her: you must stay with the herd. One day, a tiger asks her for water. He says he is old and weak, and he can't hunt. Kalisa wants to help him, but she remembers her mother's advice. Then she sees his sharp claws, and he jumps. She can run fast, so she escapes. I think we should help strangers, but we must be careful. We can help them in a safe way, for example, we can call an adult or help them from a distance.",
+    "passMark": 12,
+    "rubric": [
+      { "area": "Grammar", "levels": { "5": "Correct -s, modals and pronouns, few mistakes", "3": "Some mistakes but the meaning is clear", "1": "Many mistakes; meaning is often unclear" } },
+      { "area": "Vocabulary", "levels": { "5": "Uses 3 or more story words correctly", "3": "Uses 1 to 2 story words", "1": "Uses very basic words only" } },
+      { "area": "Fluency", "levels": { "5": "Speaks for 40 to 45 seconds with few pauses", "3": "Speaks for 25 to 40 seconds or pauses often", "1": "Speaks for less than 25 seconds" } },
+      { "area": "Content", "levels": { "5": "Retells the story clearly and gives a reason for the opinion", "3": "Retells part of the story or gives an opinion with no reason", "1": "Does not answer the prompt" } }
+    ]
+  }
+}
