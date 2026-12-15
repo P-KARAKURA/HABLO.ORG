@@ -1,0 +1,646 @@
+{
+  "id": "l10-3",
+  "course": "m10",
+  "number": 3,
+  "title": "The Lion’s Share",
+  "summary": "An authentic Aesop fable. Singular and plural; noun + noun (a hunting trip); ’s and of (the Lion’s share, the end of the hunt).",
+  "moral": "You may share the labours of the great, but you will not share the spoil.",
+  "warmup": [
+    "Is it fair when the strongest person in a group takes the most?",
+    "Have you ever done most of the work but got less of the reward?"
+  ],
+  "story": {
+    "title": "The Lion’s Share",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "The Lion went once a-hunting along with the Fox, the Jackal, and the Wolf. They hunted and they hunted till at last they surprised a Stag, and soon took its life. Then came the question how the spoil should be divided. “Quarter me this Stag,” roared the Lion; so the other animals skinned it and cut it into four parts. Then the Lion took his stand in front of the carcass and pronounced judgment: The first quarter is for me in my capacity as King of Beasts; the second is mine as arbiter; another share comes to me for my part in the chase; and as for the fourth quarter, well, as for that, I should like to see which of you will dare to lay a paw upon it.”",
+      "“Humph,” grumbled the Fox as he walked away with his tail between his legs; but he spoke in a low growl—"
+    ],
+    "moral": "You may share the labours of the great, but you will not share the spoil.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Lion goes on a hunting trip with the Fox, the Jackal and the Wolf. After a long day, they kill a stag. Now the question is: how should the meat be shared?",
+      "\"Cut it into four pieces,\" says the Lion. Then he speaks. \"The first piece is mine because I am the King of the Beasts. The second is mine because I am the judge. The third is mine for my part in the hunt.\"",
+      "\"And the fourth piece? Let’s see which of you dares to touch it!\" The Fox walks away with his tail between his legs. \"You can share the work of the great, but not the rewards,\" he says quietly."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "jackal",
+      "type": "n",
+      "meaning": "a wild dog of Africa and Asia",
+      "example": "the Fox, the Jackal, and the Wolf"
+    },
+    {
+      "word": "stag",
+      "type": "n",
+      "meaning": "an adult male deer",
+      "example": "they surprised a Stag"
+    },
+    {
+      "word": "spoil",
+      "type": "n",
+      "meaning": "things taken after a fight or hunt",
+      "example": "how the spoil should be divided"
+    },
+    {
+      "word": "divide",
+      "type": "v",
+      "meaning": "to separate into parts",
+      "example": "how the spoil should be divided"
+    },
+    {
+      "word": "quarter",
+      "type": "v / n",
+      "meaning": "to cut into four parts; one of four parts",
+      "example": "Quarter me this Stag"
+    },
+    {
+      "word": "roar",
+      "type": "v",
+      "meaning": "to make the loud sound of a lion",
+      "example": "roared the Lion"
+    },
+    {
+      "word": "carcass",
+      "type": "n",
+      "meaning": "the dead body of an animal",
+      "example": "in front of the carcass"
+    },
+    {
+      "word": "arbiter",
+      "type": "n",
+      "meaning": "a person who decides who is right",
+      "example": "the second is mine as arbiter"
+    },
+    {
+      "word": "chase",
+      "type": "n",
+      "meaning": "the act of running after someone to catch them",
+      "example": "my part in the chase"
+    },
+    {
+      "word": "labour",
+      "type": "n",
+      "meaning": "hard work",
+      "example": "share the labours of the great"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Singular and plural",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Always plural: trousers, jeans, scissors, glasses, police, people, clothes. \"The police are coming.\"",
+            "Plural form, singular verb: news, mathematics, the United States. \"The news is good.\"",
+            "Groups (team, family, government) can take a singular or plural verb in British English.",
+            "A sum or period as one thing: \"Five thousand francs is a lot.\" \"Two hours is too long.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Noun + noun; ’s and of",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "noun + noun (the first noun works like an adjective)",
+              "a hunting trip, a bus station, a ten-minute walk (no -s)"
+            ],
+            [
+              "person / animal + ’s",
+              "the Lion’s share, my sister’s phone, the animals’ food"
+            ],
+            [
+              "the ... of + thing",
+              "the end of the hunt, the top of the hill"
+            ],
+            [
+              "time + ’s",
+              "today’s lesson, last week’s news"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Singular or plural verb?",
+      "instructions": "Choose the correct verb.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The news ___ very bad today.",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My trousers ___ too long.",
+          "options": [
+            "are",
+            "is"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The police ___ looking for the thief.",
+          "options": [
+            "are",
+            "is"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Mathematics ___ my favourite subject.",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Ten kilometres ___ a long way to walk.",
+          "options": [
+            "is",
+            "are"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "These scissors ___ very sharp.",
+          "options": [
+            "are",
+            "is"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Noun + noun",
+      "instructions": "Make one noun + noun phrase.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "a trip for hunting",
+          "answers": [
+            "a hunting trip"
+          ]
+        },
+        {
+          "prompt": "a station for buses",
+          "answers": [
+            "a bus station"
+          ]
+        },
+        {
+          "prompt": "a walk of ten minutes",
+          "answers": [
+            "a ten-minute walk"
+          ]
+        },
+        {
+          "prompt": "the key of the car",
+          "answers": [
+            "the car key"
+          ]
+        },
+        {
+          "prompt": "a teacher of English",
+          "answers": [
+            "an English teacher"
+          ]
+        },
+        {
+          "prompt": "a ticket for the train",
+          "answers": [
+            "a train ticket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "’s or of?",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "It is ___.",
+          "options": [
+            "the Lion's share",
+            "the share of the Lion"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We sat at ___.",
+          "options": [
+            "the top of the hill",
+            "the hill's top"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This is ___ phone.",
+          "options": [
+            "my brother's",
+            "of my brother"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I read ___ news.",
+          "options": [
+            "yesterday's",
+            "of yesterday"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Write your name at ___.",
+          "options": [
+            "the bottom of the page",
+            "the page's bottom"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Write the ’s form",
+      "instructions": "Rewrite with ’s or s’.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "the share of the Lion",
+          "answers": [
+            "the Lion's share"
+          ]
+        },
+        {
+          "prompt": "the tail of the Fox",
+          "answers": [
+            "the Fox's tail"
+          ]
+        },
+        {
+          "prompt": "the food of the animals (plural)",
+          "answers": [
+            "the animals' food"
+          ]
+        },
+        {
+          "prompt": "the house of my parents",
+          "answers": [
+            "my parents' house"
+          ]
+        },
+        {
+          "prompt": "the car of James",
+          "answers": [
+            "James's car",
+            "James' car"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Plural nouns",
+      "instructions": "Write the plural.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "one wolf → two ___",
+          "blanks": [
+            [
+              "wolves"
+            ]
+          ]
+        },
+        {
+          "prompt": "one person → many ___",
+          "blanks": [
+            [
+              "people"
+            ]
+          ]
+        },
+        {
+          "prompt": "one child → three ___",
+          "blanks": [
+            [
+              "children"
+            ]
+          ]
+        },
+        {
+          "prompt": "one sheep → ten ___",
+          "blanks": [
+            [
+              "sheep"
+            ]
+          ]
+        },
+        {
+          "prompt": "one knife → two ___",
+          "blanks": [
+            [
+              "knives"
+            ]
+          ]
+        },
+        {
+          "prompt": "one foot → two ___",
+          "blanks": [
+            [
+              "feet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The news are good.",
+          "answers": [
+            "The news is good."
+          ]
+        },
+        {
+          "prompt": "We went on a ten-minutes walk.",
+          "answers": [
+            "We went on a ten-minute walk."
+          ]
+        },
+        {
+          "prompt": "This is the car of my father.",
+          "answers": [
+            "This is my father's car."
+          ]
+        },
+        {
+          "prompt": "My jeans is new.",
+          "answers": [
+            "My jeans are new."
+          ]
+        },
+        {
+          "prompt": "The polices are here.",
+          "answers": [
+            "The police are here."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The hunt",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The animals went on a ___ (hunt) trip.",
+          "blanks": [
+            [
+              "hunting"
+            ]
+          ]
+        },
+        {
+          "prompt": "They killed a stag at the end of the ___.",
+          "blanks": [
+            [
+              "day"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lion took four ___ (quarter) of the meat.",
+          "blanks": [
+            [
+              "quarters"
+            ]
+          ]
+        },
+        {
+          "prompt": "Today we still say \"the Lion___ share\" for the biggest part.",
+          "blanks": [
+            [
+              "'s"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox walked away with his ___ (tail) between his legs.",
+          "blanks": [
+            [
+              "tail"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "How far is your house from school? (a twenty-minute walk)",
+          "answers": [
+            "It's a twenty-minute walk.",
+            "It is a twenty-minute walk."
+          ]
+        },
+        {
+          "prompt": "Whose phone is this? (my sister)",
+          "answers": [
+            "It's my sister's phone.",
+            "It's my sister's.",
+            "It is my sister's phone."
+          ]
+        },
+        {
+          "prompt": "What is your favourite subject? (mathematics / is)",
+          "answers": [
+            "Mathematics is my favourite subject.",
+            "My favourite subject is mathematics."
+          ]
+        },
+        {
+          "prompt": "Where do you wait for the bus? (the bus stop near the market)",
+          "answers": [
+            "I wait at the bus stop near the market."
+          ]
+        },
+        {
+          "prompt": "What did you read? (today’s newspaper)",
+          "answers": [
+            "I read today's newspaper."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who went hunting with the Lion?",
+      "options": [
+        "The Fox, the Jackal and the Wolf",
+        "The Bear and the Fox",
+        "The Mouse and the Cat"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did they catch?",
+      "options": [
+        "A Hare",
+        "A Goat",
+        "A Stag"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Lion order?",
+      "options": [
+        "\"Give it all to the Fox\"",
+        "\"Quarter me this Stag\"",
+        "\"Share it equally\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Into how many parts was it cut?",
+      "options": [
+        "Four",
+        "Two",
+        "Three"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did the Lion take the first quarter?",
+      "options": [
+        "As the oldest",
+        "As the hungriest",
+        "As King of Beasts"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why did he take the second?",
+      "options": [
+        "As a friend",
+        "As arbiter",
+        "As a hunter"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did he take the third?",
+      "options": [
+        "For his part in the chase",
+        "Because he was tired",
+        "For his family"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he say about the fourth quarter?",
+      "options": [
+        "It was for the Fox",
+        "It was for the Wolf",
+        "He would like to see who dared to touch it"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Fox walk away?",
+      "options": [
+        "With the meat",
+        "With his tail between his legs",
+        "Happily"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "You may share the labours of the great, but you will not share the spoil",
+        "Lions are generous",
+        "Always hunt alone"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Lion’s Share. Then describe a group project or team at your school or work and how the work and rewards are shared.",
+    "mustUse": [
+      "two noun + noun phrases",
+      "two ’s forms",
+      "the ... of ..."
+    ],
+    "modelAnswer": "The Lion went on a hunting trip with three other animals. They killed a stag, and the Lion told them to cut it into four parts. Then he took every part for himself. The Fox said you can share the work of the great, but not the rewards. In my office, we have a sales team of five people. My manager’s rule is fair: at the end of the month, the team’s bonus is shared equally. Last year’s best seller got a small extra prize.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "79–81"
+}

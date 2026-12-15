@@ -1,0 +1,654 @@
+{
+  "id": "l10-2",
+  "course": "m10",
+  "number": 2,
+  "title": "The Peacock and Juno",
+  "summary": "An authentic Aesop fable. The: when to use it and when not; names with and without the (the Nile, Lake Kivu).",
+  "moral": "Be content with your lot; one cannot be first in everything.",
+  "warmup": [
+    "Is it possible to be the best at everything?",
+    "Which places in Rwanda and Africa do you know in English?"
+  ],
+  "story": {
+    "title": "The Peacock and Juno",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Peacock once placed a petition before Juno desiring to have the voice of a nightingale in addition to his other attractions; but Juno refused his request. When he persisted, and pointed out that he was her favourite bird, she said:"
+    ],
+    "moral": "Be content with your lot; one cannot be first in everything.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Peacock is the most beautiful bird in the world. He has the brightest feathers of all the birds. But he isn’t happy. He wants the voice of the nightingale too.",
+      "He goes to Juno, the queen of the gods, and asks for a better voice. \"No,\" says Juno. \"You are my favourite bird,\" says the Peacock. \"Please!\"",
+      "\"Be happy with what you have,\" says Juno. \"The nightingale has the best voice, the eagle has the strongest wings, and you have the most beautiful tail. Nobody can be first in everything.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "peacock",
+      "type": "n",
+      "meaning": "a large bird with long, colourful tail feathers",
+      "example": "A Peacock once placed a petition"
+    },
+    {
+      "word": "place",
+      "type": "v",
+      "meaning": "to put",
+      "example": "placed a petition before Juno"
+    },
+    {
+      "word": "desire",
+      "type": "v",
+      "meaning": "to want something very much",
+      "example": "desiring to have the voice of a nightingale"
+    },
+    {
+      "word": "nightingale",
+      "type": "n",
+      "meaning": "a small bird with a beautiful song",
+      "example": "the voice of a nightingale"
+    },
+    {
+      "word": "in addition to",
+      "type": "phr",
+      "meaning": "as well as",
+      "example": "in addition to his other attractions"
+    },
+    {
+      "word": "attraction",
+      "type": "n",
+      "meaning": "a quality that makes someone interesting or beautiful",
+      "example": "his other attractions"
+    },
+    {
+      "word": "request",
+      "type": "n",
+      "meaning": "the act of asking for something",
+      "example": "Juno refused his request"
+    },
+    {
+      "word": "persist",
+      "type": "v",
+      "meaning": "to keep asking or trying",
+      "example": "When he persisted"
+    },
+    {
+      "word": "favourite",
+      "type": "adj",
+      "meaning": "liked more than all others",
+      "example": "he was her favourite bird"
+    },
+    {
+      "word": "content",
+      "type": "adj",
+      "meaning": "happy and satisfied",
+      "example": "Be content with your lot"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "When to use the",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Only one: the sun, the moon, the world, the sky, the internet.",
+            "Superlatives: the best, the most beautiful.",
+            "Things we both know: the door, the teacher, the bus station.",
+            "Instruments and some places: play the guitar; go to the cinema / the bank."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "No the for general things in plural or uncountable: \"Birds can fly.\" \"Music is important.\" Also no the in: at home, at school, in bed, to work, in prison (for the normal purpose)."
+        }
+      ]
+    },
+    {
+      "title": "Names with and without the",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "With the",
+            "Without the"
+          ],
+          "rows": [
+            [
+              "rivers, seas, oceans: the Nile, the Indian Ocean",
+              "lakes: Lake Kivu, Lake Victoria"
+            ],
+            [
+              "countries with Republic / States / plural: the United States, the Democratic Republic of Congo",
+              "most countries and cities: Rwanda, Kenya, Kigali"
+            ],
+            [
+              "mountain ranges: the Virunga Mountains",
+              "single mountains: Mount Kilimanjaro"
+            ],
+            [
+              "hotels, museums: the Serena Hotel, the King’s Palace Museum",
+              "streets, airports: KN 4 Avenue, Kigali Airport"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "The or no the?",
+      "instructions": "Choose the correct option.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ peacock is a beautiful bird. (this one, in the story)",
+          "options": [
+            "The",
+            "—"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ birds can fly. (birds in general)",
+          "options": [
+            "—",
+            "The"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ sun is very hot today.",
+          "options": [
+            "The",
+            "—"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I love ___ music.",
+          "options": [
+            "—",
+            "the"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She is ___ best student in the class.",
+          "options": [
+            "the",
+            "—"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He plays ___ guitar very well.",
+          "options": [
+            "the",
+            "—"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Places",
+      "instructions": "Write the or – (no article).",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ Lake Kivu is in the west of Rwanda.",
+          "options": [
+            "—",
+            "The"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ Nile is the longest river in Africa.",
+          "options": [
+            "The",
+            "—"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I want to visit ___ Kenya.",
+          "options": [
+            "—",
+            "the"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They live in ___ United States.",
+          "options": [
+            "the",
+            "—"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Have you climbed ___ Mount Kilimanjaro?",
+          "options": [
+            "—",
+            "the"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Gorillas live in ___ Virunga Mountains.",
+          "options": [
+            "the",
+            "—"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Home, school, work",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The children are at ___.",
+          "options": [
+            "school",
+            "the school"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I go to ___ at eight o’clock.",
+          "options": [
+            "work",
+            "the work"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She is still in ___. She’s ill.",
+          "options": [
+            "bed",
+            "the bed"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My mother went to ___ to speak to the teacher.",
+          "options": [
+            "the school",
+            "school"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Let’s stay at ___ tonight.",
+          "options": [
+            "home",
+            "the home"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Add the where needed",
+      "instructions": "Rewrite the sentence correctly.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Peacock wanted voice of nightingale.",
+          "answers": [
+            "The Peacock wanted the voice of the nightingale.",
+            "The Peacock wanted the voice of a nightingale."
+          ]
+        },
+        {
+          "prompt": "Moon is very bright tonight.",
+          "answers": [
+            "The moon is very bright tonight."
+          ]
+        },
+        {
+          "prompt": "He is tallest boy in school.",
+          "answers": [
+            "He is the tallest boy in the school.",
+            "He is the tallest boy in school."
+          ]
+        },
+        {
+          "prompt": "We crossed Indian Ocean.",
+          "answers": [
+            "We crossed the Indian Ocean."
+          ]
+        },
+        {
+          "prompt": "Can you open window, please?",
+          "answers": [
+            "Can you open the window, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Remove the where wrong",
+      "instructions": "Rewrite the sentence correctly.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The life is beautiful.",
+          "answers": [
+            "Life is beautiful."
+          ]
+        },
+        {
+          "prompt": "I live in the Kigali.",
+          "answers": [
+            "I live in Kigali."
+          ]
+        },
+        {
+          "prompt": "The dogs are good friends to people. (in general)",
+          "answers": [
+            "Dogs are good friends to people."
+          ]
+        },
+        {
+          "prompt": "We swam in the Lake Victoria.",
+          "answers": [
+            "We swam in Lake Victoria."
+          ]
+        },
+        {
+          "prompt": "She goes to the bed at ten.",
+          "answers": [
+            "She goes to bed at ten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Superlatives",
+      "instructions": "Complete with the + superlative.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The nightingale has ___ (good) voice.",
+          "blanks": [
+            [
+              "the best"
+            ]
+          ]
+        },
+        {
+          "prompt": "The peacock has ___ (beautiful) tail.",
+          "blanks": [
+            [
+              "the most beautiful"
+            ]
+          ]
+        },
+        {
+          "prompt": "The eagle has ___ (strong) wings.",
+          "blanks": [
+            [
+              "the strongest"
+            ]
+          ]
+        },
+        {
+          "prompt": "The cheetah is ___ (fast) animal.",
+          "blanks": [
+            [
+              "the fastest"
+            ]
+          ]
+        },
+        {
+          "prompt": "This is ___ (easy) lesson in the book.",
+          "blanks": [
+            [
+              "the easiest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Peacock’s request",
+      "instructions": "Complete with the or a.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "___ Peacock went to Juno.",
+          "blanks": [
+            [
+              "The"
+            ]
+          ]
+        },
+        {
+          "prompt": "He wanted ___ voice of the nightingale.",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "Juno is ___ queen of the gods.",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"You have ___ most beautiful feathers,\" she said.",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"___ nightingale has the best voice,\" she said.",
+          "blanks": [
+            [
+              "The"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Which is the biggest lake in Rwanda? (Lake Kivu)",
+          "answers": [
+            "Lake Kivu is the biggest lake in Rwanda.",
+            "The biggest lake in Rwanda is Lake Kivu."
+          ]
+        },
+        {
+          "prompt": "What instrument can you play? (the drum)",
+          "answers": [
+            "I can play the drum.",
+            "I can play the drums."
+          ]
+        },
+        {
+          "prompt": "Where are you now? (at home)",
+          "answers": [
+            "I'm at home.",
+            "I am at home."
+          ]
+        },
+        {
+          "prompt": "Which is the longest river in Africa? (the Nile)",
+          "answers": [
+            "The Nile is the longest river in Africa."
+          ]
+        },
+        {
+          "prompt": "Do you like animals? (yes / dogs)",
+          "answers": [
+            "Yes, I like dogs.",
+            "Yes, I like animals, especially dogs."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who did the Peacock go to?",
+      "options": [
+        "Juno",
+        "Jove",
+        "The Nightingale"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he want?",
+      "options": [
+        "Longer feathers",
+        "Stronger wings",
+        "The voice of a nightingale"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he already have?",
+      "options": [
+        "Nothing",
+        "Other attractions",
+        "A beautiful voice"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did Juno do at first?",
+      "options": [
+        "She refused his request",
+        "She gave him the voice",
+        "She laughed"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Peacock do then?",
+      "options": [
+        "He flew away",
+        "He cried",
+        "He persisted"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he say he was?",
+      "options": [
+        "The oldest bird",
+        "Her favourite bird",
+        "The strongest bird"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did Juno tell him to be?",
+      "options": [
+        "Content with his lot",
+        "Quiet",
+        "Proud"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does \"your lot\" mean here?",
+      "options": [
+        "A lot of things",
+        "Your family",
+        "What life has given you"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did Juno say nobody can be?",
+      "options": [
+        "Beautiful",
+        "First in everything",
+        "Happy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "One cannot be first in everything",
+        "Peacocks sing well",
+        "Always ask the gods"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Peacock and Juno. Then describe the best places in your country or region, using names with and without the.",
+    "mustUse": [
+      "the with superlatives",
+      "two place names without the (lakes, cities)",
+      "two place names with the (rivers, mountains, hotels)"
+    ],
+    "modelAnswer": "The Peacock had the most beautiful feathers, but he wanted the voice of the nightingale too. He asked Juno, the queen of the gods, again and again. She said no and told him to be content, because nobody can be the best at everything. In Rwanda, my favourite place is Lake Kivu. The sunsets there are the most beautiful in the country. The Virunga Mountains are in the north, and the Akagera River is in the east. Kigali is the cleanest city I know.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "73–78"
+}

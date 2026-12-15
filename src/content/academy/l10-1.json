@@ -1,0 +1,656 @@
+{
+  "id": "l10-1",
+  "course": "m10",
+  "number": 1,
+  "title": "The Cock and the Pearl",
+  "summary": "An authentic Aesop fable. Countable and uncountable nouns; a / an, some and the.",
+  "moral": "Precious things are for those that can prize them.",
+  "warmup": [
+    "What is valuable to you but not to other people?",
+    "Would you rather have a little food or a lot of jewellery if you were hungry?"
+  ],
+  "story": {
+    "title": "The Cock and the Pearl",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A cock was once strutting up and down the farmyard among the hens when suddenly he espied something shinning amid the straw. “Ho! ho!” quoth he, “that’s for me,” and soon rooted it out from beneath the straw. “What did it turn out to be but a Pearl that by some chance had been lost in the yard? “You may be a treasure,” quoth Master Cock, “to men that prize you, but for me I would rather have a single barley-corn than a peck of pearls.”"
+    ],
+    "moral": "Precious things are for those that can prize them.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A cock is walking in a farmyard. He is looking for some food: a little corn, some seeds or a worm. Suddenly he sees something shiny in the straw.",
+      "It is a pearl. Somebody has lost it. The pearl is worth a lot of money to people. But the cock is not interested in money or jewellery.",
+      "\"You may be a treasure to men,\" he says, \"but I would rather have a piece of corn than a bag of pearls. I need food, not information about your price!\" Precious things are only for people who can value them."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "cock",
+      "type": "n",
+      "meaning": "an adult male chicken",
+      "example": "A cock was once strutting"
+    },
+    {
+      "word": "strut",
+      "type": "v",
+      "meaning": "to walk in a proud way",
+      "example": "strutting up and down the farmyard"
+    },
+    {
+      "word": "farmyard",
+      "type": "n",
+      "meaning": "the open area around farm buildings",
+      "example": "up and down the farmyard"
+    },
+    {
+      "word": "espy",
+      "type": "v",
+      "meaning": "(old use) to see suddenly",
+      "example": "he espied something"
+    },
+    {
+      "word": "root out",
+      "type": "phr v",
+      "meaning": "to find something by searching",
+      "example": "soon rooted it out"
+    },
+    {
+      "word": "pearl",
+      "type": "n",
+      "meaning": "a small white jewel that grows in a shell",
+      "example": "a Pearl that by some chance had been lost"
+    },
+    {
+      "word": "treasure",
+      "type": "n",
+      "meaning": "something very valuable",
+      "example": "You may be a treasure"
+    },
+    {
+      "word": "prize",
+      "type": "v",
+      "meaning": "to value something very much",
+      "example": "to men that prize you"
+    },
+    {
+      "word": "barley-corn",
+      "type": "n",
+      "meaning": "a single seed of barley (a grain)",
+      "example": "a single barley-corn"
+    },
+    {
+      "word": "precious",
+      "type": "adj",
+      "meaning": "very valuable",
+      "example": "Precious things are for those that can prize them"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Countable and uncountable",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Countable (a / an, plural)",
+            "Uncountable (no a / an, no plural)"
+          ],
+          "rows": [
+            [
+              "a pearl, two pearls, a seed, an egg",
+              "corn, money, jewellery, food, water, rice"
+            ],
+            [
+              "How many pearls?",
+              "How much money?"
+            ],
+            [
+              "a few seeds, many hens",
+              "a little food, much information"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some uncountable nouns in English are countable in other languages: advice, information, news, furniture, bread, luggage, work, travel. Use a piece of: a piece of advice, a piece of bread."
+        }
+      ]
+    },
+    {
+      "title": "A / an, some and the",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "a / an = one of many, first mention: \"He sees a pearl.\"",
+            "the = we know which one: \"The pearl is shiny.\"",
+            "some = an amount of uncountable or plural: \"some corn\", \"some seeds\"."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Countable or uncountable?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The cock was looking for ___ food.",
+          "options": [
+            "some",
+            "a"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He found ___ pearl.",
+          "options": [
+            "a",
+            "some"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Can you give me some ___?",
+          "options": [
+            "advice",
+            "advices"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I have ___ news for you.",
+          "options": [
+            "some",
+            "a"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "There are many ___ in the yard.",
+          "options": [
+            "hens",
+            "hen"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We bought new ___ for the house.",
+          "options": [
+            "furniture",
+            "furnitures"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "A, an or some?",
+      "instructions": "Write a, an or some.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "He ate ___ corn.",
+          "blanks": [
+            [
+              "some"
+            ]
+          ]
+        },
+        {
+          "prompt": "I saw ___ egg in the nest.",
+          "blanks": [
+            [
+              "an"
+            ]
+          ]
+        },
+        {
+          "prompt": "She needs ___ information about the course.",
+          "blanks": [
+            [
+              "some"
+            ]
+          ]
+        },
+        {
+          "prompt": "There is ___ pearl in the straw.",
+          "blanks": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "prompt": "Could I have ___ water, please?",
+          "blanks": [
+            [
+              "some"
+            ]
+          ]
+        },
+        {
+          "prompt": "He gave me ___ useful piece of advice.",
+          "blanks": [
+            [
+              "a"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "How much or how many?",
+      "instructions": "Choose how much or how many.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ pearls did he find?",
+          "options": [
+            "How many",
+            "How much"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ money do you have?",
+          "options": [
+            "How much",
+            "How many"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ rice do we need?",
+          "options": [
+            "How much",
+            "How many"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ hens are in the farmyard?",
+          "options": [
+            "How many",
+            "How much"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ homework did you get?",
+          "options": [
+            "How much",
+            "How many"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "A or the?",
+      "instructions": "Write a or the.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "A cock found ___ pearl. ___ pearl was shiny.",
+          "blanks": [
+            [
+              "a"
+            ],
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "I bought ___ phone yesterday. ___ phone is already broken!",
+          "blanks": [
+            [
+              "a"
+            ],
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "Can you close ___ door, please? (there is only one door)",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "She is ___ teacher at my school.",
+          "blanks": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ sun is very hot today.",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "A piece of",
+      "instructions": "Make the uncountable noun countable.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "advice",
+          "answers": [
+            "a piece of advice"
+          ]
+        },
+        {
+          "prompt": "bread",
+          "answers": [
+            "a piece of bread",
+            "a slice of bread",
+            "a loaf of bread"
+          ]
+        },
+        {
+          "prompt": "information",
+          "answers": [
+            "a piece of information"
+          ]
+        },
+        {
+          "prompt": "news",
+          "answers": [
+            "a piece of news"
+          ]
+        },
+        {
+          "prompt": "furniture",
+          "answers": [
+            "a piece of furniture"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He gave me an advice.",
+          "answers": [
+            "He gave me some advice.",
+            "He gave me a piece of advice."
+          ]
+        },
+        {
+          "prompt": "I need some informations.",
+          "answers": [
+            "I need some information."
+          ]
+        },
+        {
+          "prompt": "How many money do you have?",
+          "answers": [
+            "How much money do you have?"
+          ]
+        },
+        {
+          "prompt": "She bought a bread.",
+          "answers": [
+            "She bought some bread.",
+            "She bought a loaf of bread."
+          ]
+        },
+        {
+          "prompt": "The cock found pearl in straw.",
+          "answers": [
+            "The cock found a pearl in the straw."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "In the farmyard",
+      "instructions": "Complete with a, an, some or the.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "One day ___ cock was walking among the hens.",
+          "blanks": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "prompt": "He wanted ___ food.",
+          "blanks": [
+            [
+              "some"
+            ]
+          ]
+        },
+        {
+          "prompt": "He saw something shiny in ___ straw.",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        },
+        {
+          "prompt": "It was ___ pearl, not food.",
+          "blanks": [
+            [
+              "a"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I would rather have ___ single barley-corn,\" he said.",
+          "blanks": [
+            [
+              "a"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What do you have for breakfast? (some bread and an egg)",
+          "answers": [
+            "I have some bread and an egg for breakfast.",
+            "I have some bread and an egg."
+          ]
+        },
+        {
+          "prompt": "How much water do you drink a day? (a lot of)",
+          "answers": [
+            "I drink a lot of water a day.",
+            "I drink a lot of water."
+          ]
+        },
+        {
+          "prompt": "How many brothers do you have? (two)",
+          "answers": [
+            "I have two brothers."
+          ]
+        },
+        {
+          "prompt": "What is your best piece of advice? (study every day)",
+          "answers": [
+            "My best piece of advice is to study every day.",
+            "My best advice is to study every day."
+          ]
+        },
+        {
+          "prompt": "Do you have any news? (yes / some good news)",
+          "answers": [
+            "Yes, I have some good news."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where was the cock walking?",
+      "options": [
+        "Up and down the farmyard",
+        "In a forest",
+        "Near a river"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who was he among?",
+      "options": [
+        "The dogs",
+        "The sheep",
+        "The hens"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he see?",
+      "options": [
+        "A fox",
+        "Something shining in the straw",
+        "A worm"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he think at first?",
+      "options": [
+        "\"That’s for me\"",
+        "\"That is dangerous\"",
+        "\"That belongs to the farmer\""
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he find?",
+      "options": [
+        "A barley-corn",
+        "A gold coin",
+        "A Pearl"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the pearl get there?",
+      "options": [
+        "A bird dropped it",
+        "It had been lost in the yard by chance",
+        "The cock put it there"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who prizes pearls, said the cock?",
+      "options": [
+        "Men",
+        "Hens",
+        "Foxes"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What would the cock rather have?",
+      "options": [
+        "Many pearls",
+        "Some gold",
+        "A single barley-corn"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why didn’t the cock want the pearl?",
+      "options": [
+        "It was too small",
+        "He could not eat it",
+        "It was dirty"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Precious things are for those that can prize them",
+        "Pearls are useless",
+        "Cocks are greedy"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Cock and the Pearl. Then talk about something that is precious to you but may not be valuable to others.",
+    "mustUse": [
+      "countable and uncountable nouns",
+      "a / an, some and the",
+      "How much or How many"
+    ],
+    "modelAnswer": "A cock was looking for some food in a farmyard. He found a pearl in the straw. The pearl was valuable to people, but the cock said he would rather have a single grain of corn. I have an old radio from my grandfather. It doesn’t work well, and it isn’t worth much money. But the radio is precious to me, because it gives me some happy memories. How many hours did he listen to it? Many! It taught me a lot of English.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "69–72"
+}
