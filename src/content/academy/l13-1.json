@@ -1,0 +1,646 @@
+{
+  "id": "l13-1",
+  "course": "m13",
+  "number": 1,
+  "title": "The Mountains in Labour",
+  "summary": "An authentic Aesop fable. -ing and -ed adjectives (bored / boring); adjective order; adjectives and adverbs (quick / quickly).",
+  "moral": "Much outcry, little outcome.",
+  "warmup": [
+    "Have you ever waited for something exciting, and it was disappointing?",
+    "Describe the most frightening weather you have seen."
+  ],
+  "story": {
+    "title": "The Mountains in Labour",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "One day the Countrymen noticed that the Mountains were in labour; smoke came out of their summits, the earth was quaking at their feet, trees were crashing, and huge rocks were tumbling. They felt sure that something horrible was going to happen. They all gathered together in one place to see what terrible thing this could be. They waited and they waited, but nothing came. At last there was a still more violent earthquake, and a huge gap appeared in the side of the Mountains. They all fell down upon their knees and waited. At last, and at last, a teeny, tiny mouse poked its little head and bristles out of the gap and came running down towards them, and ever after they used to say:"
+    ],
+    "moral": "Much outcry, little outcome.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "One day the mountains start shaking loudly. Smoke comes out of the tops, and huge grey rocks fall quickly. The frightened villagers think something terrible is going to happen.",
+      "They wait nervously for a long time. The waiting is boring, but they are too worried to leave. Then there is a loud, frightening earthquake, and a big gap opens in the mountain.",
+      "Everyone is amazed. What will come out? Slowly, a tiny brown mouse runs out. The people are very disappointed. What a disappointing end! Much noise, little result."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "in labour",
+      "type": "phr",
+      "meaning": "giving birth; (here) making great efforts",
+      "example": "the Mountains were in labour"
+    },
+    {
+      "word": "summit",
+      "type": "n",
+      "meaning": "the top of a mountain",
+      "example": "smoke came out of their summits"
+    },
+    {
+      "word": "quake",
+      "type": "v",
+      "meaning": "to shake strongly",
+      "example": "the earth was quaking at their feet"
+    },
+    {
+      "word": "crash",
+      "type": "v",
+      "meaning": "to fall with a loud noise",
+      "example": "trees were crashing"
+    },
+    {
+      "word": "tumble",
+      "type": "v",
+      "meaning": "to fall and roll",
+      "example": "huge rocks were tumbling"
+    },
+    {
+      "word": "gather",
+      "type": "v",
+      "meaning": "to come together in one place",
+      "example": "They all gathered together"
+    },
+    {
+      "word": "violent",
+      "type": "adj",
+      "meaning": "very strong and dangerous",
+      "example": "a still more violent earthquake"
+    },
+    {
+      "word": "gap",
+      "type": "n",
+      "meaning": "an opening or space",
+      "example": "a huge gap appeared"
+    },
+    {
+      "word": "poke",
+      "type": "v",
+      "meaning": "to push out a little",
+      "example": "poked its little head"
+    },
+    {
+      "word": "outcome",
+      "type": "n",
+      "meaning": "a result",
+      "example": "Much outcry, little outcome"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "-ing and -ed adjectives",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "-ing (the thing or person that causes the feeling)",
+            "-ed (how a person feels)"
+          ],
+          "rows": [
+            [
+              "The waiting was boring.",
+              "The people were bored."
+            ],
+            [
+              "The end was disappointing.",
+              "They were disappointed."
+            ],
+            [
+              "The earthquake was frightening.",
+              "The villagers were frightened."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adjective order; adjective or adverb?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Opinion before fact, then size, age, shape, colour, origin, material: a terrible big grey rock; a lovely little old wooden house."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Adjectives describe nouns: a slow mouse, a quick run.",
+            "Adverbs describe verbs: The mouse ran quickly. They waited nervously.",
+            "After be, look, feel, seem, sound, taste, smell use an adjective: \"She looks happy.\" (not happily)",
+            "Irregular: good → well, fast → fast, hard → hard (hardly = almost not)."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "-ing or -ed?",
+      "instructions": "Choose the correct adjective.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The long wait was very ___.",
+          "options": [
+            "boring",
+            "bored"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The villagers were ___ by the noise.",
+          "options": [
+            "frightened",
+            "frightening"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The end of the story is ___.",
+          "options": [
+            "disappointing",
+            "disappointed"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m ___ in history.",
+          "options": [
+            "interested",
+            "interesting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This film is really ___. I love it!",
+          "options": [
+            "exciting",
+            "excited"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She was ___ after the long walk.",
+          "options": [
+            "tired",
+            "tiring"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Complete the adjective",
+      "instructions": "Write the -ing or -ed form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "We were ___ (amaze) by the tiny mouse.",
+          "blanks": [
+            [
+              "amazed"
+            ]
+          ]
+        },
+        {
+          "prompt": "The news was ___ (shock).",
+          "blanks": [
+            [
+              "shocking"
+            ]
+          ]
+        },
+        {
+          "prompt": "I felt ___ (embarrass) when I fell.",
+          "blanks": [
+            [
+              "embarrassed"
+            ]
+          ]
+        },
+        {
+          "prompt": "This lesson is very ___ (interest).",
+          "blanks": [
+            [
+              "interesting"
+            ]
+          ]
+        },
+        {
+          "prompt": "He is ___ (worry) about his exam.",
+          "blanks": [
+            [
+              "worried"
+            ]
+          ]
+        },
+        {
+          "prompt": "The earthquake was ___ (terrify).",
+          "blanks": [
+            [
+              "terrifying"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Adjective order",
+      "instructions": "Put the words in the correct order.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "rock / grey / huge / a",
+          "answers": [
+            "a huge grey rock"
+          ]
+        },
+        {
+          "prompt": "mouse / brown / tiny / a",
+          "answers": [
+            "a tiny brown mouse"
+          ]
+        },
+        {
+          "prompt": "table / wooden / old / an",
+          "answers": [
+            "an old wooden table"
+          ]
+        },
+        {
+          "prompt": "dress / beautiful / red / a",
+          "answers": [
+            "a beautiful red dress"
+          ]
+        },
+        {
+          "prompt": "basket / Rwandan / round / a / lovely",
+          "answers": [
+            "a lovely round Rwandan basket"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Adjective or adverb?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The mouse ran ___ down the hill.",
+          "options": [
+            "quickly",
+            "quick"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They waited ___ for hours.",
+          "options": [
+            "nervously",
+            "nervous"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The people looked ___.",
+          "options": [
+            "disappointed",
+            "disappointedly"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She speaks English very ___.",
+          "options": [
+            "well",
+            "good"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This soup tastes ___.",
+          "options": [
+            "delicious",
+            "deliciously"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He works very ___.",
+          "options": [
+            "hard",
+            "hardly"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Make the adverb",
+      "instructions": "Rewrite with an adverb.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He is a slow driver.",
+          "answers": [
+            "He drives slowly."
+          ]
+        },
+        {
+          "prompt": "She is a good singer.",
+          "answers": [
+            "She sings well."
+          ]
+        },
+        {
+          "prompt": "They are careful workers.",
+          "answers": [
+            "They work carefully."
+          ]
+        },
+        {
+          "prompt": "He is a fast runner.",
+          "answers": [
+            "He runs fast."
+          ]
+        },
+        {
+          "prompt": "She is a beautiful dancer.",
+          "answers": [
+            "She dances beautifully."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I was very boring in the meeting.",
+          "answers": [
+            "I was very bored in the meeting."
+          ]
+        },
+        {
+          "prompt": "The mouse ran quick.",
+          "answers": [
+            "The mouse ran quickly."
+          ]
+        },
+        {
+          "prompt": "She sings very good.",
+          "answers": [
+            "She sings very well."
+          ]
+        },
+        {
+          "prompt": "a grey huge rock",
+          "answers": [
+            "a huge grey rock"
+          ]
+        },
+        {
+          "prompt": "You look sadly.",
+          "answers": [
+            "You look sad."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The mountain story",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The ___ (frighten) villagers gathered together.",
+          "blanks": [
+            [
+              "frightened"
+            ]
+          ]
+        },
+        {
+          "prompt": "Huge rocks fell ___ (loud).",
+          "blanks": [
+            [
+              "loudly"
+            ]
+          ]
+        },
+        {
+          "prompt": "The long wait was ___ (bore).",
+          "blanks": [
+            [
+              "boring"
+            ]
+          ]
+        },
+        {
+          "prompt": "At last a ___ mouse came out. (tiny / brown — in order)",
+          "blanks": [
+            [
+              "tiny brown"
+            ]
+          ]
+        },
+        {
+          "prompt": "Everyone was ___ (disappoint).",
+          "blanks": [
+            [
+              "disappointed"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What are you interested in? (music)",
+          "answers": [
+            "I'm interested in music.",
+            "I am interested in music."
+          ]
+        },
+        {
+          "prompt": "What do you find boring? (long meetings)",
+          "answers": [
+            "I find long meetings boring.",
+            "Long meetings are boring."
+          ]
+        },
+        {
+          "prompt": "How well do you cook? (quite well)",
+          "answers": [
+            "I cook quite well."
+          ]
+        },
+        {
+          "prompt": "When do you feel tired? (after work)",
+          "answers": [
+            "I feel tired after work."
+          ]
+        },
+        {
+          "prompt": "What is the most exciting thing you have done? (climb a mountain)",
+          "answers": [
+            "The most exciting thing I have done is climb a mountain.",
+            "The most exciting thing I have done is climbing a mountain.",
+            "I have climbed a mountain."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Countrymen notice?",
+      "options": [
+        "The Mountains were in labour",
+        "A storm was coming",
+        "The river was dry"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What came out of the summits?",
+      "options": [
+        "Water",
+        "Birds",
+        "Smoke"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was the earth doing?",
+      "options": [
+        "Sleeping",
+        "Quaking",
+        "Burning"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the people feel sure of?",
+      "options": [
+        "Something horrible was going to happen",
+        "It would rain",
+        "A king would come"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did they do?",
+      "options": [
+        "They ran away",
+        "They climbed the mountains",
+        "They gathered together in one place"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What appeared after a more violent earthquake?",
+      "options": [
+        "A giant",
+        "A huge gap in the side of the Mountains",
+        "A lake"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the people do then?",
+      "options": [
+        "They fell on their knees and waited",
+        "They laughed",
+        "They went home"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What came out of the gap?",
+      "options": [
+        "A monster",
+        "A river of fire",
+        "A teeny, tiny mouse"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did they say ever after?",
+      "options": [
+        "\"Mice are brave\"",
+        "\"Much outcry, little outcome\"",
+        "\"Mountains are dangerous\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the moral mean?",
+      "options": [
+        "A lot of noise can lead to a small result",
+        "Small animals are strong",
+        "Never trust mountains"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Mountains in Labour. Then describe an event that was exciting at first but disappointing in the end.",
+    "mustUse": [
+      "two -ing adjectives and two -ed adjectives",
+      "two adverbs",
+      "one phrase with two adjectives in the right order"
+    ],
+    "modelAnswer": "The mountains shook loudly and smoke came out. The frightened villagers waited nervously for something terrible. In the end, only a tiny brown mouse came out. Last year our school announced a big, exciting concert. Everyone was excited and waited patiently for weeks. On the day, the famous singer didn’t come, and a local boy sang two songs badly. It was a disappointing evening, and we were all disappointed. Much noise, little result!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "98–101"
+}

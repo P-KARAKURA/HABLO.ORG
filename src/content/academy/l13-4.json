@@ -1,0 +1,636 @@
+{
+  "id": "l13-4",
+  "course": "m13",
+  "number": 4,
+  "title": "The Old Man and Death",
+  "summary": "An authentic Aesop fable. Word order (verb + object; place and time); still, yet, already; even; adverbs with the verb (always, often).",
+  "moral": "We would often be sorry if our wishes were gratified.",
+  "warmup": [
+    "Have you ever wished for something and then changed your mind?",
+    "What do you still do that you did as a child?"
+  ],
+  "story": {
+    "title": "The Old Man and Death",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "An old labourer, bent double with age and toil, was gathering sticks in a forest. At last he grew so tired and hopeless that he threw down the bundle of sticks, and cried out: “I cannot bear this life any longer. Ah, I wish Death would only come and take me!”",
+      "As he spoke, Death, a grisly skeleton, appeared and said to him: “What wouldst thou, Mortal? I heard thee call me.”",
+      "“Please, sir,” replied the woodcutter, “would you kindly help me to lift this faggot of sticks on to my shoulder?”"
+    ],
+    "moral": "We would often be sorry if our wishes were gratified.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "An old woodcutter is still working, although he is very old. He always carries heavy wood. Today he has already walked ten kilometres. He hasn’t eaten yet.",
+      "He is so tired that he even throws the wood down. \"I can’t do this any more. I wish Death would come and take me now!\" he cries.",
+      "Suddenly Death appears. \"You called me. What do you want?\" The old man is frightened. He doesn’t want to die yet! \"Er… could you help me to put this wood on my shoulder, please?\" We often don’t really want what we wish for."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "labourer",
+      "type": "n",
+      "meaning": "a person who does hard physical work",
+      "example": "An old labourer"
+    },
+    {
+      "word": "bent double",
+      "type": "phr",
+      "meaning": "bent forward very far",
+      "example": "bent double with age and toil"
+    },
+    {
+      "word": "toil",
+      "type": "n",
+      "meaning": "hard, tiring work",
+      "example": "with age and toil"
+    },
+    {
+      "word": "hopeless",
+      "type": "adj",
+      "meaning": "without hope",
+      "example": "so tired and hopeless"
+    },
+    {
+      "word": "bear",
+      "type": "v",
+      "meaning": "to accept something difficult",
+      "example": "I cannot bear this life any longer"
+    },
+    {
+      "word": "grisly",
+      "type": "adj",
+      "meaning": "very frightening, about death",
+      "example": "a grisly skeleton"
+    },
+    {
+      "word": "skeleton",
+      "type": "n",
+      "meaning": "all the bones of a body",
+      "example": "a grisly skeleton"
+    },
+    {
+      "word": "mortal",
+      "type": "n",
+      "meaning": "a human (who must die one day)",
+      "example": "What wouldst thou, Mortal?"
+    },
+    {
+      "word": "woodcutter",
+      "type": "n",
+      "meaning": "a person whose job is cutting wood",
+      "example": "replied the woodcutter"
+    },
+    {
+      "word": "gratify",
+      "type": "v",
+      "meaning": "(formal) to give someone what they want",
+      "example": "if our wishes were gratified"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Word order",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Verb + object stay together: \"He carries heavy wood every day.\" (not He carries every day heavy wood.)",
+            "Place before time: \"He worked in the forest all day.\"",
+            "always, often, never, usually, also, just: before the main verb, after be: \"He always carries wood.\" \"He is always tired.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Still, yet, already, even",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Word",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "still",
+              "continuing, not finished",
+              "He is still working."
+            ],
+            [
+              "yet",
+              "until now (questions and negatives, end of sentence)",
+              "He hasn’t eaten yet. Has Death come yet?"
+            ],
+            [
+              "already",
+              "sooner than expected",
+              "He has already walked ten kilometres."
+            ],
+            [
+              "even",
+              "surprising",
+              "He even threw the wood down. Even Death was surprised."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Word order",
+      "instructions": "Put the words in the correct order.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "carries / every day / he / heavy wood",
+          "answers": [
+            "He carries heavy wood every day."
+          ]
+        },
+        {
+          "prompt": "in the forest / all day / worked / he",
+          "answers": [
+            "He worked in the forest all day."
+          ]
+        },
+        {
+          "prompt": "always / tired / is / the old man",
+          "answers": [
+            "The old man is always tired."
+          ]
+        },
+        {
+          "prompt": "often / we / football / play / on Sundays",
+          "answers": [
+            "We often play football on Sundays."
+          ]
+        },
+        {
+          "prompt": "to school / every morning / I / walk",
+          "answers": [
+            "I walk to school every morning."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Where does the adverb go?",
+      "instructions": "Choose the correct sentence.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "She never eats meat.",
+            "She eats never meat."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "He is always late.",
+            "He always is late."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "I like very much fables.",
+            "I like fables very much."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "We have just arrived.",
+            "We have arrived just."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "They also speak French.",
+            "They speak also French."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Still, yet or already?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "He is old, but he is ___ working.",
+          "options": [
+            "still",
+            "yet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Has Death come ___?",
+          "options": [
+            "yet",
+            "still"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He has ___ walked ten kilometres today. It’s only 9 am!",
+          "options": [
+            "already",
+            "yet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I haven’t finished my homework ___.",
+          "options": [
+            "yet",
+            "already"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Are you ___ living in Musanze?",
+          "options": [
+            "still",
+            "already"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Do you want lunch?\" \"No thanks, I’ve ___ eaten.\"",
+          "options": [
+            "already",
+            "yet"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Even",
+      "instructions": "Add even to the sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He threw the wood down.",
+          "answers": [
+            "He even threw the wood down."
+          ]
+        },
+        {
+          "prompt": "Death was surprised.",
+          "answers": [
+            "Even Death was surprised."
+          ]
+        },
+        {
+          "prompt": "She works on Sundays.",
+          "answers": [
+            "She even works on Sundays."
+          ]
+        },
+        {
+          "prompt": "My grandmother uses WhatsApp.",
+          "answers": [
+            "Even my grandmother uses WhatsApp."
+          ]
+        },
+        {
+          "prompt": "He didn’t say thank you.",
+          "answers": [
+            "He didn't even say thank you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Complete with still, yet or already",
+      "instructions": "Write the word.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Is it ___ raining? I want to go out.",
+          "blanks": [
+            [
+              "still"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’ve ___ read this fable twice.",
+          "blanks": [
+            [
+              "already"
+            ]
+          ]
+        },
+        {
+          "prompt": "Have you met the new teacher ___?",
+          "blanks": [
+            [
+              "yet"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ hasn’t called me.",
+          "blanks": [
+            [
+              "still"
+            ]
+          ]
+        },
+        {
+          "prompt": "We don’t know the results ___.",
+          "blanks": [
+            [
+              "yet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He carries every day heavy wood.",
+          "answers": [
+            "He carries heavy wood every day."
+          ]
+        },
+        {
+          "prompt": "I have finished yet my work.",
+          "answers": [
+            "I have already finished my work.",
+            "I haven't finished my work yet."
+          ]
+        },
+        {
+          "prompt": "She is yet working at the bank.",
+          "answers": [
+            "She is still working at the bank."
+          ]
+        },
+        {
+          "prompt": "I go always to church on Sunday.",
+          "answers": [
+            "I always go to church on Sunday."
+          ]
+        },
+        {
+          "prompt": "Even he didn’t say goodbye. (he didn’t say goodbye — surprising)",
+          "answers": [
+            "He didn't even say goodbye."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The old man",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The old man was ___ working, although he was very old.",
+          "blanks": [
+            [
+              "still"
+            ]
+          ]
+        },
+        {
+          "prompt": "He had ___ walked a long way that morning.",
+          "blanks": [
+            [
+              "already"
+            ]
+          ]
+        },
+        {
+          "prompt": "He hadn’t eaten anything ___.",
+          "blanks": [
+            [
+              "yet"
+            ]
+          ]
+        },
+        {
+          "prompt": "He was so tired that he ___ threw down the wood.",
+          "blanks": [
+            [
+              "even"
+            ]
+          ]
+        },
+        {
+          "prompt": "He didn’t want to die ___!",
+          "blanks": [
+            [
+              "yet"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Do you still live with your parents? (yes)",
+          "answers": [
+            "Yes, I still live with my parents."
+          ]
+        },
+        {
+          "prompt": "Have you finished this course yet? (no)",
+          "answers": [
+            "No, I haven't finished it yet.",
+            "No, I haven't finished this course yet.",
+            "No, not yet."
+          ]
+        },
+        {
+          "prompt": "Have you already eaten today? (yes)",
+          "answers": [
+            "Yes, I have already eaten today.",
+            "Yes, I've already eaten."
+          ]
+        },
+        {
+          "prompt": "How often do you read in English? (usually / every evening)",
+          "answers": [
+            "I usually read in English every evening."
+          ]
+        },
+        {
+          "prompt": "What do you still do from your childhood? (play football)",
+          "answers": [
+            "I still play football."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who was the old man?",
+      "options": [
+        "A labourer, a woodcutter",
+        "A king",
+        "A farmer with cows"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What was he doing in the forest?",
+      "options": [
+        "Hunting",
+        "Sleeping",
+        "Gathering sticks"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why was he bent double?",
+      "options": [
+        "He was hurt by a tree",
+        "Because of age and toil",
+        "He was looking for money"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he do when he was too tired?",
+      "options": [
+        "He threw down the bundle of sticks",
+        "He went home",
+        "He asked a friend for help"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he wish for?",
+      "options": [
+        "More money",
+        "A new house",
+        "That Death would come and take him"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who appeared?",
+      "options": [
+        "His son",
+        "Death, a grisly skeleton",
+        "A kind fairy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did Death ask?",
+      "options": [
+        "What he wanted",
+        "Who he was",
+        "Where he lived"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the old man ask Death to do?",
+      "options": [
+        "Take him away",
+        "Give him a new life",
+        "Help him lift the sticks onto his shoulder"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why did he change his request?",
+      "options": [
+        "Death was kind",
+        "He did not really want to die",
+        "He forgot his wish"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "We would often be sorry if our wishes were gratified",
+        "Death is kind",
+        "Old men should not work"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Old Man and Death. Then talk about your life now: what you still do, what you have already done this year, and what you haven’t done yet.",
+    "mustUse": [
+      "still, yet and already",
+      "even",
+      "adverbs of frequency in the right place"
+    ],
+    "modelAnswer": "An old woodcutter was so tired that he wished Death would come. When Death really appeared, he was frightened, and he only asked for help to lift his wood. I am twenty-two and I still live with my parents. This year I have already finished my first year at college and I have even started a small business selling juice. I always get up at six. But I haven’t bought my own house yet, and I haven’t visited Nairobi yet. Maybe next year!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "109–112"
+}

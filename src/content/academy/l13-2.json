@@ -1,0 +1,636 @@
+{
+  "id": "l13-2",
+  "course": "m13",
+  "number": 2,
+  "title": "The Tree and the Reed",
+  "summary": "An authentic Aesop fable. So and such; enough and too; quite, pretty, rather and fairly.",
+  "moral": "Obscurity often brings safety.",
+  "warmup": [
+    "Is it better to be strong and proud or small and flexible?",
+    "Describe a storm you remember."
+  ],
+  "story": {
+    "title": "The Tree and the Reed",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "“Well, little one,” said a Tree to a Reed that was growing at its foot, “why do you not plant your feet deeply in the ground, and raise your head boldly in the air as I do?”",
+      "“I am contented with my lot,” said the Reed. “I may not be so grand, but I think I am safer.”",
+      "“Safe!” sneered the Tree. “Who shall pluck me up by the roots or bow my head to the ground?” But it soon had to repent of its boasting, for a hurricane arose which tore it up from its roots, and cast it a useless log on the ground, while the little Reed, bending to the force of the wind, soon stood upright again when the storm had passed over."
+    ],
+    "moral": "Obscurity often brings safety.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A tall Tree laughs at a little Reed. \"You are so small and weak! Why don’t you stand up straight like me? I am strong enough to stand against anything.\"",
+      "\"I’m quite happy as I am,\" says the Reed. \"I’m not big enough to be grand, but I think I’m safer.\" \"Safe? You are such a silly plant!\" says the Tree.",
+      "Then a terrible storm comes. The wind is too strong for the proud Tree. It falls to the ground. But the Reed bends with the wind and stands up again after the storm. Sometimes it is safer to be small."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "reed",
+      "type": "n",
+      "meaning": "a tall, thin grass that grows near water",
+      "example": "said a Tree to a Reed"
+    },
+    {
+      "word": "plant",
+      "type": "v",
+      "meaning": "to put firmly in the ground",
+      "example": "plant your feet deeply in the ground"
+    },
+    {
+      "word": "boldly",
+      "type": "adv",
+      "meaning": "in a brave, confident way",
+      "example": "raise your head boldly in the air"
+    },
+    {
+      "word": "contented",
+      "type": "adj",
+      "meaning": "happy and satisfied",
+      "example": "I am contented with my lot"
+    },
+    {
+      "word": "grand",
+      "type": "adj",
+      "meaning": "impressive and important",
+      "example": "I may not be so grand"
+    },
+    {
+      "word": "sneer",
+      "type": "v",
+      "meaning": "to speak in a proud, unkind way",
+      "example": "sneered the Tree"
+    },
+    {
+      "word": "pluck",
+      "type": "v",
+      "meaning": "to pull out quickly",
+      "example": "Who shall pluck me up by the roots"
+    },
+    {
+      "word": "boast",
+      "type": "v",
+      "meaning": "to talk too proudly about yourself",
+      "example": "repent of its boasting"
+    },
+    {
+      "word": "hurricane",
+      "type": "n",
+      "meaning": "a very strong, violent storm",
+      "example": "a hurricane arose"
+    },
+    {
+      "word": "bend",
+      "type": "v",
+      "meaning": "to become curved; not straight",
+      "example": "bending to the force of the wind"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "So and such",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "so + adjective / adverb",
+              "You are so small. It happened so quickly."
+            ],
+            [
+              "such (a / an) + (adjective) + noun",
+              "You are such a silly plant. It was such bad weather."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "So / such ... that: \"The wind was so strong that the Tree fell.\" \"It was such a strong wind that the Tree fell.\""
+        }
+      ]
+    },
+    {
+      "title": "Enough, too; quite, pretty, rather",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "adjective + enough: strong enough, big enough. enough + noun: enough money.",
+            "too + adjective = more than OK: The wind was too strong for the Tree.",
+            "quite / pretty / fairly = a little less than very: I’m quite happy. It’s pretty cold.",
+            "rather = often for something negative or surprising: It’s rather expensive."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "So or such?",
+      "instructions": "Choose so or such.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "You are ___ small!",
+          "options": [
+            "so",
+            "such"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It was ___ a terrible storm.",
+          "options": [
+            "such",
+            "so"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Tree was ___ proud.",
+          "options": [
+            "so",
+            "such"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They are ___ nice people.",
+          "options": [
+            "such",
+            "so"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why are you walking ___ slowly?",
+          "options": [
+            "so",
+            "such"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ve never seen ___ a big tree.",
+          "options": [
+            "such",
+            "so"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "So / such ... that",
+      "instructions": "Join the sentences.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The wind was very strong. The Tree fell. (so)",
+          "answers": [
+            "The wind was so strong that the Tree fell."
+          ]
+        },
+        {
+          "prompt": "It was a very hot day. We stayed inside. (such)",
+          "answers": [
+            "It was such a hot day that we stayed inside."
+          ]
+        },
+        {
+          "prompt": "I was very tired. I fell asleep in class. (so)",
+          "answers": [
+            "I was so tired that I fell asleep in class."
+          ]
+        },
+        {
+          "prompt": "It was a very good film. We watched it twice. (such)",
+          "answers": [
+            "It was such a good film that we watched it twice."
+          ]
+        },
+        {
+          "prompt": "She spoke very fast. I didn’t understand. (so)",
+          "answers": [
+            "She spoke so fast that I didn't understand."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Too or enough?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The wind was ___ for the Tree.",
+          "options": [
+            "too strong",
+            "strong enough"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Reed is ___ to bend.",
+          "options": [
+            "flexible enough",
+            "too flexible"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I can’t buy it. I don’t have ___.",
+          "options": [
+            "enough money",
+            "money enough"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This tea is ___ to drink. Wait a minute.",
+          "options": [
+            "too hot",
+            "hot enough"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He isn’t ___ to drive. He’s 15.",
+          "options": [
+            "old enough",
+            "enough old"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Rewrite with too or enough",
+      "instructions": "Rewrite the sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The box is very heavy. I can’t carry it. (too)",
+          "answers": [
+            "The box is too heavy for me to carry.",
+            "The box is too heavy to carry."
+          ]
+        },
+        {
+          "prompt": "She is tall. She can reach the shelf. (enough)",
+          "answers": [
+            "She is tall enough to reach the shelf."
+          ]
+        },
+        {
+          "prompt": "I am very tired. I can’t walk. (too)",
+          "answers": [
+            "I am too tired to walk.",
+            "I'm too tired to walk."
+          ]
+        },
+        {
+          "prompt": "The water isn’t warm. We can’t swim. (enough)",
+          "answers": [
+            "The water isn't warm enough to swim in.",
+            "The water isn't warm enough to swim."
+          ]
+        },
+        {
+          "prompt": "We have time. We can have lunch. (enough)",
+          "answers": [
+            "We have enough time to have lunch.",
+            "We have enough time for lunch."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Quite, pretty, rather",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"How was the exam?\" \"___ easy, actually. I think I passed.\"",
+          "options": [
+            "Pretty",
+            "Too"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "That phone is ___ expensive. I didn’t expect that price.",
+          "options": [
+            "rather",
+            "enough"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m ___ happy here. It’s not perfect, but it’s good.",
+          "options": [
+            "quite",
+            "such"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It’s ___ cold today. Take a jacket.",
+          "options": [
+            "pretty",
+            "so a"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The film was ___ long, but I enjoyed it.",
+          "options": [
+            "rather",
+            "such"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "It was so a good day.",
+          "answers": [
+            "It was such a good day.",
+            "It was so good a day."
+          ]
+        },
+        {
+          "prompt": "He is enough old to vote.",
+          "answers": [
+            "He is old enough to vote."
+          ]
+        },
+        {
+          "prompt": "The coffee is too much hot.",
+          "answers": [
+            "The coffee is too hot."
+          ]
+        },
+        {
+          "prompt": "I don’t have money enough.",
+          "answers": [
+            "I don't have enough money."
+          ]
+        },
+        {
+          "prompt": "She is such kind.",
+          "answers": [
+            "She is so kind.",
+            "She is such a kind person."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Tree and the Reed",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"You are ___ small and weak!\" said the Tree.",
+          "blanks": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I am strong ___ to stand against any storm.\"",
+          "blanks": [
+            [
+              "enough"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"You are ___ a silly little plant.\"",
+          "blanks": [
+            [
+              "such"
+            ]
+          ]
+        },
+        {
+          "prompt": "But the wind was ___ strong for the Tree.",
+          "blanks": [
+            [
+              "too"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Reed was flexible ___ to bend and survive.",
+          "blanks": [
+            [
+              "enough"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Are you old enough to drive? (yes)",
+          "answers": [
+            "Yes, I'm old enough to drive.",
+            "Yes, I am old enough to drive.",
+            "Yes, I am."
+          ]
+        },
+        {
+          "prompt": "Was the last exam easy? (quite)",
+          "answers": [
+            "It was quite easy.",
+            "Yes, it was quite easy."
+          ]
+        },
+        {
+          "prompt": "Why didn’t you buy it? (too expensive)",
+          "answers": [
+            "It was too expensive.",
+            "Because it was too expensive."
+          ]
+        },
+        {
+          "prompt": "How was your weekend? (such a nice weekend)",
+          "answers": [
+            "It was such a nice weekend.",
+            "I had such a nice weekend."
+          ]
+        },
+        {
+          "prompt": "Do you have enough time to study? (no / not enough)",
+          "answers": [
+            "No, I don't have enough time to study.",
+            "No, I don't have enough time."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where was the Reed growing?",
+      "options": [
+        "At the foot of the Tree",
+        "On a mountain",
+        "In a garden"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Tree tell the Reed to do?",
+      "options": [
+        "Move to the river",
+        "Grow leaves",
+        "Plant its feet deeply and raise its head boldly"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Reed feel about its life?",
+      "options": [
+        "Angry",
+        "Contented with its lot",
+        "Unhappy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did the Reed think it was better off?",
+      "options": [
+        "It was safer",
+        "It was taller",
+        "It was older"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How did the Tree answer?",
+      "options": [
+        "It agreed",
+        "It cried",
+        "It sneered"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Tree say nobody could do?",
+      "options": [
+        "Cut its leaves",
+        "Pluck it up by the roots",
+        "Climb it"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What came then?",
+      "options": [
+        "A hurricane",
+        "A fire",
+        "A woodcutter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to the Tree?",
+      "options": [
+        "It bent and survived",
+        "It grew taller",
+        "It was torn up from its roots"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Reed do?",
+      "options": [
+        "It flew away",
+        "It bent to the wind and stood up again",
+        "It was broken"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Obscurity often brings safety",
+        "Big trees are best",
+        "Storms are rare"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Tree and the Reed. Then talk about a time when being flexible helped you, or being too proud hurt you.",
+    "mustUse": [
+      "so or such",
+      "too or enough",
+      "quite, pretty or rather"
+    ],
+    "modelAnswer": "A proud Tree laughed at a little Reed and called it weak. The Reed said it was quite happy and safer. Then a hurricane came. The wind was too strong for the Tree, and it fell. The Reed bent and stood up again. Last year my plans changed suddenly. I wanted to study medicine, but my marks weren’t high enough. I was so sad. But I was flexible enough to choose nursing, and now I’m pretty happy. It was such a good decision.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "102–104"
+}

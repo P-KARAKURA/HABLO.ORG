@@ -1,0 +1,673 @@
+{
+  "id": "l13-3",
+  "course": "m13",
+  "number": 3,
+  "title": "The Frog and the Ox",
+  "summary": "An authentic Aesop fable. Comparatives (bigger, more beautiful); as ... as; superlatives (the biggest, the most).",
+  "moral": "Self-conceit may lead to self-destruction.",
+  "warmup": [
+    "Do you compare yourself to other people? Is it helpful?",
+    "Who is the tallest person in your family?"
+  ],
+  "story": {
+    "title": "The Frog and the Ox",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "“Oh Father,” said a little Frog to the big one sitting by the side of a pool, “I have seen such a terrible monster! It was as big as a mountain, with horns on its head, and a long tail, and it had hoofs divided in two.”",
+      "“Tush, child, tush,” said the old Frog, “that was only Farmer White’s Ox. It isn’t so big either; he may be a little bit taller than I, but I could easily make myself quite as broad; just you see.” So he blew himself out, and blew himself out, and blew himself out. “Was he as big as that?” asked he.",
+      "“Oh, much bigger than that,” said the young Frog.",
+      "Again the old one blew himself out, and asked the young one if the Ox was as big as that.",
+      "“Bigger, father, bigger,” was the reply.",
+      "So the Frog took a deep breath, and blew and blew and blew, and swelled and swelled and swelled. And then he said: “I’m sure the Ox is not as big as this. But at this moment he burst."
+    ],
+    "moral": "Self-conceit may lead to self-destruction.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A little Frog runs to his father. \"I saw a monster! It was bigger than a mountain!\" \"That was only the Ox,\" says the old Frog. \"He isn’t much bigger than me. I can make myself as big as he is.\"",
+      "He breathes in and puffs himself up. \"Was it as big as this?\" \"Oh, much bigger, Father!\" He puffs himself up more. \"Bigger than this?\" \"Even bigger!\"",
+      "The proud Frog takes the deepest breath of his life. \"I’m sure the Ox is not as big as this!\" he says. And he bursts. Thinking you are greater than you are can destroy you."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "monster",
+      "type": "n",
+      "meaning": "a large, frightening creature",
+      "example": "such a terrible monster"
+    },
+    {
+      "word": "horn",
+      "type": "n",
+      "meaning": "a hard, pointed thing on an animal’s head",
+      "example": "with horns on its head"
+    },
+    {
+      "word": "hoof",
+      "type": "n",
+      "meaning": "the hard foot of a cow or horse (plural: hoofs or hooves)",
+      "example": "it had hoofs divided in two"
+    },
+    {
+      "word": "tush",
+      "type": "excl",
+      "meaning": "(old use) nonsense!",
+      "example": "Tush, child, tush"
+    },
+    {
+      "word": "broad",
+      "type": "adj",
+      "meaning": "wide",
+      "example": "make myself quite as broad"
+    },
+    {
+      "word": "blow out",
+      "type": "phr v",
+      "meaning": "to fill with air (here: to puff yourself up)",
+      "example": "he blew himself out"
+    },
+    {
+      "word": "breath",
+      "type": "n",
+      "meaning": "air taken into the body",
+      "example": "took a deep breath"
+    },
+    {
+      "word": "swell",
+      "type": "v",
+      "meaning": "to become bigger",
+      "example": "swelled and swelled"
+    },
+    {
+      "word": "burst",
+      "type": "v",
+      "meaning": "to break open suddenly",
+      "example": "at this moment he burst"
+    },
+    {
+      "word": "self-conceit",
+      "type": "n",
+      "meaning": "too high an opinion of yourself",
+      "example": "Self-conceit may lead to self-destruction"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Comparatives and as ... as",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Adjective",
+            "Comparative",
+            "Superlative"
+          ],
+          "rows": [
+            [
+              "big",
+              "bigger",
+              "the biggest"
+            ],
+            [
+              "tall",
+              "taller",
+              "the tallest"
+            ],
+            [
+              "easy",
+              "easier",
+              "the easiest"
+            ],
+            [
+              "beautiful",
+              "more beautiful",
+              "the most beautiful"
+            ],
+            [
+              "good / bad",
+              "better / worse",
+              "the best / the worst"
+            ],
+            [
+              "far",
+              "further / farther",
+              "the furthest"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "much / a lot / a little / a bit + comparative: much bigger, a bit taller.",
+            "as ... as = the same: \"I’m as big as the Ox.\" not as ... as = less: \"The Frog is not as big as the Ox.\"",
+            "the + comparative, the + comparative: \"The more he blew, the bigger he got.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Superlatives",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "the + superlative + in (places, groups) / of (periods): the biggest animal in the field; the best day of my life. Often with the present perfect: the biggest animal I have ever seen."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Comparatives",
+      "instructions": "Write the comparative.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Ox is ___ (big) than the Frog.",
+          "blanks": [
+            [
+              "bigger"
+            ]
+          ]
+        },
+        {
+          "prompt": "A mountain is ___ (high) than a hill.",
+          "blanks": [
+            [
+              "higher"
+            ]
+          ]
+        },
+        {
+          "prompt": "English is ___ (easy) than I thought.",
+          "blanks": [
+            [
+              "easier"
+            ]
+          ]
+        },
+        {
+          "prompt": "This fable is ___ (interesting) than the last one.",
+          "blanks": [
+            [
+              "more interesting"
+            ]
+          ]
+        },
+        {
+          "prompt": "Today is ___ (bad) than yesterday.",
+          "blanks": [
+            [
+              "worse"
+            ]
+          ]
+        },
+        {
+          "prompt": "My house is ___ (far) from school than yours.",
+          "blanks": [
+            [
+              "further",
+              "farther"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Superlatives",
+      "instructions": "Write the superlative.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Ox is ___ (big) animal on the farm.",
+          "blanks": [
+            [
+              "the biggest"
+            ]
+          ]
+        },
+        {
+          "prompt": "This is ___ (good) day of my life!",
+          "blanks": [
+            [
+              "the best"
+            ]
+          ]
+        },
+        {
+          "prompt": "Kigali is ___ (large) city in Rwanda.",
+          "blanks": [
+            [
+              "the largest"
+            ]
+          ]
+        },
+        {
+          "prompt": "She is ___ (intelligent) student in the class.",
+          "blanks": [
+            [
+              "the most intelligent"
+            ]
+          ]
+        },
+        {
+          "prompt": "That was ___ (bad) film I have ever seen.",
+          "blanks": [
+            [
+              "the worst"
+            ]
+          ]
+        },
+        {
+          "prompt": "Mount Karisimbi is ___ (high) mountain in Rwanda.",
+          "blanks": [
+            [
+              "the highest"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "As ... as",
+      "instructions": "Rewrite with (not) as ... as.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Frog is smaller than the Ox.",
+          "answers": [
+            "The Frog is not as big as the Ox.",
+            "The Frog isn't as big as the Ox."
+          ]
+        },
+        {
+          "prompt": "My brother and I are the same height.",
+          "answers": [
+            "My brother is as tall as me.",
+            "I am as tall as my brother.",
+            "My brother is as tall as I am."
+          ]
+        },
+        {
+          "prompt": "The bus is slower than the moto.",
+          "answers": [
+            "The bus is not as fast as the moto.",
+            "The bus isn't as fast as the moto."
+          ]
+        },
+        {
+          "prompt": "Huye is smaller than Kigali.",
+          "answers": [
+            "Huye is not as big as Kigali.",
+            "Huye isn't as big as Kigali.",
+            "Huye is not as large as Kigali."
+          ]
+        },
+        {
+          "prompt": "Today is as hot as yesterday. (same)",
+          "answers": [
+            "Today is as hot as yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Much, a bit, even",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"Was it as big as this?\" \"Oh, ___ bigger than that!\"",
+          "options": [
+            "much",
+            "very"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Ox is ___ taller than the Frog. (a big difference)",
+          "options": [
+            "a lot",
+            "a bit"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This shirt is ___ cheaper than that one. (a small difference)",
+          "options": [
+            "a bit",
+            "much more"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Bigger than this?\" \"___ bigger!\"",
+          "options": [
+            "Even",
+            "Very"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The test was ___ easier than I expected.",
+          "options": [
+            "much",
+            "very"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "The more ..., the ...",
+      "instructions": "Join with the + comparative.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He blew more. He got bigger.",
+          "answers": [
+            "The more he blew, the bigger he got."
+          ]
+        },
+        {
+          "prompt": "You practise more. You speak better.",
+          "answers": [
+            "The more you practise, the better you speak."
+          ]
+        },
+        {
+          "prompt": "We left earlier. We arrived sooner.",
+          "answers": [
+            "The earlier we left, the sooner we arrived."
+          ]
+        },
+        {
+          "prompt": "The phone is cheaper. It is worse.",
+          "answers": [
+            "The cheaper the phone, the worse it is.",
+            "The cheaper the phone is, the worse it is."
+          ]
+        },
+        {
+          "prompt": "You study harder. You learn more.",
+          "answers": [
+            "The harder you study, the more you learn."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The Ox is more big than the Frog.",
+          "answers": [
+            "The Ox is bigger than the Frog."
+          ]
+        },
+        {
+          "prompt": "She is the most tall girl in class.",
+          "answers": [
+            "She is the tallest girl in class.",
+            "She is the tallest girl in the class."
+          ]
+        },
+        {
+          "prompt": "This is the better day of my life.",
+          "answers": [
+            "This is the best day of my life."
+          ]
+        },
+        {
+          "prompt": "He is as strong than his father.",
+          "answers": [
+            "He is as strong as his father.",
+            "He is stronger than his father."
+          ]
+        },
+        {
+          "prompt": "Today is more hotter than yesterday.",
+          "answers": [
+            "Today is hotter than yesterday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "By the pool",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"I saw a monster ___ than a mountain!\" (big)",
+          "blanks": [
+            [
+              "bigger"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I can make myself ___ big as the Ox,\" said the old Frog.",
+          "blanks": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Was it as big ___ this?\"",
+          "blanks": [
+            [
+              "as"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Oh, much ___ than that, Father!\" (big)",
+          "blanks": [
+            [
+              "bigger"
+            ]
+          ]
+        },
+        {
+          "prompt": "He took ___ deepest breath of his life.",
+          "blanks": [
+            [
+              "the"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Who is the tallest in your family? (my father)",
+          "answers": [
+            "My father is the tallest in my family.",
+            "My father is the tallest."
+          ]
+        },
+        {
+          "prompt": "Is English easier than French for you? (yes)",
+          "answers": [
+            "Yes, English is easier than French for me.",
+            "Yes, English is easier than French."
+          ]
+        },
+        {
+          "prompt": "What is the best film you have ever seen? (Black Panther)",
+          "answers": [
+            "The best film I have ever seen is Black Panther.",
+            "Black Panther is the best film I have ever seen."
+          ]
+        },
+        {
+          "prompt": "Are you as old as your best friend? (no / younger)",
+          "answers": [
+            "No, I'm younger than my best friend.",
+            "No, I am not as old as my best friend.",
+            "No, I'm younger."
+          ]
+        },
+        {
+          "prompt": "Which is the most beautiful place in your country? (Lake Kivu)",
+          "answers": [
+            "Lake Kivu is the most beautiful place in my country.",
+            "The most beautiful place in my country is Lake Kivu."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who did the little Frog speak to?",
+      "options": [
+        "His father, the big Frog",
+        "The Ox",
+        "His mother"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the little Frog say he saw?",
+      "options": [
+        "A big fish",
+        "A mountain",
+        "A terrible monster"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How big did he say it was?",
+      "options": [
+        "As big as a house",
+        "As big as a mountain",
+        "As big as a tree"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What was it really?",
+      "options": [
+        "Farmer White’s Ox",
+        "A bear",
+        "A horse"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the old Frog say he could do?",
+      "options": [
+        "Jump over the Ox",
+        "Frighten the Ox",
+        "Make himself as broad as the Ox"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he do?",
+      "options": [
+        "He ran away",
+        "He blew himself out",
+        "He went to see the Ox"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the young Frog say the first time?",
+      "options": [
+        "\"Oh, much bigger than that\"",
+        "\"Yes, exactly like that\"",
+        "\"Smaller\""
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the young Frog answer the second time?",
+      "options": [
+        "\"That’s right\"",
+        "\"Stop now\"",
+        "\"Bigger, father, bigger\""
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened to the old Frog?",
+      "options": [
+        "He fell asleep",
+        "He burst",
+        "He became as big as the Ox"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Self-conceit may lead to self-destruction",
+        "Oxen are monsters",
+        "Frogs can grow very big"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Frog and the Ox. Then compare yourself now with five years ago, and talk about the best thing in your life.",
+    "mustUse": [
+      "three comparatives",
+      "one as ... as or not as ... as",
+      "two superlatives"
+    ],
+    "modelAnswer": "A little Frog saw an Ox and said it was bigger than a mountain. His proud father puffed himself up to be as big as the Ox. The young Frog kept saying, \"Much bigger!\" The old Frog blew so much that he burst. Five years ago I was shorter and much shyer than now. My English was not as good as it is today. Now I am more confident and a bit wiser. The best thing in my life is my family, and the happiest day was my sister’s wedding.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "105–108"
+}
