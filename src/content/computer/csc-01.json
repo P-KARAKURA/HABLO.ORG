@@ -1,0 +1,26 @@
+{
+  "id": "csc-01",
+  "code": "CSC-01",
+  "title": "Basic Computer Skills and Coding",
+  "level": "New track",
+  "status": "locked",
+  "description": "From switching on a computer to building your own web page, taught in simple English.",
+  "modules": [
+    { "number": 1, "title": "Meet the computer", "device": "Phone or computer", "project": "Draw and label your own computer set-up",
+      "lessons": ["1.1 Parts of a computer and turning it on and off", "1.2 Mouse, touchpad and keyboard", "1.3 Files and folders: save, find, rename, delete"] },
+    { "number": 2, "title": "Typing and documents", "device": "Computer", "project": "Write and save a one-page CV",
+      "lessons": ["2.1 Touch typing: home row and speed practice", "2.2 Writing a document: type, edit, copy and paste", "2.3 Formatting, saving as PDF and printing"] },
+    { "number": 3, "title": "Internet and email", "device": "Phone or computer", "project": "Send a job application email with your CV attached",
+      "lessons": ["3.1 Browsers, links and web addresses", "3.2 Searching well and checking if a page is true", "3.3 Email: write, reply, attach a file, polite style"] },
+    { "number": 4, "title": "Staying safe online", "device": "Phone or computer", "project": "Make a safety checklist for your family",
+      "lessons": ["4.1 Strong passwords and two-step sign-in", "4.2 Scams, fake messages and mobile money fraud", "4.3 Privacy: what to share and what to keep"] },
+    { "number": 5, "title": "Spreadsheets", "device": "Computer", "project": "Build a monthly budget sheet",
+      "lessons": ["5.1 Rows, columns and cells", "5.2 Simple formulas: SUM, AVERAGE, percent", "5.3 Sorting, filtering and a simple chart"] },
+    { "number": 6, "title": "Thinking like a programmer", "device": "Computer", "project": "Write the steps for a small game, then build it with blocks",
+      "lessons": ["6.1 Algorithms: steps in the right order", "6.2 Loops and conditions (if, else, repeat)", "6.3 Finding and fixing mistakes (debugging)"] },
+    { "number": 7, "title": "Your first web page: HTML and CSS", "device": "Computer", "project": "A personal web page about you",
+      "lessons": ["7.1 HTML: headings, paragraphs, links, images", "7.2 CSS: colours, fonts and spacing", "7.3 Lists, tables and a page that works on phones"] },
+    { "number": 8, "title": "Making pages do things: JavaScript", "device": "Computer", "project": "Publish your web CV online for free",
+      "lessons": ["8.1 Variables, numbers and text", "8.2 Buttons and events: make the page react", "8.3 Final project: publish your web CV"] }
+  ]
+}

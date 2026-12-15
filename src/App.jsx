@@ -15,6 +15,7 @@ import Onboarding from './screens/Onboarding'
 import AppShell from './screens/AppShell'
 import Home from './screens/Home'
 import Courses from './screens/Courses'
+import LockedCourses from './components/LockedCourses'
 import CoursePage from './screens/CoursePage'
 import UnitPage from './screens/UnitPage'
 import ProgressScreen from './screens/Progress'
@@ -74,7 +75,12 @@ function Router() {
   let content
   switch (page) {
     case 'courses':
-      content = <Courses />
+      content = (
+        <>
+          <Courses />
+          <LockedCourses />
+        </>
+      )
       break
     case 'course':
       content = <CoursePage courseId={params[0]} />
