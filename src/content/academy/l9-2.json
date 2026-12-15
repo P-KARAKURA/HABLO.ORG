@@ -1,0 +1,645 @@
+{
+  "id": "l9-2",
+  "course": "m09",
+  "number": 2,
+  "title": "The Hare With Many Friends",
+  "summary": "An authentic Aesop fable. Remember, regret, try and need (+ -ing or to); like, would like; prefer, would rather.",
+  "moral": "He that has many friends, has no friends.",
+  "warmup": [
+    "How many real friends do you have? How do you know they are real?",
+    "Would you rather have many friends or a few good ones?"
+  ],
+  "story": {
+    "title": "The Hare With Many Friends",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Hare was very popular with the other beasts who all claimed to be her friends. But one day she heard the hounds approaching and hoped to escape them by the aid of her many Friends. So, she went to the horse, and asked him to carry her away from the hounds on his back. But he declined, stating that he had important work to do for his master. “He felt sure,” he said, “that all her other friends would come to her assistance.” She then applied to the bull, and hoped that he would repel the hounds with his horns. The bull replied: “I am very sorry, but I have an appointment with a lady; but I feel sure that our friend the goat will do what you want.” The goat, however, feared that his back might do her some harm if he took her upon it. The ram, he felt sure, was the proper friend to apply to. So she went to the ram and told him the case. The ram replied: “Another time, my dear friend. I do not like to interfere on the present occasion, as hounds have been known to eat sheep as well as hares.” The Hare then applied, as a last hope, to the calf, who regretted that he was unable to help her, as he did not like to take the responsibility upon himself, as so many older persons than himself had declined the task. By this time the hounds were quite near, and the Hare took to her heels and luckily escaped."
+    ],
+    "moral": "He that has many friends, has no friends.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Hare has many friends, or so she thinks. One day she hears the hounds. \"I need to find help,\" she thinks. \"I’ll try asking my friends.\"",
+      "The Horse says, \"I’d like to help, but I have work to do.\" The Bull says, \"I’d rather not. I have an appointment.\" The Goat, the Ram and the Calf all prefer staying out of trouble. \"I regret to say I can’t help,\" says the Calf.",
+      "So the Hare runs for her life and escapes. \"I remember thinking I had many friends,\" she says. \"Now I know: when you have many friends, you may have no friends.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "popular",
+      "type": "adj",
+      "meaning": "liked by many people",
+      "example": "A Hare was very popular"
+    },
+    {
+      "word": "claim",
+      "type": "v",
+      "meaning": "to say that something is true",
+      "example": "who all claimed to be her friends"
+    },
+    {
+      "word": "hound",
+      "type": "n",
+      "meaning": "a dog used for hunting",
+      "example": "she heard the hounds approaching"
+    },
+    {
+      "word": "decline",
+      "type": "v",
+      "meaning": "to say no politely",
+      "example": "But he declined"
+    },
+    {
+      "word": "assistance",
+      "type": "n",
+      "meaning": "help",
+      "example": "come to her assistance"
+    },
+    {
+      "word": "apply to",
+      "type": "v",
+      "meaning": "to ask someone formally for something",
+      "example": "She then applied to the bull"
+    },
+    {
+      "word": "appointment",
+      "type": "n",
+      "meaning": "an arranged meeting",
+      "example": "I have an appointment with a lady"
+    },
+    {
+      "word": "interfere",
+      "type": "v",
+      "meaning": "to get involved in other people’s business",
+      "example": "I do not like to interfere"
+    },
+    {
+      "word": "responsibility",
+      "type": "n",
+      "meaning": "a duty to deal with something",
+      "example": "to take the responsibility upon himself"
+    },
+    {
+      "word": "take to your heels",
+      "type": "phr",
+      "meaning": "to run away fast",
+      "example": "the Hare took to her heels"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Remember, regret, try, need",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Verb",
+            "+ to",
+            "+ -ing"
+          ],
+          "rows": [
+            [
+              "remember",
+              "remember to do (don’t forget)",
+              "remember doing (a memory of the past)"
+            ],
+            [
+              "regret",
+              "regret to say (formal, sorry to tell)",
+              "regret doing (sorry you did it)"
+            ],
+            [
+              "try",
+              "try to do (make an effort)",
+              "try doing (as an experiment)"
+            ],
+            [
+              "need",
+              "I need to go (necessary)",
+              "It needs cleaning (= it needs to be cleaned)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Like, would like, prefer, would rather",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "like doing / like to do: I like reading.",
+            "would like to do (a wish now): I’d like to help.",
+            "prefer doing X to doing Y: I prefer walking to driving.",
+            "would rather do X than do Y: I’d rather stay home than go out. (no to)"
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Remember",
+      "instructions": "Choose remember to or remember + -ing.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Please remember ___ the door when you leave.",
+          "options": [
+            "to lock",
+            "locking"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I remember ___ to the lake when I was a child.",
+          "options": [
+            "going",
+            "to go"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Did you remember ___ your mother?",
+          "options": [
+            "to call",
+            "calling"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I don’t remember ___ that. Did I really say it?",
+          "options": [
+            "saying",
+            "to say"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Remember ___ your homework tomorrow.",
+          "options": [
+            "to bring",
+            "bringing"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Regret, try, need",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Calf regretted ___ unable to help.",
+          "options": [
+            "being",
+            "to be"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We regret ___ you that the flight is cancelled.",
+          "options": [
+            "to tell",
+            "telling"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I tried ___ the door, but it was locked.",
+          "options": [
+            "to open",
+            "opening"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If you can’t sleep, try ___ a glass of warm milk.",
+          "options": [
+            "drinking",
+            "to drink"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The house needs ___. It’s very dirty.",
+          "options": [
+            "cleaning",
+            "clean"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I need ___ to the bank today.",
+          "options": [
+            "to go",
+            "going"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Would like",
+      "instructions": "Rewrite with would like.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I want to help you.",
+          "answers": [
+            "I'd like to help you.",
+            "I would like to help you."
+          ]
+        },
+        {
+          "prompt": "She wants a cup of tea.",
+          "answers": [
+            "She'd like a cup of tea.",
+            "She would like a cup of tea."
+          ]
+        },
+        {
+          "prompt": "Do you want to come with us?",
+          "answers": [
+            "Would you like to come with us?"
+          ]
+        },
+        {
+          "prompt": "We want to visit Akagera.",
+          "answers": [
+            "We'd like to visit Akagera.",
+            "We would like to visit Akagera."
+          ]
+        },
+        {
+          "prompt": "They want to see the gorillas.",
+          "answers": [
+            "They'd like to see the gorillas.",
+            "They would like to see the gorillas."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Prefer",
+      "instructions": "Write a sentence with prefer ... to ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "walking / driving",
+          "answers": [
+            "I prefer walking to driving."
+          ]
+        },
+        {
+          "prompt": "tea / coffee",
+          "answers": [
+            "I prefer tea to coffee."
+          ]
+        },
+        {
+          "prompt": "reading / watching TV",
+          "answers": [
+            "I prefer reading to watching TV."
+          ]
+        },
+        {
+          "prompt": "living in the country / living in town",
+          "answers": [
+            "I prefer living in the country to living in town."
+          ]
+        },
+        {
+          "prompt": "studying in the morning / studying at night",
+          "answers": [
+            "I prefer studying in the morning to studying at night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Would rather",
+      "instructions": "Write a sentence with would rather ... than ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "stay home / go out",
+          "answers": [
+            "I'd rather stay home than go out.",
+            "I would rather stay home than go out."
+          ]
+        },
+        {
+          "prompt": "take the bus / walk",
+          "answers": [
+            "I'd rather take the bus than walk.",
+            "I would rather take the bus than walk."
+          ]
+        },
+        {
+          "prompt": "eat fish / eat meat",
+          "answers": [
+            "I'd rather eat fish than meat.",
+            "I'd rather eat fish than eat meat.",
+            "I would rather eat fish than meat."
+          ]
+        },
+        {
+          "prompt": "run away / fight the hounds",
+          "answers": [
+            "I'd rather run away than fight the hounds.",
+            "I would rather run away than fight the hounds."
+          ]
+        },
+        {
+          "prompt": "have a few good friends / have many friends",
+          "answers": [
+            "I'd rather have a few good friends than many friends.",
+            "I'd rather have a few good friends than have many friends.",
+            "I would rather have a few good friends than many friends."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I would rather to stay home.",
+          "answers": [
+            "I would rather stay home.",
+            "I'd rather stay home."
+          ]
+        },
+        {
+          "prompt": "I prefer tea than coffee.",
+          "answers": [
+            "I prefer tea to coffee."
+          ]
+        },
+        {
+          "prompt": "Remember locking the door tonight!",
+          "answers": [
+            "Remember to lock the door tonight!"
+          ]
+        },
+        {
+          "prompt": "I’d like going to the party.",
+          "answers": [
+            "I'd like to go to the party."
+          ]
+        },
+        {
+          "prompt": "My car needs to clean.",
+          "answers": [
+            "My car needs cleaning.",
+            "My car needs to be cleaned."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Hare’s friends",
+      "instructions": "Complete the friends’ answers.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Horse: \"I’d like ___ (help), but I have work to do.\"",
+          "blanks": [
+            [
+              "to help"
+            ]
+          ]
+        },
+        {
+          "prompt": "Bull: \"I’d rather ___ (not / come). I have an appointment.\"",
+          "blanks": [
+            [
+              "not come"
+            ]
+          ]
+        },
+        {
+          "prompt": "Ram: \"I don’t like ___ (interfere).\"",
+          "blanks": [
+            [
+              "interfering",
+              "to interfere"
+            ]
+          ]
+        },
+        {
+          "prompt": "Calf: \"I regret ___ (say) that I can’t help.\"",
+          "blanks": [
+            [
+              "to say"
+            ]
+          ]
+        },
+        {
+          "prompt": "Hare: \"I need ___ (run) now!\"",
+          "blanks": [
+            [
+              "to run"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete about you.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I’d rather ___ (live) in a small town than in a big city.",
+          "blanks": [
+            [
+              "live"
+            ]
+          ]
+        },
+        {
+          "prompt": "I prefer ___ (study) alone to studying in a group.",
+          "blanks": [
+            [
+              "studying"
+            ]
+          ]
+        },
+        {
+          "prompt": "I remember ___ (learn) to ride a bike.",
+          "blanks": [
+            [
+              "learning"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’d like ___ (visit) London one day.",
+          "blanks": [
+            [
+              "to visit"
+            ]
+          ]
+        },
+        {
+          "prompt": "Next time I’ll try ___ (get up) earlier.",
+          "blanks": [
+            [
+              "to get up"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why did the Hare think she was safe?",
+      "options": [
+        "She had many friends",
+        "She was very fast",
+        "She lived in a hole"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did she hear one day?",
+      "options": [
+        "A storm",
+        "A hunter’s gun",
+        "The hounds approaching"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did she ask the horse?",
+      "options": [
+        "To hide her",
+        "To carry her away on his back",
+        "To fight the hounds"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did the horse decline?",
+      "options": [
+        "He had important work for his master",
+        "He was sick",
+        "He was afraid"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did she hope the bull would do?",
+      "options": [
+        "Carry her",
+        "Call the goat",
+        "Repel the hounds with his horns"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was the bull’s excuse?",
+      "options": [
+        "He was eating",
+        "He had an appointment with a lady",
+        "He was too old"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why didn’t the ram help?",
+      "options": [
+        "Hounds have been known to eat sheep too",
+        "He was asleep",
+        "He was in the field"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why didn’t the calf help?",
+      "options": [
+        "He was too small",
+        "He was running",
+        "He did not like to take the responsibility"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Hare escape?",
+      "options": [
+        "The bull saved her",
+        "She took to her heels",
+        "The horse carried her"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "He that has many friends, has no friends",
+        "Hares are fast",
+        "Never trust a horse"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Hare with Many Friends. Then talk about friendship: what you prefer, what you would rather do, and something you remember doing with a good friend.",
+    "mustUse": [
+      "prefer or would rather",
+      "would like to",
+      "remember + -ing or remember to"
+    ],
+    "modelAnswer": "A Hare had many friends. When the hounds came, she asked each friend for help, but they all had excuses. In the end she ran and escaped alone. I prefer having a few close friends to having many. I’d rather share my problems with one good friend than tell everyone. I remember walking home with my best friend in the rain when I lost my bus money. She paid for me. One day I’d like to help her the same way.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "56–59"
+}

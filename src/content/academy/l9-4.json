@@ -1,0 +1,635 @@
+{
+  "id": "l9-4",
+  "course": "m09",
+  "number": 4,
+  "title": "The Swallow and the Other Birds",
+  "summary": "An authentic Aesop fable. To, for and so that (purpose); adjective + to; see somebody do / doing; -ing clauses.",
+  "moral": "Destroy the seed of evil, or it will grow up to your ruin.",
+  "warmup": [
+    "Is it better to stop a small problem now, or wait until it grows?",
+    "Have you ever ignored good advice? What happened?"
+  ],
+  "story": {
+    "title": "The Swallow and the Other Birds",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "It happened that a Countryman was sowing some hemp seeds in a field where a Swallow and some other birds were hopping about picking up their food. “Beware of that man,” quoth the Swallow. “Why, what is he doing?” said the others. “That is hemp seed he is sowing; be careful to pick up every one of the seeds, or else you will repent it.” The birds paid no heed to the Swallow’s words, and by and by the hemp grew up and was made into cord, and of the cords nets were made, and many a bird that had despised the Swallow’s advice was caught in nets made out of that very hemp. “What did I tell you?” said the Swallow."
+    ],
+    "moral": "Destroy the seed of evil, or it will grow up to your ruin.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A farmer is planting hemp seeds in order to grow hemp. A Swallow sees him sowing the seeds. \"Eat all the seeds so that they can’t grow!\" she tells the other birds.",
+      "\"Why should we?\" they ask. Hopping about and eating other food, the birds forget her words. The hemp grows tall. Soon the birds watch the farmer making it into cord.",
+      "The cord is used for making nets. Many birds are caught in the nets. \"It is easy to stop a small danger and hard to stop a big one,\" says the Swallow. \"Destroy the seed of evil, or it will grow up to ruin you.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "sow",
+      "type": "v",
+      "meaning": "to put seeds in the ground",
+      "example": "was sowing some hemp seeds"
+    },
+    {
+      "word": "hemp",
+      "type": "n",
+      "meaning": "a plant used to make rope and cloth",
+      "example": "some hemp seeds"
+    },
+    {
+      "word": "seed",
+      "type": "n",
+      "meaning": "the small part of a plant that grows into a new plant",
+      "example": "some hemp seeds"
+    },
+    {
+      "word": "hop",
+      "type": "v",
+      "meaning": "to jump on one or two legs",
+      "example": "were hopping about"
+    },
+    {
+      "word": "beware",
+      "type": "v",
+      "meaning": "to be careful of",
+      "example": "Beware of that man"
+    },
+    {
+      "word": "repent",
+      "type": "v",
+      "meaning": "to be sorry for something you did",
+      "example": "or else you will repent it"
+    },
+    {
+      "word": "pay heed",
+      "type": "phr",
+      "meaning": "to listen and pay attention",
+      "example": "The birds paid no heed"
+    },
+    {
+      "word": "cord",
+      "type": "n",
+      "meaning": "a strong, thick string",
+      "example": "was made into cord"
+    },
+    {
+      "word": "net",
+      "type": "n",
+      "meaning": "a material with holes, used to catch animals",
+      "example": "of the cords nets were made"
+    },
+    {
+      "word": "ruin",
+      "type": "n",
+      "meaning": "complete destruction or loss",
+      "example": "it will grow up to your ruin"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "To, for, so that (purpose)",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "to + verb (why someone does something)",
+              "He sows seeds to grow hemp."
+            ],
+            [
+              "for + noun / for + -ing (what a thing is used for)",
+              "Cord is used for nets / for making nets."
+            ],
+            [
+              "so that + can / will / could / would",
+              "Eat the seeds so that they can’t grow."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Adjective + to: It is easy to stop a small danger. The seeds are hard to see. I’m pleased to meet you."
+        }
+      ]
+    },
+    {
+      "title": "See somebody do / doing; -ing clauses",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "see / hear / watch + person + verb = the whole action: I saw him plant the seeds.",
+            "+ -ing = part of the action, in progress: I saw him planting the seeds.",
+            "-ing clause = two actions at the same time: Hopping about, the birds forgot her words."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "To or for?",
+      "instructions": "Choose to or for.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The farmer sowed seeds ___ grow hemp.",
+          "options": [
+            "to",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Cord is used ___ making nets.",
+          "options": [
+            "for",
+            "to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I went to the shop ___ some bread.",
+          "options": [
+            "for",
+            "to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I went to the shop ___ buy bread.",
+          "options": [
+            "to",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This knife is ___ cutting bread.",
+          "options": [
+            "for",
+            "to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She called me ___ tell me the news.",
+          "options": [
+            "to",
+            "for"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "So that",
+      "instructions": "Join the sentences with so that.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Eat the seeds. They can’t grow.",
+          "answers": [
+            "Eat the seeds so that they can't grow."
+          ]
+        },
+        {
+          "prompt": "I left early. I wouldn’t miss the bus.",
+          "answers": [
+            "I left early so that I wouldn't miss the bus."
+          ]
+        },
+        {
+          "prompt": "Speak slowly. Everyone can understand.",
+          "answers": [
+            "Speak slowly so that everyone can understand."
+          ]
+        },
+        {
+          "prompt": "She saved money. She could buy a phone.",
+          "answers": [
+            "She saved money so that she could buy a phone."
+          ]
+        },
+        {
+          "prompt": "I wrote it down. I wouldn’t forget.",
+          "answers": [
+            "I wrote it down so that I wouldn't forget."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Adjective + to",
+      "instructions": "Rewrite with It is + adjective + to ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Stopping a small danger is easy.",
+          "answers": [
+            "It is easy to stop a small danger.",
+            "It's easy to stop a small danger."
+          ]
+        },
+        {
+          "prompt": "Learning a language is hard.",
+          "answers": [
+            "It is hard to learn a language.",
+            "It's hard to learn a language."
+          ]
+        },
+        {
+          "prompt": "Swimming in this river is dangerous.",
+          "answers": [
+            "It is dangerous to swim in this river.",
+            "It's dangerous to swim in this river."
+          ]
+        },
+        {
+          "prompt": "Listening to good advice is wise.",
+          "answers": [
+            "It is wise to listen to good advice.",
+            "It's wise to listen to good advice."
+          ]
+        },
+        {
+          "prompt": "Meeting you is nice.",
+          "answers": [
+            "It is nice to meet you.",
+            "It's nice to meet you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "See somebody do / doing",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "I saw the farmer ___ the seeds. He was still working when I left.",
+          "options": [
+            "sowing",
+            "sow"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I watched him ___ the whole field from start to end.",
+          "options": [
+            "plant",
+            "planting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Did you hear the Swallow ___? (in progress)",
+          "options": [
+            "calling",
+            "to call"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We saw the bird ___ into the net. (the whole action)",
+          "options": [
+            "fly",
+            "to fly"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I heard someone ___ the door. (the whole action)",
+          "options": [
+            "close",
+            "to close"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "-ing clauses",
+      "instructions": "Join the sentences with an -ing clause.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The birds hopped about. They forgot her words.",
+          "answers": [
+            "Hopping about, the birds forgot her words."
+          ]
+        },
+        {
+          "prompt": "She walked home. She sang a song.",
+          "answers": [
+            "She walked home singing a song.",
+            "Walking home, she sang a song."
+          ]
+        },
+        {
+          "prompt": "He opened the box. He found nothing.",
+          "answers": [
+            "Opening the box, he found nothing."
+          ]
+        },
+        {
+          "prompt": "I sat by the window. I read a book.",
+          "answers": [
+            "I sat by the window reading a book.",
+            "Sitting by the window, I read a book."
+          ]
+        },
+        {
+          "prompt": "The Swallow saw the man. She warned the birds.",
+          "answers": [
+            "Seeing the man, the Swallow warned the birds."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I went to the market for buy rice.",
+          "answers": [
+            "I went to the market to buy rice.",
+            "I went to the market for rice."
+          ]
+        },
+        {
+          "prompt": "It is easy stop a small danger.",
+          "answers": [
+            "It is easy to stop a small danger."
+          ]
+        },
+        {
+          "prompt": "I saw him to plant the seeds.",
+          "answers": [
+            "I saw him plant the seeds.",
+            "I saw him planting the seeds."
+          ]
+        },
+        {
+          "prompt": "She saved money so that she can buy a phone last year.",
+          "answers": [
+            "She saved money so that she could buy a phone last year."
+          ]
+        },
+        {
+          "prompt": "This tool is for cut wood.",
+          "answers": [
+            "This tool is for cutting wood."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Swallow’s warning",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The farmer sowed hemp ___ make cord.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Eat every seed ___ that the hemp can’t grow!\" said the Swallow.",
+          "blanks": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"It is easy ___ do now, and hard to do later.\"",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "The cord was used ___ making nets.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "Later the Swallow saw many birds ___ (fly) into the nets.",
+          "blanks": [
+            [
+              "fly",
+              "flying"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete with to, for or so that.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I study English ___ get a better job.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "I use my phone ___ listening to music.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "I wake up early ___ that I can exercise.",
+          "blanks": [
+            [
+              "so"
+            ]
+          ]
+        },
+        {
+          "prompt": "I went to the library ___ a quiet place to study.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "I save a little every week ___ buy a bicycle.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the Countryman doing?",
+      "options": [
+        "Sowing hemp seeds",
+        "Cutting trees",
+        "Catching birds"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What were the birds doing in the field?",
+      "options": [
+        "Building nests",
+        "Sleeping",
+        "Hopping about picking up food"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who warned the others?",
+      "options": [
+        "The Crow",
+        "The Swallow",
+        "The Countryman"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Swallow tell them to do?",
+      "options": [
+        "Pick up every one of the seeds",
+        "Fly away",
+        "Help the farmer"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the birds do with her advice?",
+      "options": [
+        "They followed it",
+        "They told the farmer",
+        "They paid no heed to it"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the hemp become first?",
+      "options": [
+        "Cloth",
+        "Cord",
+        "Food"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What was made from the cords?",
+      "options": [
+        "Nets",
+        "Baskets",
+        "Houses"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who was caught in the nets?",
+      "options": [
+        "The Swallow",
+        "Only the Countryman",
+        "Many birds that had despised the Swallow’s advice"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Swallow say at the end?",
+      "options": [
+        "\"Let me help you\"",
+        "\"What did I tell you?\"",
+        "\"I am sorry\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Destroy the seed of evil, or it will grow up to your ruin",
+        "Birds love hemp",
+        "Never eat seeds"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Swallow and the Other Birds. Then talk about a small problem in your life or community that should be stopped now, before it grows. Explain why and how.",
+    "mustUse": [
+      "to + verb or so that for purpose",
+      "It is + adjective + to",
+      "one -ing clause or see somebody do / doing"
+    ],
+    "modelAnswer": "A farmer sowed hemp seeds. The Swallow told the birds to eat them so that the hemp couldn’t grow, but they didn’t listen. The hemp was used for making nets, and many birds were caught. In my area, some young people are starting to skip school. It is easy to help them now, and much harder later. Teachers and parents should talk to them so that they come back. Walking past the market every day, I see boys playing cards instead of studying.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "64–68"
+}

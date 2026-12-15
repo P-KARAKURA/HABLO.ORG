@@ -1,0 +1,658 @@
+{
+  "id": "l9-3",
+  "course": "m09",
+  "number": 3,
+  "title": "The Fox and the Lion",
+  "summary": "An authentic Aesop fable. Preposition + -ing (afraid of meeting); be / get used to; succeed in, insist on, look forward to.",
+  "moral": "Familiarity breeds contempt.",
+  "warmup": [
+    "Do people stop respecting something when they get used to it?",
+    "What was difficult for you at first, but is easy now?"
+  ],
+  "story": {
+    "title": "The Fox and the Lion",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "When first the Fox saw the Lion he was terribly frightened, and ran away and hid himself in the wood. Next time however he came near the King of Beasts he stopped at a safe distance and watched him pass by. The third time they came near one another the Fox went straight up to the Lion and passed the time of day with him, asking him how his family were, and when he should have the pleasure of seeing him again; then turning his tail, he parted from the Lion without much ceremony."
+    ],
+    "moral": "Familiarity breeds contempt.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The first time the Fox sees the Lion, he is terrified. He is not used to seeing such a big animal. Instead of saying hello, he runs away and hides.",
+      "The second time, he is less afraid. He stops at a safe distance and watches. He is getting used to seeing the Lion.",
+      "The third time, the Fox walks up to him and starts chatting about his family, without being polite at all. He is used to the Lion now, and he is not afraid of being rude. Familiarity breeds contempt."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "terribly",
+      "type": "adv",
+      "meaning": "very; extremely",
+      "example": "he was terribly frightened"
+    },
+    {
+      "word": "frightened",
+      "type": "adj",
+      "meaning": "afraid",
+      "example": "terribly frightened"
+    },
+    {
+      "word": "hide",
+      "type": "v",
+      "meaning": "to go where nobody can see you (past: hid)",
+      "example": "hid himself in the wood"
+    },
+    {
+      "word": "safe distance",
+      "type": "n",
+      "meaning": "far enough away not to be in danger",
+      "example": "at a safe distance"
+    },
+    {
+      "word": "pass by",
+      "type": "phr v",
+      "meaning": "to go past",
+      "example": "watched him pass by"
+    },
+    {
+      "word": "pass the time of day",
+      "type": "phr",
+      "meaning": "to have a short, friendly chat",
+      "example": "passed the time of day with him"
+    },
+    {
+      "word": "pleasure",
+      "type": "n",
+      "meaning": "a feeling of happiness",
+      "example": "the pleasure of seeing him again"
+    },
+    {
+      "word": "ceremony",
+      "type": "n",
+      "meaning": "formal, polite behaviour",
+      "example": "without much ceremony"
+    },
+    {
+      "word": "familiarity",
+      "type": "n",
+      "meaning": "knowing something very well",
+      "example": "Familiarity breeds contempt"
+    },
+    {
+      "word": "contempt",
+      "type": "n",
+      "meaning": "a feeling that something has no value or respect",
+      "example": "Familiarity breeds contempt"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Preposition + -ing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After a preposition (of, in, at, about, for, without, instead of, before, after ...) the verb takes -ing."
+        },
+        {
+          "type": "list",
+          "items": [
+            "He was afraid of meeting the Lion.",
+            "Instead of saying hello, he ran away.",
+            "He left without saying goodbye.",
+            "She succeeded in passing the exam. They insisted on paying. I look forward to seeing you."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Used to do / be used to doing",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "used to + verb",
+              "a past habit, not now",
+              "I used to be afraid of lions."
+            ],
+            [
+              "be used to + -ing / noun",
+              "it is normal for me, not strange",
+              "The Fox is used to seeing the Lion."
+            ],
+            [
+              "get used to + -ing / noun",
+              "become used to",
+              "He is getting used to the Lion."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Preposition + -ing",
+      "instructions": "Complete with the verb in -ing form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox was afraid of ___ (meet) the Lion.",
+          "blanks": [
+            [
+              "meeting"
+            ]
+          ]
+        },
+        {
+          "prompt": "Instead of ___ (say) hello, he ran away.",
+          "blanks": [
+            [
+              "saying"
+            ]
+          ]
+        },
+        {
+          "prompt": "He left without ___ (say) goodbye.",
+          "blanks": [
+            [
+              "saying"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’m interested in ___ (learn) English.",
+          "blanks": [
+            [
+              "learning"
+            ]
+          ]
+        },
+        {
+          "prompt": "She is good at ___ (tell) stories.",
+          "blanks": [
+            [
+              "telling"
+            ]
+          ]
+        },
+        {
+          "prompt": "Thank you for ___ (help) me.",
+          "blanks": [
+            [
+              "helping"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Which preposition?",
+      "instructions": "Choose the correct preposition.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "She succeeded ___ finding a job.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He insisted ___ paying for dinner.",
+          "options": [
+            "on",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m looking forward ___ seeing you.",
+          "options": [
+            "to",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We are thinking ___ moving to Kigali.",
+          "options": [
+            "of",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He apologised ___ being late.",
+          "options": [
+            "for",
+            "of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m tired ___ waiting.",
+          "options": [
+            "of",
+            "in"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Used to or be used to?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Fox ___ be afraid of the Lion, but not now.",
+          "options": [
+            "used to",
+            "is used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ getting up early. I do it every day.",
+          "options": [
+            "am used to",
+            "used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ live in Musanze, but now she lives in Huye.",
+          "options": [
+            "used to",
+            "is used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It’s hard, but I’m getting used to ___ in English.",
+          "options": [
+            "speaking",
+            "speak"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He isn’t used to ___ so much rain.",
+          "options": [
+            "having",
+            "have"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Join the sentences",
+      "instructions": "Use the word in brackets + -ing.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He ran away. He didn’t say hello. (without)",
+          "answers": [
+            "He ran away without saying hello."
+          ]
+        },
+        {
+          "prompt": "She watched TV. She didn’t study. (instead of)",
+          "answers": [
+            "She watched TV instead of studying."
+          ]
+        },
+        {
+          "prompt": "Wash your hands. Then eat. (before)",
+          "answers": [
+            "Wash your hands before eating."
+          ]
+        },
+        {
+          "prompt": "He finished work. Then he went home. (after)",
+          "answers": [
+            "He went home after finishing work.",
+            "After finishing work, he went home."
+          ]
+        },
+        {
+          "prompt": "The Fox passed the Lion. He did not show respect. (without)",
+          "answers": [
+            "The Fox passed the Lion without showing respect."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Be / get used to",
+      "instructions": "Complete with be used to or get used to in the correct form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I’m new here. I ___ the food yet. (not / be used to)",
+          "blanks": [
+            [
+              "'m not used to",
+              "am not used to"
+            ]
+          ]
+        },
+        {
+          "prompt": "After a month, the Fox ___ the Lion. (get used to / past)",
+          "blanks": [
+            [
+              "got used to"
+            ]
+          ]
+        },
+        {
+          "prompt": "She works at night, so she ___ sleeping in the day. (be used to)",
+          "blanks": [
+            [
+              "'s used to",
+              "is used to"
+            ]
+          ]
+        },
+        {
+          "prompt": "You will soon ___ the cold weather. (get used to)",
+          "blanks": [
+            [
+              "get used to"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ walking long distances. We do it every day. (be used to)",
+          "blanks": [
+            [
+              "'re used to",
+              "are used to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I look forward to see you.",
+          "answers": [
+            "I look forward to seeing you."
+          ]
+        },
+        {
+          "prompt": "He left without to pay.",
+          "answers": [
+            "He left without paying."
+          ]
+        },
+        {
+          "prompt": "I am used to get up early.",
+          "answers": [
+            "I am used to getting up early."
+          ]
+        },
+        {
+          "prompt": "She succeeded to pass the exam.",
+          "answers": [
+            "She succeeded in passing the exam."
+          ]
+        },
+        {
+          "prompt": "I use to play football every day when I was young.",
+          "answers": [
+            "I used to play football every day when I was young."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Fox and the Lion",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "At first the Fox was afraid of ___ (see) the Lion.",
+          "blanks": [
+            [
+              "seeing"
+            ]
+          ]
+        },
+        {
+          "prompt": "Instead of ___ (stay), he ran away and hid.",
+          "blanks": [
+            [
+              "staying"
+            ]
+          ]
+        },
+        {
+          "prompt": "Slowly he got used to ___ (watch) the Lion pass by.",
+          "blanks": [
+            [
+              "watching"
+            ]
+          ]
+        },
+        {
+          "prompt": "In the end he was ___ to talking to him.",
+          "blanks": [
+            [
+              "used"
+            ]
+          ]
+        },
+        {
+          "prompt": "He left without ___ (show) any respect.",
+          "blanks": [
+            [
+              "showing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What are you good at? (cook)",
+          "answers": [
+            "I'm good at cooking.",
+            "I am good at cooking."
+          ]
+        },
+        {
+          "prompt": "What are you looking forward to? (finish this course)",
+          "answers": [
+            "I'm looking forward to finishing this course.",
+            "I am looking forward to finishing this course."
+          ]
+        },
+        {
+          "prompt": "What are you used to doing every morning? (walk to school)",
+          "answers": [
+            "I'm used to walking to school every morning.",
+            "I am used to walking to school every morning.",
+            "I'm used to walking to school."
+          ]
+        },
+        {
+          "prompt": "What did you use to do as a child? (climb trees)",
+          "answers": [
+            "I used to climb trees.",
+            "I used to climb trees as a child."
+          ]
+        },
+        {
+          "prompt": "What are you afraid of? (speak in public)",
+          "answers": [
+            "I'm afraid of speaking in public.",
+            "I am afraid of speaking in public."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How did the Fox feel the first time he saw the Lion?",
+      "options": [
+        "Terribly frightened",
+        "Very happy",
+        "Angry"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he do the first time?",
+      "options": [
+        "He said hello",
+        "He attacked the Lion",
+        "He ran away and hid in the wood"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he do the second time?",
+      "options": [
+        "He talked to the Lion",
+        "He stopped at a safe distance and watched",
+        "He ran away again"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the Lion called in the story?",
+      "options": [
+        "The King of Beasts",
+        "The Master of the Wood",
+        "The Great Hunter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Fox do the third time?",
+      "options": [
+        "He hid again",
+        "He brought a gift",
+        "He went straight up to the Lion"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he ask the Lion about?",
+      "options": [
+        "His home",
+        "His family",
+        "His food"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What else did he ask?",
+      "options": [
+        "When he would see him again",
+        "If he could be king",
+        "Where the hunters were"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How did the Fox leave?",
+      "options": [
+        "With a bow",
+        "Running fast",
+        "Without much ceremony"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why did the Fox change?",
+      "options": [
+        "The Lion became his friend",
+        "He got used to the Lion",
+        "The Lion became small"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Familiarity breeds contempt",
+        "Lions are kind",
+        "Foxes are always afraid"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox and the Lion. Then talk about something you were afraid of or not used to, and how you got used to it.",
+    "mustUse": [
+      "preposition + -ing (afraid of, instead of, without)",
+      "used to + verb",
+      "be used to / get used to + -ing"
+    ],
+    "modelAnswer": "The first time the Fox saw the Lion, he ran away and hid. The second time he watched from far away. The third time he walked up and chatted without showing any respect. He had got used to the Lion. When I started university, I was afraid of speaking English in class. I used to sit at the back and say nothing. Instead of hiding, I joined a debate club. Now I am used to speaking in front of people, and I’m looking forward to giving my first presentation.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "60–63"
+}

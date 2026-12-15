@@ -1,0 +1,644 @@
+{
+  "id": "l9-1",
+  "course": "m09",
+  "number": 1,
+  "title": "The Dog in the Manger",
+  "summary": "An authentic Aesop fable. Verb + -ing (enjoy doing) and verb + to (decide to do); want somebody to do.",
+  "moral": "Ah, people often grudge others what they cannot enjoy themselves.",
+  "warmup": [
+    "Do you know someone who won’t share things they don’t even use?",
+    "What do you enjoy doing after a long day?"
+  ],
+  "story": {
+    "title": "The Dog in the Manger",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Dog looking out for its afternoon nap jumped into the Manger of an Ox and lay there cosily upon the straw. But soon the Ox, returning from its afternoon work, came up to the Manger and wanted to eat some of the straw. The Dog in a rage, being awakened from its slumber, stood up and barked at the Ox, and whenever it came near attempted to bite it. At last the Ox had to give up the hope of getting at the straw, and went away muttering:"
+    ],
+    "moral": "Ah, people often grudge others what they cannot enjoy themselves.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Dog wants to have a nap. He decides to sleep in the Ox’s manger, on the soft straw. He enjoys lying there.",
+      "The Ox comes back from working in the fields. He is hungry and wants to eat the straw. But the Dog refuses to move. He keeps barking and tries to bite the Ox. He doesn’t want the Ox to eat, but he can’t eat straw himself!",
+      "At last the Ox stops trying and goes away. \"Some people don’t want others to enjoy things that they can’t enjoy themselves,\" he says."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "nap",
+      "type": "n",
+      "meaning": "a short sleep in the day",
+      "example": "its afternoon nap"
+    },
+    {
+      "word": "manger",
+      "type": "n",
+      "meaning": "a long open box that horses or cattle eat from",
+      "example": "into the Manger of an Ox"
+    },
+    {
+      "word": "ox",
+      "type": "n",
+      "meaning": "a large male cow used for farm work",
+      "example": "the Manger of an Ox"
+    },
+    {
+      "word": "cosily",
+      "type": "adv",
+      "meaning": "in a warm, comfortable way",
+      "example": "lay there cosily upon the straw"
+    },
+    {
+      "word": "straw",
+      "type": "n",
+      "meaning": "dry stems of plants, used for animals",
+      "example": "upon the straw"
+    },
+    {
+      "word": "rage",
+      "type": "n",
+      "meaning": "very strong anger",
+      "example": "The Dog in a rage"
+    },
+    {
+      "word": "slumber",
+      "type": "n",
+      "meaning": "sleep",
+      "example": "awakened from its slumber"
+    },
+    {
+      "word": "attempt",
+      "type": "v",
+      "meaning": "to try",
+      "example": "attempted to bite it"
+    },
+    {
+      "word": "mutter",
+      "type": "v",
+      "meaning": "to speak quietly in an unhappy way",
+      "example": "went away muttering"
+    },
+    {
+      "word": "grudge",
+      "type": "v",
+      "meaning": "to not want someone to have something",
+      "example": "people often grudge others"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verb + -ing or verb + to?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "+ -ing",
+            "+ to"
+          ],
+          "rows": [
+            [
+              "enjoy, finish, stop, mind, avoid, keep, suggest, imagine, give up",
+              "want, decide, hope, plan, agree, refuse, promise, learn, need, try, offer"
+            ],
+            [
+              "He enjoys lying on the straw.",
+              "He decides to sleep in the manger."
+            ],
+            [
+              "The Dog keeps barking.",
+              "The Dog refuses to move."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some verbs take both with the same meaning: like, love, hate, start, begin, continue."
+        }
+      ]
+    },
+    {
+      "title": "Want somebody to do",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "want / ask / tell / expect / help / allow + person + to: \"He doesn’t want the Ox to eat.\" \"My mother told me to come home early.\""
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "-ing or to?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Dog enjoys ___ in the manger.",
+          "options": [
+            "sleeping",
+            "to sleep"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Ox decided ___ away.",
+          "options": [
+            "to go",
+            "going"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Dog kept ___ at the Ox.",
+          "options": [
+            "barking",
+            "to bark"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He refused ___ the straw.",
+          "options": [
+            "to share",
+            "sharing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I hope ___ you soon.",
+          "options": [
+            "to see",
+            "seeing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Have you finished ___ your homework?",
+          "options": [
+            "doing",
+            "to do"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Complete the sentence",
+      "instructions": "Write the verb in the -ing form or with to.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Would you mind ___ (open) the window?",
+          "blanks": [
+            [
+              "opening"
+            ]
+          ]
+        },
+        {
+          "prompt": "We agreed ___ (meet) at six.",
+          "blanks": [
+            [
+              "to meet"
+            ]
+          ]
+        },
+        {
+          "prompt": "She avoids ___ (eat) sugar.",
+          "blanks": [
+            [
+              "eating"
+            ]
+          ]
+        },
+        {
+          "prompt": "They promised ___ (help) us.",
+          "blanks": [
+            [
+              "to help"
+            ]
+          ]
+        },
+        {
+          "prompt": "He gave up ___ (smoke) last year.",
+          "blanks": [
+            [
+              "smoking"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’m learning ___ (drive).",
+          "blanks": [
+            [
+              "to drive"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Want somebody to",
+      "instructions": "Rewrite with the verb in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "\"Go away!\" said the Dog to the Ox. (want)",
+          "answers": [
+            "The Dog wanted the Ox to go away."
+          ]
+        },
+        {
+          "prompt": "\"Please help me,\" she said to me. (ask)",
+          "answers": [
+            "She asked me to help her."
+          ]
+        },
+        {
+          "prompt": "\"Come home early,\" my mother said to me. (tell)",
+          "answers": [
+            "My mother told me to come home early."
+          ]
+        },
+        {
+          "prompt": "\"You can use my phone,\" he said to me. (allow)",
+          "answers": [
+            "He allowed me to use his phone."
+          ]
+        },
+        {
+          "prompt": "\"I think you will pass,\" the teacher said to us. (expect)",
+          "answers": [
+            "The teacher expected us to pass."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Verb + -ing",
+      "instructions": "Complete with a verb from the box in -ing form: wait, play, read, lie, talk.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Dog enjoyed ___ on the straw.",
+          "blanks": [
+            [
+              "lying"
+            ]
+          ]
+        },
+        {
+          "prompt": "Please stop ___ . I’m trying to study.",
+          "blanks": [
+            [
+              "talking"
+            ]
+          ]
+        },
+        {
+          "prompt": "I don’t mind ___ . Take your time.",
+          "blanks": [
+            [
+              "waiting"
+            ]
+          ]
+        },
+        {
+          "prompt": "Can you imagine ___ all day long?",
+          "blanks": [
+            [
+              "reading",
+              "playing"
+            ]
+          ]
+        },
+        {
+          "prompt": "The children kept ___ football until dark.",
+          "blanks": [
+            [
+              "playing"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Verb + to",
+      "instructions": "Complete with a verb from the box with to: eat, lend, become, leave, call.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Ox wanted ___ the straw.",
+          "blanks": [
+            [
+              "to eat"
+            ]
+          ]
+        },
+        {
+          "prompt": "She offered ___ me some money.",
+          "blanks": [
+            [
+              "to lend"
+            ]
+          ]
+        },
+        {
+          "prompt": "He hopes ___ a doctor one day.",
+          "blanks": [
+            [
+              "to become"
+            ]
+          ]
+        },
+        {
+          "prompt": "We decided ___ early.",
+          "blanks": [
+            [
+              "to leave"
+            ]
+          ]
+        },
+        {
+          "prompt": "I forgot ___ my mother yesterday.",
+          "blanks": [
+            [
+              "to call"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The Dog refused moving.",
+          "answers": [
+            "The Dog refused to move."
+          ]
+        },
+        {
+          "prompt": "I enjoy to read fables.",
+          "answers": [
+            "I enjoy reading fables."
+          ]
+        },
+        {
+          "prompt": "She wants that I help her.",
+          "answers": [
+            "She wants me to help her."
+          ]
+        },
+        {
+          "prompt": "He decided going home.",
+          "answers": [
+            "He decided to go home."
+          ]
+        },
+        {
+          "prompt": "They kept to bark all night.",
+          "answers": [
+            "They kept barking all night."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Dog and the Ox",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Dog decided ___ (sleep) in the manger.",
+          "blanks": [
+            [
+              "to sleep"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Ox finished ___ (work) and came back.",
+          "blanks": [
+            [
+              "working"
+            ]
+          ]
+        },
+        {
+          "prompt": "He wanted ___ (eat) some straw.",
+          "blanks": [
+            [
+              "to eat"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Dog didn’t want the Ox ___ (eat) it.",
+          "blanks": [
+            [
+              "to eat"
+            ]
+          ]
+        },
+        {
+          "prompt": "At last the Ox gave up ___ (try).",
+          "blanks": [
+            [
+              "trying"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What do you enjoy doing at weekends? (visit friends)",
+          "answers": [
+            "I enjoy visiting friends at weekends.",
+            "I enjoy visiting friends."
+          ]
+        },
+        {
+          "prompt": "What do you hope to do next year? (find a good job)",
+          "answers": [
+            "I hope to find a good job next year.",
+            "I hope to find a good job."
+          ]
+        },
+        {
+          "prompt": "What did your teacher tell you to do? (read every day)",
+          "answers": [
+            "My teacher told me to read every day."
+          ]
+        },
+        {
+          "prompt": "What do you want to stop doing? (waste time on my phone)",
+          "answers": [
+            "I want to stop wasting time on my phone."
+          ]
+        },
+        {
+          "prompt": "What have you decided to learn? (cook)",
+          "answers": [
+            "I have decided to learn to cook.",
+            "I've decided to learn to cook.",
+            "I have decided to learn how to cook."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the Dog looking for?",
+      "options": [
+        "Its afternoon nap",
+        "Some food",
+        "Its owner"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the Dog lie?",
+      "options": [
+        "In the house",
+        "Under a tree",
+        "In the Manger of an Ox"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was in the Manger?",
+      "options": [
+        "Meat",
+        "Straw",
+        "Water"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where was the Ox coming from?",
+      "options": [
+        "Its afternoon work",
+        "The market",
+        "The river"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Ox want?",
+      "options": [
+        "To sleep",
+        "To play with the Dog",
+        "To eat some of the straw"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Dog feel when it was woken?",
+      "options": [
+        "Afraid",
+        "In a rage",
+        "Happy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Dog do when the Ox came near?",
+      "options": [
+        "It tried to bite it",
+        "It moved away",
+        "It shared the straw"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Could the Dog eat the straw?",
+      "options": [
+        "Yes",
+        "Only a little",
+        "No"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Ox finally do?",
+      "options": [
+        "He ate the Dog’s food",
+        "He gave up and went away muttering",
+        "He fought the Dog"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "People often grudge others what they cannot enjoy themselves",
+        "Dogs need a lot of sleep",
+        "Oxen are lazy"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Dog in the Manger. Then talk about what you enjoy doing, what you have decided to do this year, and what you want other people to do.",
+    "mustUse": [
+      "two verbs + -ing (enjoy, finish, keep ...)",
+      "two verbs + to (decide, hope, want ...)",
+      "want / ask / tell somebody to"
+    ],
+    "modelAnswer": "A Dog decided to sleep in an Ox’s manger. When the hungry Ox came back, the Dog kept barking and refused to let him eat, although dogs don’t eat straw. The Ox gave up trying and went away. I enjoy cooking and listening to music. This year I have decided to save money and I hope to buy a laptop. I want my little brother to study harder, and I asked him to read with me every evening.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "53–55"
+}
