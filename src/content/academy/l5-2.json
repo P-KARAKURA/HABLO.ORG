@@ -1,0 +1,653 @@
+{
+  "id": "l5-2",
+  "course": "m05",
+  "number": 2,
+  "title": "The Hart and the Hunter",
+  "summary": "An authentic Aesop fable. If I had known (imagined past); wish + past perfect and wish ... would.",
+  "moral": "We often despise what is most useful to us.",
+  "warmup": [
+    "Is there a part of your body or character that you didn’t like, but later found very useful?",
+    "What do you wish you had done differently last year?"
+  ],
+  "story": {
+    "title": "The Hart and the Hunter",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "The Hart was once drinking from a pool and admiring the noble figure he made there. “Ah,” said he, “where can you see such noble horns as these, with such antlers! I wish I had legs more worthy to bear such a noble crown; it is a pity they are so slim and slight.” At that moment a Hunter approached and sent an arrow whistling after him. Away bounded the Hart, and soon, by the aid of his nimble legs, was nearly out of sight of the Hunter; but not noticing where he was going, he passed under some trees with branches growing low down in which his antlers were caught, so that the Hunter had time to come up. “Alas! alas!” cried the Hart:"
+    ],
+    "moral": "We often despise what is most useful to us.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Hart is drinking at a pool. He loves his beautiful horns, but he hates his thin legs. \"I wish my legs were as fine as my horns,\" he says.",
+      "Suddenly a Hunter comes. The Hart runs, and his fast legs carry him away. But his horns get caught in the low branches of a tree, and the Hunter catches up.",
+      "\"If I had looked where I was going, I would have escaped,\" he cries. \"I wish I hadn’t laughed at my legs. If my horns hadn’t been so big, I wouldn’t have been caught.\" We often despise what is most useful to us."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "hart",
+      "type": "n",
+      "meaning": "an adult male deer",
+      "example": "The Hart was once drinking"
+    },
+    {
+      "word": "pool",
+      "type": "n",
+      "meaning": "a small area of still water",
+      "example": "drinking from a pool"
+    },
+    {
+      "word": "admire",
+      "type": "v",
+      "meaning": "to look at something with pleasure",
+      "example": "admiring the noble figure he made"
+    },
+    {
+      "word": "noble",
+      "type": "adj",
+      "meaning": "fine, grand and impressive",
+      "example": "such noble horns"
+    },
+    {
+      "word": "antlers",
+      "type": "n",
+      "meaning": "the branching horns of a deer",
+      "example": "with such antlers"
+    },
+    {
+      "word": "slim",
+      "type": "adj",
+      "meaning": "thin",
+      "example": "they are so slim and slight"
+    },
+    {
+      "word": "arrow",
+      "type": "n",
+      "meaning": "a thin stick with a point, shot from a bow",
+      "example": "sent an arrow whistling after him"
+    },
+    {
+      "word": "nimble",
+      "type": "adj",
+      "meaning": "quick and light in movement",
+      "example": "his nimble legs"
+    },
+    {
+      "word": "branch",
+      "type": "n",
+      "meaning": "a part of a tree that grows out from the trunk",
+      "example": "branches growing low down"
+    },
+    {
+      "word": "despise",
+      "type": "v",
+      "meaning": "to think something has no value",
+      "example": "We often despise what is most useful"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "If I had known (the past that did not happen)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If + had + past participle, ... would have + past participle. It talks about an imagined past."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"If I had looked, I would have escaped.\" (He didn’t look. He didn’t escape.)",
+            "\"If you had told me, I wouldn’t have gone.\"",
+            "Also: could have / might have: \"If he had run faster, he might have got away.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Wish",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "wish + past",
+              "present",
+              "I wish my legs were stronger."
+            ],
+            [
+              "wish + had done",
+              "past (regret)",
+              "I wish I hadn’t laughed at my legs."
+            ],
+            [
+              "wish + would",
+              "want someone to change",
+              "I wish you would stop talking."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Make the third conditional",
+      "instructions": "Complete with the correct form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "If the Hart ___ (look) where he was going, he would have escaped.",
+          "blanks": [
+            [
+              "had looked"
+            ]
+          ]
+        },
+        {
+          "prompt": "If I had studied, I ___ (pass) the exam.",
+          "blanks": [
+            [
+              "would have passed",
+              "'d have passed"
+            ]
+          ]
+        },
+        {
+          "prompt": "If she ___ (not / miss) the bus, she wouldn’t have been late.",
+          "blanks": [
+            [
+              "hadn't missed",
+              "had not missed"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (help) you if you had asked.",
+          "blanks": [
+            [
+              "would have helped",
+              "'d have helped"
+            ]
+          ]
+        },
+        {
+          "prompt": "If it ___ (not / rain), we would have played football.",
+          "blanks": [
+            [
+              "hadn't rained",
+              "had not rained"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (not / get) caught if his horns had been smaller.",
+          "blanks": [
+            [
+              "wouldn't have got",
+              "would not have got",
+              "wouldn't have been caught"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "What would have happened?",
+      "instructions": "Write a sentence with If ... had ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I didn’t know about the party, so I didn’t go.",
+          "answers": [
+            "If I had known about the party, I would have gone."
+          ]
+        },
+        {
+          "prompt": "He didn’t see the branches, so he got stuck.",
+          "answers": [
+            "If he had seen the branches, he wouldn't have got stuck."
+          ]
+        },
+        {
+          "prompt": "She didn’t have an umbrella, so she got wet.",
+          "answers": [
+            "If she had had an umbrella, she wouldn't have got wet."
+          ]
+        },
+        {
+          "prompt": "They left early, so they missed the end.",
+          "answers": [
+            "If they hadn't left early, they wouldn't have missed the end."
+          ]
+        },
+        {
+          "prompt": "I forgot her birthday, so she was upset.",
+          "answers": [
+            "If I hadn't forgotten her birthday, she wouldn't have been upset."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Second or third?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "If I ___ more money now, I would buy a bike.",
+          "options": [
+            "had",
+            "had had"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If I had seen you yesterday, I ___ hello.",
+          "options": [
+            "would have said",
+            "would say"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If he ___ harder last year, he would have passed.",
+          "options": [
+            "had worked",
+            "worked"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If I were taller, I ___ the top shelf.",
+          "options": [
+            "could reach",
+            "could have reached"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If the Hunter ___, the Hart would still be admiring himself.",
+          "options": [
+            "hadn't come",
+            "didn't came"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Wish about the past",
+      "instructions": "Write a wish about the past.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I laughed at my legs.",
+          "answers": [
+            "I wish I hadn't laughed at my legs."
+          ]
+        },
+        {
+          "prompt": "I didn’t study for the test.",
+          "answers": [
+            "I wish I had studied for the test."
+          ]
+        },
+        {
+          "prompt": "I ate too much.",
+          "answers": [
+            "I wish I hadn't eaten so much.",
+            "I wish I hadn't eaten too much."
+          ]
+        },
+        {
+          "prompt": "I didn’t go to the concert.",
+          "answers": [
+            "I wish I had gone to the concert."
+          ]
+        },
+        {
+          "prompt": "I said something unkind.",
+          "answers": [
+            "I wish I hadn't said something unkind.",
+            "I wish I hadn't said that."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Which wish?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "I wish I ___ taller. (now)",
+          "options": [
+            "were",
+            "had been"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I wish I ___ that coat yesterday. It was cheap.",
+          "options": [
+            "had bought",
+            "bought"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I wish you ___ making that noise!",
+          "options": [
+            "would stop",
+            "stopped"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Hart wished his legs ___ stronger.",
+          "options": [
+            "were",
+            "would be"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I wish I ___ my phone at home this morning.",
+          "options": [
+            "hadn't left",
+            "didn't leave"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "If I would have known, I would have come.",
+          "answers": [
+            "If I had known, I would have come."
+          ]
+        },
+        {
+          "prompt": "If she had asked, I would help her.",
+          "answers": [
+            "If she had asked, I would have helped her."
+          ]
+        },
+        {
+          "prompt": "I wish I didn’t say that yesterday.",
+          "answers": [
+            "I wish I hadn't said that yesterday."
+          ]
+        },
+        {
+          "prompt": "If he had ran, he would have escaped.",
+          "answers": [
+            "If he had run, he would have escaped."
+          ]
+        },
+        {
+          "prompt": "I wish I would be rich.",
+          "answers": [
+            "I wish I were rich.",
+            "I wish I was rich."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Hart’s regret",
+      "instructions": "Complete the Hart’s words.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"I wish my legs ___ (be) as noble as my horns,\" he said at the pool.",
+          "blanks": [
+            [
+              "were",
+              "was"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"If I ___ (see) those trees, I would have run another way.\"",
+          "blanks": [
+            [
+              "had seen"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I wish I ___ (not / despise) my legs.\"",
+          "blanks": [
+            [
+              "hadn't despised",
+              "had not despised"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"If my antlers had been smaller, I ___ (escape).\"",
+          "blanks": [
+            [
+              "would have escaped",
+              "'d have escaped"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I wish that Hunter ___ (go) away!\"",
+          "blanks": [
+            [
+              "would go"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete about you.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "If I had known English as a child, I ___ (watch) more films.",
+          "blanks": [
+            [
+              "would have watched",
+              "'d have watched"
+            ]
+          ]
+        },
+        {
+          "prompt": "I wish I ___ (start) this course earlier.",
+          "blanks": [
+            [
+              "had started"
+            ]
+          ]
+        },
+        {
+          "prompt": "If I ___ (not / come) to class today, I would have missed this fable.",
+          "blanks": [
+            [
+              "hadn't come",
+              "had not come"
+            ]
+          ]
+        },
+        {
+          "prompt": "I wish my neighbours ___ (stop) playing loud music.",
+          "blanks": [
+            [
+              "would stop"
+            ]
+          ]
+        },
+        {
+          "prompt": "I wish I ___ (have) more time for reading. (now)",
+          "blanks": [
+            [
+              "had"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the Hart doing at the start?",
+      "options": [
+        "Drinking from a pool",
+        "Running from a lion",
+        "Eating grass"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he admire in the water?",
+      "options": [
+        "His legs",
+        "The fish",
+        "His noble horns and antlers"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he think of his legs?",
+      "options": [
+        "They were too long",
+        "They were too slim and slight",
+        "They were beautiful"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who approached?",
+      "options": [
+        "A Hunter",
+        "A Wolf",
+        "A Lion"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Hunter send after him?",
+      "options": [
+        "His dogs",
+        "A stone",
+        "An arrow"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What helped the Hart run away?",
+      "options": [
+        "A friend",
+        "His nimble legs",
+        "His antlers"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he not notice?",
+      "options": [
+        "Where he was going",
+        "The arrow",
+        "The water"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What caught his antlers?",
+      "options": [
+        "A net",
+        "A fence",
+        "Low branches of some trees"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he cry?",
+      "options": [
+        "\"I win!\"",
+        "\"Alas! alas!\"",
+        "\"Help me!\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "We often despise what is most useful to us",
+        "Horns are better than legs",
+        "Never drink from pools"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Hart and the Hunter. Then talk about something you regret, and what would have happened if you had acted differently.",
+    "mustUse": [
+      "If + had + past participle, ... would have",
+      "I wish + had + past participle",
+      "one wish about now"
+    ],
+    "modelAnswer": "A Hart loved his beautiful antlers and hated his thin legs. When a hunter came, his legs saved him, but his antlers got caught in the trees. He said he had despised the most useful thing. I wish I had studied more English at secondary school. If I had studied more, I would have got a scholarship. I wish I had listened to my teacher. Now I am working hard, and I wish I had more time to read.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "40–41"
+}

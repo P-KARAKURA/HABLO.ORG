@@ -1,0 +1,658 @@
+{
+  "id": "l5-1",
+  "course": "m05",
+  "number": 1,
+  "title": "The Frogs Desiring a King",
+  "summary": "An authentic Aesop fable. If I do and if I did (real and imagined conditions); I wish I knew.",
+  "moral": "Better no rule than cruel rule.",
+  "warmup": [
+    "If you were the leader of your country, what would you change?",
+    "Is it always good to get what you ask for?"
+  ],
+  "story": {
+    "title": "The Frogs Desiring a King",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "The Frogs were living as happy as could be in a marshy swamp that just suited them; they went splashing about caring for nobody and nobody troubling with them. But some of them thought that this was not right, that they should have a king and a proper constitution, so they determined to send up a petition to Jove to give them what they wanted. “Mighty Jove,” they cried, “send unto us a king that will rule over us and keep us in order.” Jove laughed at their croaking, and threw down into the swamp a huge Log, which came down splashing into the swamp. The Frogs were frightened out of their lives by the commotion made in their midst, and all rushed to the bank to look at the horrible monster; but after a time, seeing that it did not move, one or two of the boldest of them ventured out towards the Log, and even dared to touch it; still it did not move. Then the greatest hero of the Frogs jumped upon the Log and commenced dancing up and down upon it, thereupon all the Frogs came and did the same; and for some time the Frogs went about their business every day without taking the slightest notice of their new King Log lying in their midst. But this did not suit them, so they sent another petition to Jove, and said to him, “We want a real king; one that will really rule over us.” Now this made Jove angry, so he sent among them a big Stork that soon set to work gobbling them all up. Then the Frogs repented when too late."
+    ],
+    "moral": "Better no rule than cruel rule.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Frogs live happily in a swamp. But some of them say, \"If we had a king, we would be a great nation. I wish we had a king!\" So they ask Jove, the king of the gods.",
+      "Jove throws a big log into the water. At first the Frogs are afraid, but the log doesn’t move. Soon they dance on it. \"If the king were strong, he would move,\" they say. \"We wish he did something!\"",
+      "Jove gets angry and sends a Stork. The Stork starts eating the Frogs. \"If we ask Jove again, he will be angrier,\" they cry. \"We wish we had our old life back!\" Better no rule than cruel rule."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "swamp",
+      "type": "n",
+      "meaning": "soft, wet land with water and plants",
+      "example": "in a marshy swamp"
+    },
+    {
+      "word": "suit",
+      "type": "v",
+      "meaning": "to be right or good for someone",
+      "example": "that just suited them"
+    },
+    {
+      "word": "splash",
+      "type": "v",
+      "meaning": "to move noisily in water",
+      "example": "they went splashing about"
+    },
+    {
+      "word": "petition",
+      "type": "n",
+      "meaning": "a formal request to someone in power",
+      "example": "to send up a petition to Jove"
+    },
+    {
+      "word": "rule",
+      "type": "v",
+      "meaning": "to control a country or people",
+      "example": "a king that will rule over us"
+    },
+    {
+      "word": "commotion",
+      "type": "n",
+      "meaning": "sudden noise and confusion",
+      "example": "the commotion made in their midst"
+    },
+    {
+      "word": "venture",
+      "type": "v",
+      "meaning": "to go somewhere dangerous or new",
+      "example": "ventured out towards the Log"
+    },
+    {
+      "word": "dare",
+      "type": "v",
+      "meaning": "to be brave enough to do something",
+      "example": "even dared to touch it"
+    },
+    {
+      "word": "gobble",
+      "type": "v",
+      "meaning": "to eat quickly and greedily",
+      "example": "gobbling them all up"
+    },
+    {
+      "word": "repent",
+      "type": "v",
+      "meaning": "to feel sorry for what you did",
+      "example": "the Frogs repented when too late"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "If I do and if I did",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Type",
+            "Form",
+            "Example"
+          ],
+          "rows": [
+            [
+              "real, possible future",
+              "If + present, ... will",
+              "If we ask Jove, he will send a king."
+            ],
+            [
+              "imagined, unreal now",
+              "If + past, ... would",
+              "If we had a king, we would be happy."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "In the imagined type, we often use were for all persons: If I were you, I wouldn’t ask."
+        }
+      ]
+    },
+    {
+      "title": "I wish I knew",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use wish + past for something you want to be different now: \"I wish I knew the answer.\" (I don’t know it.) \"We wish we had our old life back.\""
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Real conditions",
+      "instructions": "Complete with the present simple or will.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "If you ___ (ask) Jove, he will listen.",
+          "blanks": [
+            [
+              "ask"
+            ]
+          ]
+        },
+        {
+          "prompt": "If it rains, we ___ (stay) inside.",
+          "blanks": [
+            [
+              "will stay",
+              "'ll stay"
+            ]
+          ]
+        },
+        {
+          "prompt": "If she ___ (not / hurry), she’ll miss the bus.",
+          "blanks": [
+            [
+              "doesn't hurry",
+              "does not hurry"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’ll call you if I ___ (need) help.",
+          "blanks": [
+            [
+              "need"
+            ]
+          ]
+        },
+        {
+          "prompt": "If the Stork comes, the Frogs ___ (hide).",
+          "blanks": [
+            [
+              "will hide",
+              "'ll hide"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Imagined conditions",
+      "instructions": "Complete with the past simple or would.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "If I ___ (have) a lot of money, I would buy a farm.",
+          "blanks": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "prompt": "If we had a king, we ___ (be) happier.",
+          "blanks": [
+            [
+              "would be",
+              "'d be"
+            ]
+          ]
+        },
+        {
+          "prompt": "If I ___ (be) you, I wouldn’t ask for a king.",
+          "blanks": [
+            [
+              "were",
+              "was"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (travel) more if she had time.",
+          "blanks": [
+            [
+              "would travel",
+              "'d travel"
+            ]
+          ]
+        },
+        {
+          "prompt": "If he ___ (know) her number, he would call her.",
+          "blanks": [
+            [
+              "knew"
+            ]
+          ]
+        },
+        {
+          "prompt": "What ___ you ___ (do) if you won the lottery?",
+          "blanks": [
+            [
+              "would"
+            ],
+            [
+              "do"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Real or imagined?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "If I ___ a bird, I would fly to the mountains.",
+          "options": [
+            "were",
+            "am"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If you heat ice, it ___.",
+          "options": [
+            "melts",
+            "would melt"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If the Log ___, the Frogs would respect it.",
+          "options": [
+            "moved",
+            "moves"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If I see Ana, I ___ her the news.",
+          "options": [
+            "'ll tell",
+            "'d tell"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We ___ a king if we were wise.",
+          "options": [
+            "wouldn't want",
+            "won't want"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If it ___ tomorrow, the match will be cancelled.",
+          "options": [
+            "rains",
+            "rained"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "I wish",
+      "instructions": "Write a wish about now.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I don’t know the answer.",
+          "answers": [
+            "I wish I knew the answer."
+          ]
+        },
+        {
+          "prompt": "We don’t have a king.",
+          "answers": [
+            "We wish we had a king.",
+            "I wish we had a king."
+          ]
+        },
+        {
+          "prompt": "I live far from school.",
+          "answers": [
+            "I wish I lived near school.",
+            "I wish I didn't live far from school.",
+            "I wish I lived closer to school."
+          ]
+        },
+        {
+          "prompt": "I can’t swim.",
+          "answers": [
+            "I wish I could swim."
+          ]
+        },
+        {
+          "prompt": "It is very hot today.",
+          "answers": [
+            "I wish it wasn't so hot today.",
+            "I wish it weren't so hot today.",
+            "I wish it wasn't very hot today."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Make the sentence",
+      "instructions": "Write an imagined condition.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I don’t have a car, so I walk. (if)",
+          "answers": [
+            "If I had a car, I wouldn't walk.",
+            "If I had a car, I would drive."
+          ]
+        },
+        {
+          "prompt": "She isn’t here, so she can’t help. (if)",
+          "answers": [
+            "If she were here, she could help.",
+            "If she was here, she could help.",
+            "If she were here, she would help."
+          ]
+        },
+        {
+          "prompt": "The Log doesn’t move, so the Frogs laugh at it. (if)",
+          "answers": [
+            "If the Log moved, the Frogs wouldn't laugh at it."
+          ]
+        },
+        {
+          "prompt": "He is tired, so he doesn’t study. (if)",
+          "answers": [
+            "If he wasn't tired, he would study.",
+            "If he weren't tired, he would study."
+          ]
+        },
+        {
+          "prompt": "I don’t know English well, so I don’t watch English films. (if)",
+          "answers": [
+            "If I knew English well, I would watch English films."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "If I would have money, I would buy a house.",
+          "answers": [
+            "If I had money, I would buy a house."
+          ]
+        },
+        {
+          "prompt": "If it will rain, we will stay home.",
+          "answers": [
+            "If it rains, we will stay home."
+          ]
+        },
+        {
+          "prompt": "I wish I know the answer.",
+          "answers": [
+            "I wish I knew the answer."
+          ]
+        },
+        {
+          "prompt": "If I am you, I would go.",
+          "answers": [
+            "If I were you, I would go."
+          ]
+        },
+        {
+          "prompt": "What you would do if you were rich?",
+          "answers": [
+            "What would you do if you were rich?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Frogs talk",
+      "instructions": "Complete what the Frogs say.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"If we ___ (have) a king, other animals would respect us.\"",
+          "blanks": [
+            [
+              "had"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"If we ask Jove, he ___ (send) us one.\"",
+          "blanks": [
+            [
+              "will send",
+              "'ll send"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"This Log is useless. I wish it ___ (do) something!\"",
+          "blanks": [
+            [
+              "did"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"If the Stork ___ (see) you, it will eat you!\"",
+          "blanks": [
+            [
+              "sees"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I wish we ___ (be) back in our quiet swamp.\"",
+          "blanks": [
+            [
+              "were",
+              "was"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Choose the best ending.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "If I were the president, ___",
+          "options": [
+            "I would build more schools.",
+            "I will build more schools."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If I finish early today, ___",
+          "options": [
+            "I'll go to the market.",
+            "I'd went to the market."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I wish ___",
+          "options": [
+            "I had more free time.",
+            "I have more free time."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If I could live anywhere, ___",
+          "options": [
+            "I would live by the lake.",
+            "I will live by the lake."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If you need help, ___",
+          "options": [
+            "just call me.",
+            "you called me."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where did the Frogs live?",
+      "options": [
+        "In a marshy swamp",
+        "In a river near the sea",
+        "In a well"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How did they live at first?",
+      "options": [
+        "Afraid every day",
+        "Hungry and cold",
+        "Happy, caring for nobody"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did some Frogs think they should have?",
+      "options": [
+        "A bigger swamp",
+        "A king and a proper constitution",
+        "More food"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who did they send a petition to?",
+      "options": [
+        "Jove",
+        "The Stork",
+        "The Lion"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did Jove first send?",
+      "options": [
+        "A Stork",
+        "A Frog king",
+        "A huge Log"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Frogs feel when the Log fell?",
+      "options": [
+        "Angry",
+        "Frightened out of their lives",
+        "Very happy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the greatest hero of the Frogs do?",
+      "options": [
+        "He danced up and down on the Log",
+        "He ran away",
+        "He spoke to Jove"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did they send another petition?",
+      "options": [
+        "The Log was too big",
+        "The swamp was dry",
+        "They wanted a real king that would really rule"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Stork do?",
+      "options": [
+        "It built them a home",
+        "It gobbled them all up",
+        "It ruled kindly"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Better no rule than cruel rule",
+        "Frogs need kings",
+        "Logs make good kings"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Frogs Desiring a King. Then talk about one thing you wish were different in your life, and what you would do if it changed.",
+    "mustUse": [
+      "If + past, ... would",
+      "I wish + past",
+      "one real condition with If + present, ... will"
+    ],
+    "modelAnswer": "The Frogs lived happily, but they asked Jove for a king. He sent a log, and they laughed at it. Then they asked for a real king, and Jove sent a Stork that ate them. I wish I lived closer to my university. If I lived near it, I would sleep more and I wouldn’t spend so much on transport. I would study in the library every evening. But I will try to be happy with what I have. If I find a cheap room next year, I will move.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "38–39"
+}

@@ -1,0 +1,616 @@
+{
+  "id": "l6-2",
+  "course": "m06",
+  "number": 2,
+  "title": "The Ass in the Lion’s Skin",
+  "summary": "An authentic Aesop fable. More passive: it is said that ..., he is said to ...; have something done.",
+  "moral": "Fine clothes may disguise, but silly words will disclose a fool.",
+  "warmup": [
+    "Can clothes change who you are?",
+    "What do you have done for you, such as your hair cut or your phone repaired?"
+  ],
+  "story": {
+    "title": "The Ass in the Lion’s Skin",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "An Ass once found a Lion’s skin which the hunters had left out in the sun to dry. He put it on and went towards his native village. All fled at his approach, both men and animals, and he was a proud Ass that day. In his delight he lifted up his voice and brayed, but then every one knew him, and his owner came up and gave him a sound cudgelling for the fright he had caused. And shortly afterwards a Fox came up to him and said: “Ah, I knew you by your voice.”"
+    ],
+    "moral": "Fine clothes may disguise, but silly words will disclose a fool.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "An Ass finds a Lion’s skin. It has been left in the sun by some hunters. He puts it on. \"I will be feared by everyone,\" he thinks. In the village, it is said that a lion has come. Everyone runs away.",
+      "The Ass is very proud. He lifts his head and brays loudly: \"Hee-haw!\" Now everyone knows him. He is beaten by his owner for the fright.",
+      "A Fox says, \"Ah, I knew you by your voice.\" The Ass is said to be the silliest animal in the village now. He should have his ears looked at, and his mouth kept shut! Fine clothes may hide a fool, but silly words show him."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "ass",
+      "type": "n",
+      "meaning": "a donkey",
+      "example": "An Ass once found"
+    },
+    {
+      "word": "skin",
+      "type": "n",
+      "meaning": "the outer covering of an animal’s body",
+      "example": "a Lion’s skin"
+    },
+    {
+      "word": "native",
+      "type": "adj",
+      "meaning": "where you were born",
+      "example": "his native village"
+    },
+    {
+      "word": "flee",
+      "type": "v",
+      "meaning": "to run away from danger (past: fled)",
+      "example": "All fled at his approach"
+    },
+    {
+      "word": "proud",
+      "type": "adj",
+      "meaning": "pleased with yourself, sometimes too much",
+      "example": "he was a proud Ass that day"
+    },
+    {
+      "word": "bray",
+      "type": "v",
+      "meaning": "to make the loud noise of a donkey",
+      "example": "lifted up his voice and brayed"
+    },
+    {
+      "word": "owner",
+      "type": "n",
+      "meaning": "the person something belongs to",
+      "example": "his owner came up"
+    },
+    {
+      "word": "fright",
+      "type": "n",
+      "meaning": "a sudden fear",
+      "example": "for the fright he had caused"
+    },
+    {
+      "word": "disguise",
+      "type": "v",
+      "meaning": "to hide who you are by changing how you look",
+      "example": "Fine clothes may disguise"
+    },
+    {
+      "word": "disclose",
+      "type": "v",
+      "meaning": "to show or tell something hidden",
+      "example": "silly words will disclose a fool"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "It is said that ... / He is said to ...",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use these to report what people say or believe without saying who: say, believe, think, know, expect, report."
+        },
+        {
+          "type": "table",
+          "head": [
+            "It is said that ...",
+            "He / She / It is said to ..."
+          ],
+          "rows": [
+            [
+              "It is said that a lion is in the village.",
+              "A lion is said to be in the village."
+            ],
+            [
+              "It is believed that he is very rich.",
+              "He is believed to be very rich."
+            ],
+            [
+              "It is said that the Ass caused a fright.",
+              "The Ass is said to have caused a fright."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Have something done",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "have / get + object + past participle = another person does it for you."
+        },
+        {
+          "type": "list",
+          "items": [
+            "I had my hair cut. (the barber cut it)",
+            "She is having her phone repaired.",
+            "We got the house painted last year."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "It is said that",
+      "instructions": "Rewrite with It is said that ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "People say that a lion is in the village.",
+          "answers": [
+            "It is said that a lion is in the village."
+          ]
+        },
+        {
+          "prompt": "People say that the old man is 100 years old.",
+          "answers": [
+            "It is said that the old man is 100 years old."
+          ]
+        },
+        {
+          "prompt": "People believe that the lake is very deep.",
+          "answers": [
+            "It is believed that the lake is very deep."
+          ]
+        },
+        {
+          "prompt": "People think that the price will go up.",
+          "answers": [
+            "It is thought that the price will go up."
+          ]
+        },
+        {
+          "prompt": "People know that foxes are clever.",
+          "answers": [
+            "It is known that foxes are clever."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "He is said to ...",
+      "instructions": "Rewrite with is said / believed to ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "It is said that the Ass is very proud.",
+          "answers": [
+            "The Ass is said to be very proud."
+          ]
+        },
+        {
+          "prompt": "It is believed that the hunters are in the forest.",
+          "answers": [
+            "The hunters are believed to be in the forest."
+          ]
+        },
+        {
+          "prompt": "It is said that she speaks five languages.",
+          "answers": [
+            "She is said to speak five languages."
+          ]
+        },
+        {
+          "prompt": "It is thought that the thief is in Musanze.",
+          "answers": [
+            "The thief is thought to be in Musanze."
+          ]
+        },
+        {
+          "prompt": "It is said that the Ass caused a great fright.",
+          "answers": [
+            "The Ass is said to have caused a great fright."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Have something done",
+      "instructions": "Write a sentence with have + object + past participle.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "A barber cut my hair yesterday. (I)",
+          "answers": [
+            "I had my hair cut yesterday."
+          ]
+        },
+        {
+          "prompt": "A mechanic is repairing her car. (She)",
+          "answers": [
+            "She is having her car repaired."
+          ]
+        },
+        {
+          "prompt": "A painter painted our house last year. (We)",
+          "answers": [
+            "We had our house painted last year."
+          ]
+        },
+        {
+          "prompt": "A tailor will make my suit. (I)",
+          "answers": [
+            "I will have my suit made.",
+            "I'll have my suit made."
+          ]
+        },
+        {
+          "prompt": "Someone checks his eyes every year. (He)",
+          "answers": [
+            "He has his eyes checked every year."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Did it or had it done?",
+      "instructions": "Choose the correct sentence.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "I didn’t cut my hair myself. I ___.",
+          "options": [
+            "had it cut",
+            "cut it"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Where do you ___?",
+          "options": [
+            "have your shoes repaired",
+            "have repaired your shoes"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ last week. It looks great.",
+          "options": [
+            "had her dress made",
+            "had made her dress"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We are ___ tomorrow.",
+          "options": [
+            "having the roof fixed",
+            "having fixed the roof"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He ___ by the doctor.",
+          "options": [
+            "had his arm checked",
+            "checked his arm by"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Past passive review",
+      "instructions": "Complete with the passive.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The skin ___ (leave) in the sun by the hunters.",
+          "blanks": [
+            [
+              "was left"
+            ]
+          ]
+        },
+        {
+          "prompt": "Everyone ___ (frighten) by the \"lion\".",
+          "blanks": [
+            [
+              "was frightened"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Ass ___ (know) by his voice.",
+          "blanks": [
+            [
+              "was known"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (beat) by his owner.",
+          "blanks": [
+            [
+              "was beaten"
+            ]
+          ]
+        },
+        {
+          "prompt": "The story ___ (tell) for more than 2,000 years.",
+          "blanks": [
+            [
+              "has been told"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "It says that he is rich.",
+          "answers": [
+            "It is said that he is rich."
+          ]
+        },
+        {
+          "prompt": "She is said be a good singer.",
+          "answers": [
+            "She is said to be a good singer."
+          ]
+        },
+        {
+          "prompt": "I cut my hair at the barber’s yesterday.",
+          "answers": [
+            "I had my hair cut at the barber’s yesterday.",
+            "I had my hair cut at the barber's yesterday."
+          ]
+        },
+        {
+          "prompt": "We had painted our house by a painter.",
+          "answers": [
+            "We had our house painted by a painter."
+          ]
+        },
+        {
+          "prompt": "He is believed to has left.",
+          "answers": [
+            "He is believed to have left."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "News from the village",
+      "instructions": "Complete the village news.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "It ___ said that a lion came to the village yesterday.",
+          "blanks": [
+            [
+              "is"
+            ]
+          ]
+        },
+        {
+          "prompt": "The lion is said ___ (be) very big.",
+          "blanks": [
+            [
+              "to be"
+            ]
+          ]
+        },
+        {
+          "prompt": "But now the \"lion\" is known ___ (be) only an Ass!",
+          "blanks": [
+            [
+              "to be"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Ass is said to ___ (wear) a lion’s skin.",
+          "blanks": [
+            [
+              "have worn"
+            ]
+          ]
+        },
+        {
+          "prompt": "His owner ___ (have) the skin taken away.",
+          "blanks": [
+            [
+              "had"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with have something done.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Where do you have your hair cut? (at a salon in town)",
+          "answers": [
+            "I have my hair cut at a salon in town."
+          ]
+        },
+        {
+          "prompt": "When did you last have your eyes tested? (two years ago)",
+          "answers": [
+            "I had my eyes tested two years ago."
+          ]
+        },
+        {
+          "prompt": "Do you repair your phone yourself? (no / at a shop)",
+          "answers": [
+            "No, I have my phone repaired at a shop.",
+            "No, I have it repaired at a shop."
+          ]
+        },
+        {
+          "prompt": "Who makes your clothes? (a tailor)",
+          "answers": [
+            "I have my clothes made by a tailor."
+          ]
+        },
+        {
+          "prompt": "Are you going to paint your room yourself? (no)",
+          "answers": [
+            "No, I'm going to have it painted.",
+            "No, I am going to have my room painted.",
+            "No, I'm going to have my room painted."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Ass find?",
+      "options": [
+        "A Lion’s skin",
+        "A bag of gold",
+        "A hunter’s bow"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who had left it out?",
+      "options": [
+        "The farmers",
+        "The Fox",
+        "The hunters"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why was it left in the sun?",
+      "options": [
+        "To sell it",
+        "To dry",
+        "To hide it"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where did the Ass go?",
+      "options": [
+        "Towards his native village",
+        "Into the forest",
+        "To the river"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did everyone do when he came?",
+      "options": [
+        "They laughed",
+        "They gave him food",
+        "They fled"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Ass feel?",
+      "options": [
+        "Sad",
+        "Proud",
+        "Afraid"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he do in his delight?",
+      "options": [
+        "He brayed",
+        "He danced",
+        "He slept"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did his owner do?",
+      "options": [
+        "He gave him a reward",
+        "He sold him",
+        "He gave him a sound cudgelling"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Fox know him?",
+      "options": [
+        "By his tail",
+        "By his voice",
+        "By his ears"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Fine clothes may disguise, but silly words will disclose a fool",
+        "Lions are kind",
+        "Never dry a skin in the sun"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Ass in the Lion’s Skin. Then report a story or rumour from your town using It is said that ... and talk about something you had done recently.",
+    "mustUse": [
+      "It is said that ... or is said to ...",
+      "have something done",
+      "at least one past passive"
+    ],
+    "modelAnswer": "An Ass found a lion skin that had been left by hunters. He put it on, and everyone ran away. But he was so proud that he brayed, and everyone knew him. He was beaten by his owner. In my town it is said that a new hospital will be built next year. The builder is said to be from Kigali. Last week I had my phone screen repaired at the market. I had it done quickly and cheaply.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "44–46"
+}

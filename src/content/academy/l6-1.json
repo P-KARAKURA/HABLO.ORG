@@ -1,0 +1,664 @@
+{
+  "id": "l6-1",
+  "course": "m06",
+  "number": 1,
+  "title": "The Bundle of Sticks",
+  "summary": "An authentic Aesop fable. The passive: is done, was done, has been done, will be done.",
+  "moral": "Union gives strength.",
+  "warmup": [
+    "Is your family or team stronger together or alone? Why?",
+    "Name things that are made, grown or built in Rwanda."
+  ],
+  "story": {
+    "title": "The Bundle of Sticks",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "An old man on the point of death summoned his sons around him to give them some parting advice. He ordered his servants to bring in a faggot of sticks, and said to his eldest son: “Break it.” The son strained and strained, but with all his efforts was unable to break the Bundle. The other sons also tried, but none of them was successful. “Untie the faggots,” said the father, “and each of you take a stick.” When they had done so, he called out to them: “Now, break,” and each stick was easily broken. “You see my meaning,” said their father."
+    ],
+    "moral": "Union gives strength.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "An old man is dying. His sons are called to his bed. A bundle of sticks is brought in by a servant. \"Break it,\" the father says to his eldest son.",
+      "The son tries and tries, but the bundle can’t be broken. The other sons try too. The bundle is not broken by anyone.",
+      "Then the bundle is untied, and each son is given one stick. Now every stick is broken easily. \"You see,\" says the father, \"when you are united, you will never be beaten.\" Union gives strength."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "summon",
+      "type": "v",
+      "meaning": "to order someone to come",
+      "example": "summoned his sons around him"
+    },
+    {
+      "word": "parting",
+      "type": "adj",
+      "meaning": "given when someone leaves or dies",
+      "example": "some parting advice"
+    },
+    {
+      "word": "servant",
+      "type": "n",
+      "meaning": "a person who works in someone’s house",
+      "example": "He ordered his servants"
+    },
+    {
+      "word": "faggot",
+      "type": "n",
+      "meaning": "(old use) a bundle of sticks tied together",
+      "example": "a faggot of sticks"
+    },
+    {
+      "word": "eldest",
+      "type": "adj",
+      "meaning": "oldest of a family’s children",
+      "example": "his eldest son"
+    },
+    {
+      "word": "strain",
+      "type": "v",
+      "meaning": "to try very hard using all your strength",
+      "example": "The son strained and strained"
+    },
+    {
+      "word": "effort",
+      "type": "n",
+      "meaning": "hard work to do something",
+      "example": "with all his efforts"
+    },
+    {
+      "word": "successful",
+      "type": "adj",
+      "meaning": "achieving what you tried to do",
+      "example": "none of them was successful"
+    },
+    {
+      "word": "untie",
+      "type": "v",
+      "meaning": "to open something that is tied",
+      "example": "Untie the faggots"
+    },
+    {
+      "word": "union",
+      "type": "n",
+      "meaning": "being joined together",
+      "example": "Union gives strength"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "The passive: be + past participle",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the passive when the action is more important than who does it. Add by + person only when it is useful."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Tense",
+            "Active",
+            "Passive"
+          ],
+          "rows": [
+            [
+              "present simple",
+              "They make baskets here.",
+              "Baskets are made here."
+            ],
+            [
+              "past simple",
+              "The servant brought the sticks.",
+              "The sticks were brought (by the servant)."
+            ],
+            [
+              "present perfect",
+              "Someone has broken the bundle.",
+              "The bundle has been broken."
+            ],
+            [
+              "will",
+              "They will untie it.",
+              "It will be untied."
+            ],
+            [
+              "can / must",
+              "You can’t break it.",
+              "It can’t be broken."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Questions and negatives",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Was the bundle broken? No, it wasn’t.",
+            "Where is coffee grown in Rwanda?",
+            "The sticks were not broken."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Past participles",
+      "instructions": "Write the past participle.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "break → ___",
+          "blanks": [
+            [
+              "broken"
+            ]
+          ]
+        },
+        {
+          "prompt": "bring → ___",
+          "blanks": [
+            [
+              "brought"
+            ]
+          ]
+        },
+        {
+          "prompt": "give → ___",
+          "blanks": [
+            [
+              "given"
+            ]
+          ]
+        },
+        {
+          "prompt": "tie → ___",
+          "blanks": [
+            [
+              "tied"
+            ]
+          ]
+        },
+        {
+          "prompt": "make → ___",
+          "blanks": [
+            [
+              "made"
+            ]
+          ]
+        },
+        {
+          "prompt": "grow → ___",
+          "blanks": [
+            [
+              "grown"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Present passive",
+      "instructions": "Write the verb in the present simple passive.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Coffee ___ (grow) in many parts of Rwanda.",
+          "blanks": [
+            [
+              "is grown"
+            ]
+          ]
+        },
+        {
+          "prompt": "English ___ (speak) all over the world.",
+          "blanks": [
+            [
+              "is spoken"
+            ]
+          ]
+        },
+        {
+          "prompt": "These baskets ___ (make) by hand.",
+          "blanks": [
+            [
+              "are made"
+            ]
+          ]
+        },
+        {
+          "prompt": "The market ___ (clean) every evening.",
+          "blanks": [
+            [
+              "is cleaned"
+            ]
+          ]
+        },
+        {
+          "prompt": "Many fables ___ (tell) to children.",
+          "blanks": [
+            [
+              "are told"
+            ]
+          ]
+        },
+        {
+          "prompt": "The doors ___ (lock) at ten.",
+          "blanks": [
+            [
+              "are locked"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Past passive",
+      "instructions": "Write the verb in the past simple passive.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The sons ___ (call) to their father’s bed.",
+          "blanks": [
+            [
+              "were called"
+            ]
+          ]
+        },
+        {
+          "prompt": "A bundle of sticks ___ (bring) in.",
+          "blanks": [
+            [
+              "was brought"
+            ]
+          ]
+        },
+        {
+          "prompt": "The bundle ___ (not / break).",
+          "blanks": [
+            [
+              "wasn't broken",
+              "was not broken"
+            ]
+          ]
+        },
+        {
+          "prompt": "Each son ___ (give) one stick.",
+          "blanks": [
+            [
+              "was given"
+            ]
+          ]
+        },
+        {
+          "prompt": "The fables ___ (translate) by Joseph Jacobs.",
+          "blanks": [
+            [
+              "were translated"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Active to passive",
+      "instructions": "Rewrite in the passive.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "A servant brought the sticks.",
+          "answers": [
+            "The sticks were brought by a servant."
+          ]
+        },
+        {
+          "prompt": "They built this school in 2010.",
+          "answers": [
+            "This school was built in 2010."
+          ]
+        },
+        {
+          "prompt": "People speak Kinyarwanda in Rwanda.",
+          "answers": [
+            "Kinyarwanda is spoken in Rwanda."
+          ]
+        },
+        {
+          "prompt": "Someone has stolen my bike.",
+          "answers": [
+            "My bike has been stolen."
+          ]
+        },
+        {
+          "prompt": "They will finish the road next year.",
+          "answers": [
+            "The road will be finished next year."
+          ]
+        },
+        {
+          "prompt": "You can’t break the bundle.",
+          "answers": [
+            "The bundle can't be broken."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Which tense?",
+      "instructions": "Choose the correct passive form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The new bridge ___ next year.",
+          "options": [
+            "will be opened",
+            "was opened"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This song ___ in 1990.",
+          "options": [
+            "was written",
+            "has been written"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My phone ___. I can’t find it anywhere!",
+          "options": [
+            "has been stolen",
+            "is stolen"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Tea ___ in Nyamasheke.",
+          "options": [
+            "is grown",
+            "was growing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The sticks must ___ one by one.",
+          "options": [
+            "be broken",
+            "broken"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The bundle was break by nobody.",
+          "answers": [
+            "The bundle was broken by nobody."
+          ]
+        },
+        {
+          "prompt": "Coffee is grow in Rwanda.",
+          "answers": [
+            "Coffee is grown in Rwanda."
+          ]
+        },
+        {
+          "prompt": "The sticks was brought in.",
+          "answers": [
+            "The sticks were brought in."
+          ]
+        },
+        {
+          "prompt": "My bag has stolen.",
+          "answers": [
+            "My bag has been stolen."
+          ]
+        },
+        {
+          "prompt": "The house will built next year.",
+          "answers": [
+            "The house will be built next year."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Make questions",
+      "instructions": "Write a passive question.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Where / tea / grow?",
+          "answers": [
+            "Where is tea grown?"
+          ]
+        },
+        {
+          "prompt": "When / this school / build?",
+          "answers": [
+            "When was this school built?"
+          ]
+        },
+        {
+          "prompt": "the bundle / break?",
+          "answers": [
+            "Was the bundle broken?"
+          ]
+        },
+        {
+          "prompt": "What / this food / call?",
+          "answers": [
+            "What is this food called?"
+          ]
+        },
+        {
+          "prompt": "the letters / send / yet?",
+          "answers": [
+            "Have the letters been sent yet?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About your country",
+      "instructions": "Complete with the passive.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Umuganura ___ (celebrate) in August.",
+          "blanks": [
+            [
+              "is celebrated"
+            ]
+          ]
+        },
+        {
+          "prompt": "Kigali Convention Centre ___ (open) in 2016.",
+          "blanks": [
+            [
+              "was opened"
+            ]
+          ]
+        },
+        {
+          "prompt": "Gorillas ___ (protect) in Volcanoes National Park.",
+          "blanks": [
+            [
+              "are protected"
+            ]
+          ]
+        },
+        {
+          "prompt": "Many new trees ___ (plant) every year.",
+          "blanks": [
+            [
+              "are planted"
+            ]
+          ]
+        },
+        {
+          "prompt": "More roads ___ (build) in the future.",
+          "blanks": [
+            [
+              "will be built"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who did the old man summon?",
+      "options": [
+        "His sons",
+        "His servants",
+        "His friends"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did he summon them?",
+      "options": [
+        "To give them money",
+        "To ask for help",
+        "To give them some parting advice"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the servants bring in?",
+      "options": [
+        "Some food",
+        "A faggot of sticks",
+        "A bag of gold"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who tried first?",
+      "options": [
+        "The eldest son",
+        "The youngest son",
+        "A servant"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Could the eldest son break the bundle?",
+      "options": [
+        "Yes, easily",
+        "Yes, after two tries",
+        "No, he was unable to"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Were the other sons successful?",
+      "options": [
+        "Only one was",
+        "No, none of them was",
+        "Yes, all of them"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the father tell them to do next?",
+      "options": [
+        "Untie the faggots and each take a stick",
+        "Throw the sticks away",
+        "Make a fire"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to each single stick?",
+      "options": [
+        "Nobody could break it",
+        "It was burned",
+        "It was easily broken"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the father want his sons to learn?",
+      "options": [
+        "To collect wood",
+        "To stay together",
+        "To be strong alone"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Union gives strength",
+        "Sticks are weak",
+        "Old men are wise"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Bundle of Sticks. Then describe a team, club or group you belong to: how it was started and what is done together.",
+    "mustUse": [
+      "at least two present passives",
+      "at least two past passives",
+      "one passive with will or can"
+    ],
+    "modelAnswer": "An old man called his sons. A bundle of sticks was brought in, and each son tried to break it, but it couldn’t be broken. Then the sticks were untied, and each stick was broken easily. Together they were strong. I belong to a youth savings group. It was started in 2022 by ten friends. Money is collected every week, and loans are given to members. Last year a small shop was opened with our savings. Next year more members will be invited.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "42–43"
+}
