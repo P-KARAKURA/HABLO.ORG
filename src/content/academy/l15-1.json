@@ -1,0 +1,672 @@
+{
+  "id": "l15-1",
+  "course": "m15",
+  "number": 1,
+  "title": "The Fox and the Cat",
+  "summary": "An authentic Aesop fable. At, on and in for time (at 6, on Monday, in May) and place (at the bus stop, on the wall, in the box).",
+  "moral": "Better one safe way than a hundred on which you cannot reckon.",
+  "warmup": [
+    "Is it better to have one good plan or many plans?",
+    "Where and when do you study best?"
+  ],
+  "story": {
+    "title": "The Fox and the Cat",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Fox was boasting to a Cat of its clever devices for escaping its enemies. “I have a whole bag of tricks,” he said, “which contains a hundred ways of escaping my enemies.”",
+      "“I have only one,” said the Cat; “but I can generally manage with that.” Just at that moment they heard the cry of a pack of hounds coming towards them, and the Cat immediately scampered up a tree and hid herself in the boughs. “This is my plan,” said the Cat. “What are you going to do?” The Fox thought first of one way, then of another, and while he was debating the hounds came nearer and nearer, and at last the Fox in his confusion was caught up by the hounds and soon killed by the huntsmen. Miss Puss, who had been looking on, said:"
+    ],
+    "moral": "Better one safe way than a hundred on which you cannot reckon.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "One morning in the forest, a Fox meets a Cat at the edge of a field. \"I have a hundred tricks in my bag,\" he says proudly. \"I have only one,\" says the Cat.",
+      "At that moment they hear the hunting dogs. In a second the Cat runs up a tree and sits on a high branch, safe in the leaves.",
+      "The Fox thinks of one trick, then another. He is still thinking at the foot of the tree when the dogs catch him. On that day the Cat learned what she already knew: one safe plan is better than a hundred you can’t use."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "boast",
+      "type": "v",
+      "meaning": "to talk too proudly about yourself",
+      "example": "A Fox was boasting to a Cat"
+    },
+    {
+      "word": "device",
+      "type": "n",
+      "meaning": "a plan or trick",
+      "example": "its clever devices for escaping"
+    },
+    {
+      "word": "trick",
+      "type": "n",
+      "meaning": "a clever way of doing something",
+      "example": "a whole bag of tricks"
+    },
+    {
+      "word": "contain",
+      "type": "v",
+      "meaning": "to have something inside",
+      "example": "which contains a hundred ways"
+    },
+    {
+      "word": "generally",
+      "type": "adv",
+      "meaning": "usually",
+      "example": "I can generally manage with that"
+    },
+    {
+      "word": "pack",
+      "type": "n",
+      "meaning": "a group of dogs or wolves",
+      "example": "a pack of hounds"
+    },
+    {
+      "word": "scamper",
+      "type": "v",
+      "meaning": "to run with quick, short steps",
+      "example": "scampered up a tree"
+    },
+    {
+      "word": "bough",
+      "type": "n",
+      "meaning": "a large branch of a tree",
+      "example": "hid herself in the boughs"
+    },
+    {
+      "word": "debate",
+      "type": "v",
+      "meaning": "to think carefully about what to do",
+      "example": "while he was debating"
+    },
+    {
+      "word": "confusion",
+      "type": "n",
+      "meaning": "not knowing what to do",
+      "example": "in his confusion"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "At, on, in: time",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "at",
+            "on",
+            "in"
+          ],
+          "rows": [
+            [
+              "times: at 6 o’clock, at noon, at night",
+              "days and dates: on Monday, on 4 July, on my birthday",
+              "months, years, seasons: in May, in 2026, in the rainy season"
+            ],
+            [
+              "at the weekend, at Christmas, at the moment",
+              "on Monday morning, on Christmas Day",
+              "in the morning / afternoon / evening, in two days (= two days from now)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "At, on, in: place",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "at (a point)",
+            "on (a surface or line)",
+            "in (inside an area or space)"
+          ],
+          "rows": [
+            [
+              "at the bus stop, at the door, at school, at work",
+              "on the wall, on the table, on a branch, on the left",
+              "in the box, in the tree, in Kigali, in a car"
+            ],
+            [
+              "at the foot of the tree, at the top of the page",
+              "on a bus / train / plane, on the second floor",
+              "in the forest, in bed, in the picture"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Time: at, on or in?",
+      "instructions": "Choose at, on or in.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "I get up ___ six o’clock.",
+          "options": [
+            "at",
+            "on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We have English ___ Monday.",
+          "options": [
+            "on",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My birthday is ___ May.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She was born ___ 2004.",
+          "options": [
+            "in",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I don’t work ___ the weekend.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It’s cold ___ night.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Time: complete",
+      "instructions": "Write at, on or in.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox met the Cat ___ the morning.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "Let’s meet ___ Friday afternoon.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "Independence Day is ___ 1 July.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "The class starts ___ 8.30.",
+          "blanks": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’ll call you ___ two days.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "We visit our family ___ Christmas.",
+          "blanks": [
+            [
+              "at"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Place: at, on or in?",
+      "instructions": "Choose at, on or in.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Cat sat ___ a high branch.",
+          "options": [
+            "on",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Fox waited ___ the foot of the tree.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Cat hid ___ the leaves.",
+          "options": [
+            "in",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "There is a picture ___ the wall.",
+          "options": [
+            "on",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ll meet you ___ the bus stop.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My aunt lives ___ Kigali.",
+          "options": [
+            "in",
+            "at"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Place: complete",
+      "instructions": "Write at, on or in.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Your keys are ___ the table.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "She is ___ work until five.",
+          "blanks": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "prompt": "The children are ___ the classroom.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "Write your name ___ the top of the page.",
+          "blanks": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "prompt": "I read a book ___ the bus.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "The fox lived ___ the forest.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Make the sentence",
+      "instructions": "Put the words in order.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "at / the Cat / ran / up the tree / once",
+          "answers": [
+            "The Cat ran up the tree at once.",
+            "At once the Cat ran up the tree."
+          ]
+        },
+        {
+          "prompt": "on / was born / I / 12 March",
+          "answers": [
+            "I was born on 12 March."
+          ]
+        },
+        {
+          "prompt": "in / lives / he / Huye",
+          "answers": [
+            "He lives in Huye."
+          ]
+        },
+        {
+          "prompt": "at / the dogs / arrived / noon",
+          "answers": [
+            "The dogs arrived at noon."
+          ]
+        },
+        {
+          "prompt": "in / my brother / the evening / studies",
+          "answers": [
+            "My brother studies in the evening."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I was born in 12 March.",
+          "answers": [
+            "I was born on 12 March."
+          ]
+        },
+        {
+          "prompt": "The meeting is on 3 o’clock.",
+          "answers": [
+            "The meeting is at 3 o’clock.",
+            "The meeting is at 3 o'clock."
+          ]
+        },
+        {
+          "prompt": "She lives at Kigali.",
+          "answers": [
+            "She lives in Kigali."
+          ]
+        },
+        {
+          "prompt": "The cat is in the roof.",
+          "answers": [
+            "The cat is on the roof."
+          ]
+        },
+        {
+          "prompt": "I’ll see you in Monday.",
+          "answers": [
+            "I'll see you on Monday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Fox and the Cat",
+      "instructions": "Complete the story with at, on or in.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox met the Cat one morning ___ the forest.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ that moment they heard the dogs.",
+          "blanks": [
+            [
+              "At"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Cat ran up a tree and sat ___ a branch.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "She was safe ___ the leaves.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox was still ___ the foot of the tree when the dogs came.",
+          "blanks": [
+            [
+              "at"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "When were you born? (in 2003)",
+          "answers": [
+            "I was born in 2003."
+          ]
+        },
+        {
+          "prompt": "What time do you go to bed? (at ten)",
+          "answers": [
+            "I go to bed at ten.",
+            "I go to bed at ten o’clock.",
+            "I go to bed at ten o'clock."
+          ]
+        },
+        {
+          "prompt": "Where do you live? (in Musanze)",
+          "answers": [
+            "I live in Musanze."
+          ]
+        },
+        {
+          "prompt": "Where do you wait for the bus? (at the bus stop near my house)",
+          "answers": [
+            "I wait at the bus stop near my house."
+          ]
+        },
+        {
+          "prompt": "When do you have English class? (on Tuesday and Thursday)",
+          "answers": [
+            "I have English class on Tuesday and Thursday.",
+            "I have English on Tuesday and Thursday."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the Fox boasting about?",
+      "options": [
+        "His clever ways of escaping enemies",
+        "His beautiful tail",
+        "His big house"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How many tricks did the Fox say he had?",
+      "options": [
+        "One",
+        "Ten",
+        "A hundred"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How many did the Cat have?",
+      "options": [
+        "A hundred",
+        "Only one",
+        "Two"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did they hear?",
+      "options": [
+        "A pack of hounds",
+        "A storm",
+        "A hunter’s horn only"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Cat do?",
+      "options": [
+        "She ran into a hole",
+        "She fought the dogs",
+        "She scampered up a tree"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Where did she hide?",
+      "options": [
+        "In the river",
+        "In the boughs",
+        "In the grass"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Fox do?",
+      "options": [
+        "He thought of one way, then another",
+        "He ran away fast",
+        "He climbed the tree too"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to the Fox?",
+      "options": [
+        "He escaped",
+        "The Cat helped him",
+        "The hounds caught him"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who watched it all?",
+      "options": [
+        "Another fox",
+        "Miss Puss, the Cat",
+        "The huntsmen"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Better one safe way than a hundred on which you cannot reckon",
+        "Cats are fast",
+        "Foxes are clever"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox and the Cat. Then describe your usual week: when and where you do things.",
+    "mustUse": [
+      "at, on, in for time",
+      "at, on, in for place",
+      "one phrase like at the moment or in the morning"
+    ],
+    "modelAnswer": "A Fox told a Cat he had a hundred tricks. The Cat had only one. When the hounds came, the Cat ran up a tree and sat on a branch in the leaves. The Fox couldn’t decide, and the dogs caught him at the foot of the tree. I get up at six in the morning. On Monday and Wednesday I study at the library in town. On Saturday I work at my uncle’s shop. In the evening I read a book in my room or on the bus. At the moment I am preparing for an exam in June.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "121–125"
+}

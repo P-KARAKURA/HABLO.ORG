@@ -1,0 +1,654 @@
+{
+  "id": "l16-1",
+  "course": "m16",
+  "number": 1,
+  "title": "The Wolf and the Crane",
+  "summary": "An authentic Aesop fable. Phrasal verbs with in, out, on and off (take out, find out, carry on, set off ...); word order with objects.",
+  "moral": "Gratitude and greed go not together.",
+  "warmup": [
+    "Have you ever helped someone who did not thank you?",
+    "Which English phrasal verbs do you already know?"
+  ],
+  "story": {
+    "title": "The Wolf and the Crane",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Wolf had been gorging on an animal he had killed, when suddenly a small bone in the meat stuck in his throat and he could not swallow it. He soon felt terrible pain in his throat, and ran up and down groaning and groaning and seeking for something to relieve the pain. He tried to induce every one he met to remove the bone. “I would give anything,” said he, “if you would take it out.” At last the Crane agreed to try, and told the Wolf to lie on his side and open his jaws as wide as he could. Then the Crane put its long neck down the Wolf’s throat, and with its beak loosened the bone, till at last it got it out.",
+      "“Will you kindly give me the reward you promised?” said the Crane.",
+      "The Wolf grinned and showed his teeth and said: “Be content. You have put your head inside a Wolf’s mouth and taken it out again in safety; that ought to be reward enough for you.”"
+    ],
+    "moral": "Gratitude and greed go not together.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Wolf is eating too fast, and a bone gets stuck in his throat. He runs around asking everyone, \"Please take it out! I will pay you well.\"",
+      "Nobody wants to help, but at last a Crane agrees to try. \"Lie down and open your mouth wide,\" she says. She puts her long neck in, carries on carefully, and pulls the bone out.",
+      "\"Now, can I have my reward?\" she asks. The Wolf shows his teeth. \"You put your head in a Wolf’s mouth and took it out safely. That’s your reward! Now off you go.\" The Crane found out that greedy people are rarely grateful."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "gorge",
+      "type": "v",
+      "meaning": "to eat a lot, too quickly",
+      "example": "A Wolf had been gorging"
+    },
+    {
+      "word": "bone",
+      "type": "n",
+      "meaning": "a hard part inside the body",
+      "example": "a small bone in the meat"
+    },
+    {
+      "word": "swallow",
+      "type": "v",
+      "meaning": "to make food go down your throat",
+      "example": "he could not swallow it"
+    },
+    {
+      "word": "throat",
+      "type": "n",
+      "meaning": "the inside of the neck",
+      "example": "stuck in his throat"
+    },
+    {
+      "word": "relieve",
+      "type": "v",
+      "meaning": "to make pain less",
+      "example": "to relieve the pain"
+    },
+    {
+      "word": "induce",
+      "type": "v",
+      "meaning": "to persuade someone to do something",
+      "example": "He tried to induce every one he met"
+    },
+    {
+      "word": "remove",
+      "type": "v",
+      "meaning": "to take away",
+      "example": "to remove the bone"
+    },
+    {
+      "word": "jaws",
+      "type": "n",
+      "meaning": "the bones of the mouth",
+      "example": "open his jaws as wide as he could"
+    },
+    {
+      "word": "loosen",
+      "type": "v",
+      "meaning": "to make less tight",
+      "example": "with its beak loosened the bone"
+    },
+    {
+      "word": "grin",
+      "type": "v",
+      "meaning": "to smile widely",
+      "example": "The Wolf grinned"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Phrasal verbs: in, out, on, off",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Particle",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "in",
+              "enter, include",
+              "come in, fill in (a form), give in (stop fighting), move in"
+            ],
+            [
+              "out",
+              "leave, remove, discover, finish",
+              "take out, find out, run out (of), work out (a problem), go out"
+            ],
+            [
+              "on",
+              "continue; wear; start a machine",
+              "carry on, go on, put on (clothes), turn on (the light)"
+            ],
+            [
+              "off",
+              "leave, remove, stop",
+              "set off (start a journey), take off, turn off, call off (cancel)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Word order with objects",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "With a noun, both orders: \"Take out the bone.\" / \"Take the bone out.\"",
+            "With a pronoun (it, them, him), the pronoun goes in the middle: \"Take it out.\" (not Take out it.)"
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Meaning",
+      "instructions": "Choose the phrasal verb with the same meaning.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "continue = ___",
+          "options": [
+            "carry on",
+            "set off"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "discover = ___",
+          "options": [
+            "find out",
+            "fill in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "cancel = ___",
+          "options": [
+            "call off",
+            "go on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "start a journey = ___",
+          "options": [
+            "set off",
+            "turn on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "remove = ___",
+          "options": [
+            "take out",
+            "give in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "have no more = ___",
+          "options": [
+            "run out",
+            "move in"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Complete the phrasal verb",
+      "instructions": "Write in, out, on or off.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Please take ___ the bone!",
+          "blanks": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "prompt": "Carry ___ with your work. Don’t stop.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "The match was called ___ because of the rain.",
+          "blanks": [
+            [
+              "off"
+            ]
+          ]
+        },
+        {
+          "prompt": "Please fill ___ this form.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "Turn ___ the light. It’s dark.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "We set ___ at 6 am.",
+          "blanks": [
+            [
+              "off"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Pronoun word order",
+      "instructions": "Replace the noun with it or them.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Take out the bone.",
+          "answers": [
+            "Take it out."
+          ]
+        },
+        {
+          "prompt": "Put on your shoes.",
+          "answers": [
+            "Put them on."
+          ]
+        },
+        {
+          "prompt": "Turn off the TV.",
+          "answers": [
+            "Turn it off."
+          ]
+        },
+        {
+          "prompt": "Fill in the form.",
+          "answers": [
+            "Fill it in."
+          ]
+        },
+        {
+          "prompt": "Call off the meeting.",
+          "answers": [
+            "Call it off."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Choose the verb",
+      "instructions": "Choose the best phrasal verb.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "We have ___ milk. Can you buy some?",
+          "options": [
+            "run out of",
+            "found out"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Did you ___ who took my phone?",
+          "options": [
+            "find out",
+            "carry on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It’s cold. ___ your jacket.",
+          "options": [
+            "Put on",
+            "Take off"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The plane ___ at ten.",
+          "options": [
+            "took off",
+            "put on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don’t ___! You can do it!",
+          "options": [
+            "give in",
+            "go out"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Can you ___ this maths problem?",
+          "options": [
+            "work out",
+            "take off"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Rewrite with a phrasal verb",
+      "instructions": "Use the phrasal verb in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Please continue reading. (carry on)",
+          "answers": [
+            "Please carry on reading."
+          ]
+        },
+        {
+          "prompt": "The wedding was cancelled. (call off)",
+          "answers": [
+            "The wedding was called off."
+          ]
+        },
+        {
+          "prompt": "We left early in the morning. (set off)",
+          "answers": [
+            "We set off early in the morning."
+          ]
+        },
+        {
+          "prompt": "I discovered the truth. (find out)",
+          "answers": [
+            "I found out the truth.",
+            "I found the truth out."
+          ]
+        },
+        {
+          "prompt": "Remove your shoes, please. (take off)",
+          "answers": [
+            "Take off your shoes, please.",
+            "Take your shoes off, please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Take out it.",
+          "answers": [
+            "Take it out."
+          ]
+        },
+        {
+          "prompt": "Put on them.",
+          "answers": [
+            "Put them on."
+          ]
+        },
+        {
+          "prompt": "We have run out milk.",
+          "answers": [
+            "We have run out of milk."
+          ]
+        },
+        {
+          "prompt": "Carry in! Don’t stop.",
+          "answers": [
+            "Carry on! Don't stop."
+          ]
+        },
+        {
+          "prompt": "Turn off it, please.",
+          "answers": [
+            "Turn it off, please."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Wolf and the Crane",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"Please take this bone ___ of my throat!\" said the Wolf.",
+          "blanks": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Crane put her head ___ his mouth.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "She carried ___ until the bone was loose.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "At last she took it ___.",
+          "blanks": [
+            [
+              "out"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Crane found ___ that the Wolf was ungrateful.",
+          "blanks": [
+            [
+              "out"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What time do you set off for school? (at seven)",
+          "answers": [
+            "I set off for school at seven.",
+            "I set off at seven."
+          ]
+        },
+        {
+          "prompt": "What do you take off when you go home? (my shoes)",
+          "answers": [
+            "I take off my shoes.",
+            "I take my shoes off."
+          ]
+        },
+        {
+          "prompt": "What do you do when you run out of money? (borrow from my brother)",
+          "answers": [
+            "When I run out of money, I borrow from my brother.",
+            "I borrow from my brother."
+          ]
+        },
+        {
+          "prompt": "How do you find out the news? (on my phone)",
+          "answers": [
+            "I find out the news on my phone."
+          ]
+        },
+        {
+          "prompt": "Do you turn off your phone in class? (yes)",
+          "answers": [
+            "Yes, I turn it off in class.",
+            "Yes, I turn off my phone in class.",
+            "Yes, I turn my phone off in class."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What had the Wolf been doing?",
+      "options": [
+        "Gorging on an animal he had killed",
+        "Sleeping",
+        "Drinking from a stream"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What stuck in his throat?",
+      "options": [
+        "A stone",
+        "A thorn",
+        "A small bone"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did he feel?",
+      "options": [
+        "Hungry",
+        "Terrible pain",
+        "Very happy"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he promise?",
+      "options": [
+        "To give anything to whoever took it out",
+        "To leave the forest",
+        "Never to eat again"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who agreed to try?",
+      "options": [
+        "The Fox",
+        "The Lamb",
+        "The Crane"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Crane tell the Wolf to do?",
+      "options": [
+        "Close his eyes",
+        "Lie on his side and open his jaws wide",
+        "Drink water"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the Crane get the bone out?",
+      "options": [
+        "She put her long neck down his throat and used her beak",
+        "She used her feet",
+        "She shook him"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Crane ask for afterwards?",
+      "options": [
+        "Some meat",
+        "A new home",
+        "The reward he promised"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Wolf say her reward was?",
+      "options": [
+        "His friendship",
+        "Taking her head out of his mouth safely",
+        "A bag of gold"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Gratitude and greed go not together",
+        "Cranes are greedy",
+        "Never eat bones"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Wolf and the Crane. Then talk about a time you helped someone, using at least four phrasal verbs.",
+    "mustUse": [
+      "four phrasal verbs with in, out, on or off",
+      "one phrasal verb with a pronoun in the middle (take it out)",
+      "find out or carry on"
+    ],
+    "modelAnswer": "A Wolf got a bone stuck in his throat. He promised a big reward if someone took it out. A Crane put her long neck in and took the bone out. But the Wolf said her reward was getting her head out safely. Last month my neighbour’s car broke down at night. I put on my jacket and went out to help. We found out the battery was dead. I called my cousin, and he brought cables. We carried on working until the car started, and then my neighbour set off home. He thanked me the next day, unlike the Wolf!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "137–141"
+}

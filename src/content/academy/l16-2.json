@@ -1,0 +1,648 @@
+{
+  "id": "l16-2",
+  "course": "m16",
+  "number": 2,
+  "title": "The Miser and His Gold",
+  "summary": "An authentic Aesop fable. Phrasal verbs with up, down, away and back (dig up, put down, give away, pay back ...).",
+  "moral": "Wealth unused might as well not exist.",
+  "warmup": [
+    "What is the point of money that you never use?",
+    "Do you save money? What for?"
+  ],
+  "story": {
+    "title": "The Miser and His Gold",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Once upon a time there was a Miser who used to hide his gold at the foot of a tree in his garden; but every week he used to go and dig it up and gloat over his gains. A robber, who had noticed this, went and dug up the gold and decamped with it. When the Miser next came to gloat over his treasures, he found nothing but the empty hole. He tore his hair, and raised such an outcry that all the neighbours came around him, and he told them how he used to come and visit his gold. “Did you ever take any of it out?” asked one of them.",
+      "“Nay,” said he, “I only came to look at it.”",
+      "“Then come again and look at the hole,” said a neighbour; “it will do you just as much good.”"
+    ],
+    "moral": "Wealth unused might as well not exist.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Miser hides his gold under a tree in his garden. Every week he digs it up, looks at it, and puts it back. He never spends any of it.",
+      "A thief sees him. One night the thief digs up the gold and runs away with it. When the Miser comes back, he finds only an empty hole. He breaks down and cries so loudly that his neighbours come over.",
+      "\"Did you ever use any of the gold?\" one asks. \"No, I only came to look at it.\" \"Then come back and look at the hole,\" says the neighbour. \"It will do you as much good.\" Wealth that you never use might as well not be there."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "miser",
+      "type": "n",
+      "meaning": "a person who loves money and hates to spend it",
+      "example": "there was a Miser"
+    },
+    {
+      "word": "dig up",
+      "type": "phr v",
+      "meaning": "to take something out of the ground",
+      "example": "go and dig it up"
+    },
+    {
+      "word": "gloat",
+      "type": "v",
+      "meaning": "to look at something with selfish pleasure",
+      "example": "gloat over his gains"
+    },
+    {
+      "word": "gains",
+      "type": "n",
+      "meaning": "money or things you have got",
+      "example": "his gains"
+    },
+    {
+      "word": "robber",
+      "type": "n",
+      "meaning": "a person who steals",
+      "example": "A robber, who had noticed this"
+    },
+    {
+      "word": "decamp",
+      "type": "v",
+      "meaning": "to leave suddenly and secretly",
+      "example": "decamped with it"
+    },
+    {
+      "word": "treasure",
+      "type": "n",
+      "meaning": "gold, jewels and other valuable things",
+      "example": "to gloat over his treasures"
+    },
+    {
+      "word": "tear your hair",
+      "type": "phr",
+      "meaning": "to show that you are very upset",
+      "example": "He tore his hair"
+    },
+    {
+      "word": "outcry",
+      "type": "n",
+      "meaning": "loud cries of anger or sadness",
+      "example": "raised such an outcry"
+    },
+    {
+      "word": "wealth",
+      "type": "n",
+      "meaning": "a large amount of money",
+      "example": "Wealth unused might as well not exist"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Phrasal verbs: up, down, away, back",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Particle",
+            "Meaning",
+            "Examples"
+          ],
+          "rows": [
+            [
+              "up",
+              "increase; complete; come out",
+              "dig up, give up (stop), pick up, turn up (arrive), use up, make up (invent)"
+            ],
+            [
+              "down",
+              "decrease; on paper; stop working",
+              "put down, write down, break down, turn down (refuse), calm down, slow down"
+            ],
+            [
+              "away",
+              "leave; remove",
+              "run away, give away (for free), throw away, put away (tidy), go away"
+            ],
+            [
+              "back",
+              "return",
+              "come back, pay back, give back, call back, look back"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Remember: with a pronoun, the pronoun goes in the middle: dig it up, put it back, pay me back."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Meaning",
+      "instructions": "Choose the phrasal verb with the same meaning.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "return money you borrowed = ___",
+          "options": [
+            "pay back",
+            "give up"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "stop trying = ___",
+          "options": [
+            "give up",
+            "give away"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "refuse an offer = ___",
+          "options": [
+            "turn down",
+            "turn up"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "stop working (a car or machine) = ___",
+          "options": [
+            "break down",
+            "put down"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "give something for free = ___",
+          "options": [
+            "give away",
+            "give back"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "return a phone call = ___",
+          "options": [
+            "call back",
+            "call off"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Complete the phrasal verb",
+      "instructions": "Write up, down, away or back.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Every week the Miser dug ___ his gold.",
+          "blanks": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "prompt": "Then he put it ___ in the hole.",
+          "blanks": [
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "prompt": "The robber ran ___ with the gold.",
+          "blanks": [
+            [
+              "away"
+            ]
+          ]
+        },
+        {
+          "prompt": "Please write ___ my phone number.",
+          "blanks": [
+            [
+              "down"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’ll pay you ___ next week.",
+          "blanks": [
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "prompt": "Don’t throw ___ that box. I need it.",
+          "blanks": [
+            [
+              "away"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Pronoun word order",
+      "instructions": "Replace the noun with it, them, me ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He dug up the gold.",
+          "answers": [
+            "He dug it up."
+          ]
+        },
+        {
+          "prompt": "Put back the money.",
+          "answers": [
+            "Put it back."
+          ]
+        },
+        {
+          "prompt": "Write down the words.",
+          "answers": [
+            "Write them down."
+          ]
+        },
+        {
+          "prompt": "She gave away her old clothes.",
+          "answers": [
+            "She gave them away."
+          ]
+        },
+        {
+          "prompt": "Can you pick up the children at five?",
+          "answers": [
+            "Can you pick them up at five?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Choose the verb",
+      "instructions": "Choose the best phrasal verb.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "My car ___ on the way to Musanze.",
+          "options": [
+            "broke down",
+            "turned up"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He was offered a job, but he ___ it ___.",
+          "options": [
+            "turned / down",
+            "turned / up"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___! You’re driving too fast.",
+          "options": [
+            "Slow down",
+            "Put down"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ve ___ all the sugar. We need more.",
+          "options": [
+            "used up",
+            "given back"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Can you ___ my book? I need it for the exam.",
+          "options": [
+            "give back",
+            "give away"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Our guests ___ very late.",
+          "options": [
+            "turned up",
+            "turned down"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Rewrite with a phrasal verb",
+      "instructions": "Use the phrasal verb in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He stopped smoking. (give up)",
+          "answers": [
+            "He gave up smoking."
+          ]
+        },
+        {
+          "prompt": "The thief escaped. (run away)",
+          "answers": [
+            "The thief ran away."
+          ]
+        },
+        {
+          "prompt": "Return my pen, please. (give back)",
+          "answers": [
+            "Give back my pen, please.",
+            "Give my pen back, please.",
+            "Give me back my pen, please."
+          ]
+        },
+        {
+          "prompt": "She refused the invitation. (turn down)",
+          "answers": [
+            "She turned down the invitation.",
+            "She turned the invitation down."
+          ]
+        },
+        {
+          "prompt": "Relax, everything is fine. (calm down)",
+          "answers": [
+            "Calm down, everything is fine."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He dug up it.",
+          "answers": [
+            "He dug it up."
+          ]
+        },
+        {
+          "prompt": "I’ll pay back you tomorrow.",
+          "answers": [
+            "I'll pay you back tomorrow."
+          ]
+        },
+        {
+          "prompt": "Please write down them.",
+          "answers": [
+            "Please write them down."
+          ]
+        },
+        {
+          "prompt": "My phone broke up yesterday. (stopped working)",
+          "answers": [
+            "My phone broke down yesterday."
+          ]
+        },
+        {
+          "prompt": "Don’t give away! Keep trying.",
+          "answers": [
+            "Don't give up! Keep trying."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Miser’s gold",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Every week the Miser dug the gold ___.",
+          "blanks": [
+            [
+              "up"
+            ]
+          ]
+        },
+        {
+          "prompt": "After looking at it, he put it ___ in the hole.",
+          "blanks": [
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "prompt": "One night a robber took the gold and ran ___.",
+          "blanks": [
+            [
+              "away"
+            ]
+          ]
+        },
+        {
+          "prompt": "When the Miser came ___, the hole was empty.",
+          "blanks": [
+            [
+              "back"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"You never used it. You might as well have thrown it ___,\" said a neighbour.",
+          "blanks": [
+            [
+              "away"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What have you given up? (sugar in my tea)",
+          "answers": [
+            "I have given up sugar in my tea.",
+            "I've given up sugar in my tea.",
+            "I gave up sugar in my tea."
+          ]
+        },
+        {
+          "prompt": "What do you do when you hear new words? (write them down)",
+          "answers": [
+            "I write them down."
+          ]
+        },
+        {
+          "prompt": "Do you give away old clothes? (yes / to my cousins)",
+          "answers": [
+            "Yes, I give them away to my cousins.",
+            "Yes, I give my old clothes away to my cousins."
+          ]
+        },
+        {
+          "prompt": "When will you come back home? (at six)",
+          "answers": [
+            "I will come back home at six.",
+            "I'll come back home at six.",
+            "I'll come back at six."
+          ]
+        },
+        {
+          "prompt": "Who picks you up after class? (my brother)",
+          "answers": [
+            "My brother picks me up after class.",
+            "My brother picks me up."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where did the Miser hide his gold?",
+      "options": [
+        "At the foot of a tree in his garden",
+        "In his bed",
+        "In a bank"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he do every week?",
+      "options": [
+        "He spent some of it",
+        "He counted it at the market",
+        "He dug it up and gloated over it"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who noticed this?",
+      "options": [
+        "A neighbour",
+        "A robber",
+        "His wife"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the robber do?",
+      "options": [
+        "He dug up the gold and decamped with it",
+        "He told the police",
+        "He added more gold"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Miser find next time?",
+      "options": [
+        "More gold",
+        "A letter",
+        "Nothing but the empty hole"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the Miser react?",
+      "options": [
+        "He went to sleep",
+        "He tore his hair and raised an outcry",
+        "He laughed"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who came around him?",
+      "options": [
+        "All the neighbours",
+        "The robber",
+        "The king"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did a neighbour ask?",
+      "options": [
+        "Where the robber went",
+        "How much gold there was",
+        "If he ever took any of it out"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the neighbour advise?",
+      "options": [
+        "Hide gold in the house",
+        "Come again and look at the hole",
+        "Buy a dog"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Wealth unused might as well not exist",
+        "Never trust neighbours",
+        "Gold is heavy"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Miser and His Gold. Then talk about money: what you save for, what you have given up, and how you would use extra money.",
+    "mustUse": [
+      "four phrasal verbs with up, down, away or back",
+      "one with a pronoun in the middle (dig it up, pay it back)",
+      "give up or give away"
+    ],
+    "modelAnswer": "A Miser hid his gold under a tree. Every week he dug it up, looked at it and put it back. A robber dug it up and ran away with it. The neighbour said he could look at the empty hole, because he never used the gold anyway. I am saving for a laptop. I have given up buying snacks, and I write down everything I spend. Last month I lent my friend some money, and she paid me back quickly. If I had extra money, I would give some away to my old school, and I wouldn’t hide it in the ground!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "142–145"
+}

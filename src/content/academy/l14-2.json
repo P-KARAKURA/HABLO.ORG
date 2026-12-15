@@ -1,0 +1,678 @@
+{
+  "id": "l14-2",
+  "course": "m14",
+  "number": 2,
+  "title": "The Jay and the Peacock",
+  "summary": "An authentic Aesop fable. Like and as; as if; for, during and while; by and until.",
+  "moral": "It is not only fine feathers that make fine birds.",
+  "warmup": [
+    "Do people sometimes pretend to be something they are not? Why?",
+    "How long have you been studying English, and when will you finish this course?"
+  ],
+  "story": {
+    "title": "The Jay and the Peacock",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Jay venturing into a yard where Peacocks used to walk, found there a number of feathers which had fallen from the Peacocks when they were moulting. He tied them all to his tail and strutted down towards the Peacocks. When he came near them they soon discovered the cheat, and striding up to him pecked at him and plucked away his borrowed plumes. So the Jay could do no better than go back to the other Jays, who had watched his behaviour from a distance; but they were equally annoyed with him, and told him:"
+    ],
+    "moral": "It is not only fine feathers that make fine birds.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Jay sees some beautiful feathers in a yard where the Peacocks walk. For a whole morning he ties them to his tail. Now he looks like a Peacock, or so he thinks.",
+      "He walks proudly among the Peacocks, as if he were one of them. During the walk, they look at him closely. While he is showing off, they discover the trick. They pull out the feathers and peck him.",
+      "The Jay goes back to the other Jays, but they are angry too. \"You worked as a Peacock until they found you out,\" they say. \"By now you should know: fine feathers alone don’t make fine birds.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "jay",
+      "type": "n",
+      "meaning": "a noisy bird with colourful feathers",
+      "example": "A Jay venturing into a yard"
+    },
+    {
+      "word": "yard",
+      "type": "n",
+      "meaning": "an area of land next to a building",
+      "example": "into a yard where Peacocks used to walk"
+    },
+    {
+      "word": "moult",
+      "type": "v",
+      "meaning": "(of birds) to lose old feathers",
+      "example": "when they were moulting"
+    },
+    {
+      "word": "tie",
+      "type": "v",
+      "meaning": "to fasten with string",
+      "example": "He tied them all to his tail"
+    },
+    {
+      "word": "cheat",
+      "type": "n",
+      "meaning": "a trick; a person who tricks others",
+      "example": "they soon discovered the cheat"
+    },
+    {
+      "word": "stride",
+      "type": "v",
+      "meaning": "to walk with long steps",
+      "example": "striding up to him"
+    },
+    {
+      "word": "peck",
+      "type": "v",
+      "meaning": "(of a bird) to hit with the beak",
+      "example": "pecked at him"
+    },
+    {
+      "word": "plume",
+      "type": "n",
+      "meaning": "a large, beautiful feather",
+      "example": "his borrowed plumes"
+    },
+    {
+      "word": "behaviour",
+      "type": "n",
+      "meaning": "the way someone acts",
+      "example": "watched his behaviour from a distance"
+    },
+    {
+      "word": "annoyed",
+      "type": "adj",
+      "meaning": "a little angry",
+      "example": "equally annoyed with him"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Like, as and as if",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "like + noun",
+              "similar to",
+              "He looks like a Peacock."
+            ],
+            [
+              "as + noun",
+              "in the role of, really is",
+              "She works as a nurse."
+            ],
+            [
+              "as if / as though + clause",
+              "it seems that",
+              "He walked as if he were a Peacock."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "For, during, while; by, until",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Word",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "for + period",
+              "how long",
+              "for a whole morning, for two years"
+            ],
+            [
+              "during + noun",
+              "when (in the time of)",
+              "during the walk, during the night"
+            ],
+            [
+              "while + subject + verb",
+              "at the same time as",
+              "while he was showing off"
+            ],
+            [
+              "by + time",
+              "not later than",
+              "Finish by Friday."
+            ],
+            [
+              "until / till + time",
+              "continuing up to that time",
+              "Wait until Friday."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Like or as?",
+      "instructions": "Choose like or as.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "With the feathers, he looked ___ a Peacock.",
+          "options": [
+            "like",
+            "as"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My sister works ___ a teacher.",
+          "options": [
+            "as",
+            "like"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She sings ___ an angel.",
+          "options": [
+            "like",
+            "as"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He used his jacket ___ a pillow.",
+          "options": [
+            "as",
+            "like"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It tastes ___ chicken.",
+          "options": [
+            "like",
+            "as"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ your friend, I must tell you the truth.",
+          "options": [
+            "As",
+            "Like"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "As if",
+      "instructions": "Rewrite with as if.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "He walked proudly. It seemed he was a Peacock.",
+          "answers": [
+            "He walked as if he were a Peacock.",
+            "He walked proudly as if he were a Peacock.",
+            "He walked as if he was a Peacock."
+          ]
+        },
+        {
+          "prompt": "She looks tired. It seems she hasn’t slept.",
+          "answers": [
+            "She looks as if she hasn't slept."
+          ]
+        },
+        {
+          "prompt": "It looks like it’s going to rain.",
+          "answers": [
+            "It looks as if it's going to rain.",
+            "It looks as if it is going to rain."
+          ]
+        },
+        {
+          "prompt": "He talks. It seems he knows everything.",
+          "answers": [
+            "He talks as if he knows everything."
+          ]
+        },
+        {
+          "prompt": "You look unhappy. It seems you lost something.",
+          "answers": [
+            "You look as if you lost something.",
+            "You look as if you've lost something."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "For, during or while?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "He tied feathers to his tail ___ a whole morning.",
+          "options": [
+            "for",
+            "during"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ the walk, the Peacocks watched him.",
+          "options": [
+            "During",
+            "While"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ he was showing off, they found the trick.",
+          "options": [
+            "While",
+            "During"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I slept ___ eight hours.",
+          "options": [
+            "for",
+            "during"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It rained ___ the night.",
+          "options": [
+            "during",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Somebody called ___ you were out.",
+          "options": [
+            "while",
+            "during"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "By or until?",
+      "instructions": "Choose by or until.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Please finish this work ___ Friday.",
+          "options": [
+            "by",
+            "until"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He was a \"Peacock\" ___ they found him out.",
+          "options": [
+            "until",
+            "by"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ll wait here ___ you come back.",
+          "options": [
+            "until",
+            "by"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The shop is open ___ 9 pm.",
+          "options": [
+            "until",
+            "by"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You must pay ___ the end of the month.",
+          "options": [
+            "by",
+            "until"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Complete with for, during, while, by or until",
+      "instructions": "Write the word.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Jay looked like a Peacock ___ about an hour.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ he was walking, the Peacocks watched him.",
+          "blanks": [
+            [
+              "While"
+            ]
+          ]
+        },
+        {
+          "prompt": "Nobody spoke ___ the meeting.",
+          "blanks": [
+            [
+              "during"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’ll stay at the office ___ six o’clock.",
+          "blanks": [
+            [
+              "until"
+            ]
+          ]
+        },
+        {
+          "prompt": "Send me the photos ___ tomorrow, please.",
+          "blanks": [
+            [
+              "by"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He looks as a Peacock.",
+          "answers": [
+            "He looks like a Peacock."
+          ]
+        },
+        {
+          "prompt": "She works like a doctor. (her job)",
+          "answers": [
+            "She works as a doctor."
+          ]
+        },
+        {
+          "prompt": "I lived there during three years.",
+          "answers": [
+            "I lived there for three years."
+          ]
+        },
+        {
+          "prompt": "During I was eating, the phone rang.",
+          "answers": [
+            "While I was eating, the phone rang."
+          ]
+        },
+        {
+          "prompt": "You must finish until Friday.",
+          "answers": [
+            "You must finish by Friday."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The proud Jay",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Jay found feathers in the yard where Peacocks walked. He looked ___ a Peacock with them.",
+          "blanks": [
+            [
+              "like"
+            ]
+          ]
+        },
+        {
+          "prompt": "He walked among them as ___ he were a Peacock.",
+          "blanks": [
+            [
+              "if"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ he was showing off, they discovered the cheat.",
+          "blanks": [
+            [
+              "While"
+            ]
+          ]
+        },
+        {
+          "prompt": "They pecked him ___ a long time.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "He pretended ___ they found him out.",
+          "blanks": [
+            [
+              "until"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "How long have you studied English? (for five years)",
+          "answers": [
+            "I have studied English for five years.",
+            "I've studied English for five years."
+          ]
+        },
+        {
+          "prompt": "What do you do during the holidays? (visit my grandparents)",
+          "answers": [
+            "During the holidays I visit my grandparents.",
+            "I visit my grandparents during the holidays."
+          ]
+        },
+        {
+          "prompt": "What does your mother work as? (a nurse)",
+          "answers": [
+            "My mother works as a nurse."
+          ]
+        },
+        {
+          "prompt": "How late do you study at night? (until ten)",
+          "answers": [
+            "I study until ten.",
+            "I study until ten at night."
+          ]
+        },
+        {
+          "prompt": "When must you finish your project? (by June)",
+          "answers": [
+            "I must finish my project by June.",
+            "I must finish it by June."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where did the Jay go?",
+      "options": [
+        "Into a yard where Peacocks used to walk",
+        "Into a forest",
+        "To a river"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he find there?",
+      "options": [
+        "Food",
+        "A nest",
+        "Feathers that had fallen from the Peacocks"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why had the feathers fallen?",
+      "options": [
+        "The wind blew them",
+        "The Peacocks were moulting",
+        "There was a fight"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Jay do with them?",
+      "options": [
+        "He tied them to his tail",
+        "He sold them",
+        "He built a nest"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did he go next?",
+      "options": [
+        "Back to the Jays",
+        "To the market",
+        "Down towards the Peacocks"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Peacocks discover?",
+      "options": [
+        "A lost feather",
+        "The cheat",
+        "A new friend"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did they do to him?",
+      "options": [
+        "They pecked him and plucked away his borrowed plumes",
+        "They welcomed him",
+        "They gave him food"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the Jay go after that?",
+      "options": [
+        "Far away",
+        "To the farmer",
+        "Back to the other Jays"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did the other Jays feel?",
+      "options": [
+        "Sorry for him",
+        "Equally annoyed with him",
+        "Happy to see him"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "It is not only fine feathers that make fine birds",
+        "Peacocks are cruel",
+        "Jays are beautiful"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Jay and the Peacock. Then talk about why people pretend to be something they are not, for example on social media.",
+    "mustUse": [
+      "like and as",
+      "as if",
+      "for, during or while; by or until"
+    ],
+    "modelAnswer": "A Jay found some Peacock feathers and tied them to his tail. He walked among the Peacocks as if he were one of them. While he was showing off, they discovered the trick and pecked him. Even the other Jays were annoyed. On social media, some people look like millionaires. They post photos as if their life were perfect. During the holidays my cousin posted pictures in a hotel for a week, but he only visited it for one hour! It’s better to be yourself. Wait until people like the real you.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "117–120"
+}

@@ -1,0 +1,667 @@
+{
+  "id": "l15-2",
+  "course": "m15",
+  "number": 2,
+  "title": "The Hares and the Frogs",
+  "summary": "An authentic Aesop fable. To, at, in and into; by (by bus, by mistake); noun + preposition (a reason for) and adjective + preposition (afraid of).",
+  "moral": "There is always someone worse off than yourself.",
+  "warmup": [
+    "When you feel that your life is very hard, what helps you?",
+    "What are you afraid of? What are you good at?"
+  ],
+  "story": {
+    "title": "The Hares and the Frogs",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "The Hares were so persecuted by the other beasts, they did not know where to go. As soon as they saw a single animal approach them, off they used to run. One day they saw a troop of wild Horses stampeding about, and in quite a panic all the Hares scuttled off to a lake hard by, determined to drown themselves rather than live in such a continual state of fear. But just as they got near the bank of the lake, a troop of Frogs, frightened in their turn by the approach of the Hares scuttled off, and jumped into the water. “Truly,” said one of the Hares, “things are not so bad as they seem:"
+    ],
+    "moral": "There is always someone worse off than yourself.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Hares are always afraid of other animals. They run away from everything. One day some wild horses run past, and the Hares are so frightened that they run to a lake.",
+      "\"We are tired of being afraid,\" they say. \"Let’s jump into the lake.\" But when they arrive at the lake, some Frogs, who are afraid of the Hares, jump into the water.",
+      "\"Look!\" says one Hare. \"These Frogs are afraid of us! We are not the most frightened animals in the world.\" There is always someone worse off than you."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "persecute",
+      "type": "v",
+      "meaning": "to treat someone badly again and again",
+      "example": "The Hares were so persecuted"
+    },
+    {
+      "word": "approach",
+      "type": "n",
+      "meaning": "the act of coming near",
+      "example": "frightened in their turn by the approach of the Hares"
+    },
+    {
+      "word": "troop",
+      "type": "n",
+      "meaning": "a group of animals or people",
+      "example": "a troop of wild Horses"
+    },
+    {
+      "word": "stampede",
+      "type": "v",
+      "meaning": "(of animals) to run in a wild, frightened group",
+      "example": "stampeding about"
+    },
+    {
+      "word": "panic",
+      "type": "n",
+      "meaning": "sudden, strong fear",
+      "example": "in quite a panic"
+    },
+    {
+      "word": "scuttle",
+      "type": "v",
+      "meaning": "to run with short, quick steps",
+      "example": "scuttled off to a lake"
+    },
+    {
+      "word": "hard by",
+      "type": "phr",
+      "meaning": "(old use) very near",
+      "example": "a lake hard by"
+    },
+    {
+      "word": "drown",
+      "type": "v",
+      "meaning": "to die under water",
+      "example": "to drown themselves"
+    },
+    {
+      "word": "continual",
+      "type": "adj",
+      "meaning": "happening again and again",
+      "example": "a continual state of fear"
+    },
+    {
+      "word": "worse off",
+      "type": "adj",
+      "meaning": "in a worse situation",
+      "example": "someone worse off than yourself"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "To, at, in, into; by",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "go / run / come to a place: \"They ran to the lake.\"",
+            "arrive at a small place / building, arrive in a city or country: \"They arrived at the lake.\" \"We arrived in Kigali.\"",
+            "into = movement to the inside: \"The Frogs jumped into the water.\" in = position: \"They are in the water.\"",
+            "by + transport: by bus, by car, by moto (but on foot). Also by mistake, by chance, by hand, a fable by Aesop."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Noun and adjective + preposition",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Adjective + preposition",
+            "Noun + preposition"
+          ],
+          "rows": [
+            [
+              "afraid of, tired of, proud of, full of",
+              "a reason for, a cause of"
+            ],
+            [
+              "good at, bad at, surprised at / by",
+              "an increase in, a decrease in"
+            ],
+            [
+              "interested in, kind to, angry with (someone), angry about (something)",
+              "a solution to, an answer to"
+            ],
+            [
+              "different from, similar to, famous for",
+              "a relationship with, a photo of"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "To, at, in or into?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Hares ran ___ the lake.",
+          "options": [
+            "to",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Frogs jumped ___ the water.",
+          "options": [
+            "into",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We arrived ___ Kigali at midnight.",
+          "options": [
+            "in",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What time did you arrive ___ school?",
+          "options": [
+            "at",
+            "to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She got ___ the car and drove away.",
+          "options": [
+            "into",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Welcome ___ Rwanda!",
+          "options": [
+            "to",
+            "at"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "By",
+      "instructions": "Complete with by or on.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I go to work ___ bus.",
+          "blanks": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "prompt": "She walks to school. She goes ___ foot.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "I took your pen ___ mistake. Sorry!",
+          "blanks": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "prompt": "This fable is ___ Aesop.",
+          "blanks": [
+            [
+              "by"
+            ]
+          ]
+        },
+        {
+          "prompt": "We met ___ chance at the market.",
+          "blanks": [
+            [
+              "by"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Adjective + preposition",
+      "instructions": "Choose the correct preposition.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Hares were afraid ___ everything.",
+          "options": [
+            "of",
+            "from"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They were tired ___ running away.",
+          "options": [
+            "of",
+            "with"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m good ___ maths.",
+          "options": [
+            "at",
+            "in"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She is interested ___ music.",
+          "options": [
+            "in",
+            "on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Rwanda is famous ___ its gorillas.",
+          "options": [
+            "for",
+            "of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My life is different ___ my parents’ life.",
+          "options": [
+            "from",
+            "of"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Noun + preposition",
+      "instructions": "Write the preposition.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "What is the reason ___ your fear?",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "Is there a solution ___ this problem?",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "There was an increase ___ prices this year.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "She has a good relationship ___ her brother.",
+          "blanks": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "prompt": "Here is a photo ___ my family.",
+          "blanks": [
+            [
+              "of"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Complete the sentence",
+      "instructions": "Write the preposition.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I’m proud ___ my little sister.",
+          "blanks": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "prompt": "Be kind ___ animals.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "He was angry ___ me because I was late.",
+          "blanks": [
+            [
+              "with"
+            ]
+          ]
+        },
+        {
+          "prompt": "The bottle is full ___ water.",
+          "blanks": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "prompt": "This phone is similar ___ mine.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "We were surprised ___ the news.",
+          "blanks": [
+            [
+              "at",
+              "by"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "We arrived to Kigali at night.",
+          "answers": [
+            "We arrived in Kigali at night."
+          ]
+        },
+        {
+          "prompt": "The Frogs jumped in to the water.",
+          "answers": [
+            "The Frogs jumped into the water."
+          ]
+        },
+        {
+          "prompt": "I go to school by foot.",
+          "answers": [
+            "I go to school on foot."
+          ]
+        },
+        {
+          "prompt": "She is afraid from dogs.",
+          "answers": [
+            "She is afraid of dogs."
+          ]
+        },
+        {
+          "prompt": "He is good in football.",
+          "answers": [
+            "He is good at football."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Hares and the Frogs",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Hares were afraid ___ all the other animals.",
+          "blanks": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "prompt": "They were tired ___ living in fear.",
+          "blanks": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "prompt": "They ran ___ a lake near by.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "When they arrived ___ the lake, the Frogs were frightened.",
+          "blanks": [
+            [
+              "at"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Frogs jumped ___ the water.",
+          "blanks": [
+            [
+              "into"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "How do you get to school? (by bus)",
+          "answers": [
+            "I get to school by bus.",
+            "I go to school by bus."
+          ]
+        },
+        {
+          "prompt": "What are you good at? (drawing)",
+          "answers": [
+            "I'm good at drawing.",
+            "I am good at drawing."
+          ]
+        },
+        {
+          "prompt": "What are you afraid of? (snakes)",
+          "answers": [
+            "I'm afraid of snakes.",
+            "I am afraid of snakes."
+          ]
+        },
+        {
+          "prompt": "What is your town famous for? (its market)",
+          "answers": [
+            "My town is famous for its market."
+          ]
+        },
+        {
+          "prompt": "What are you interested in? (history)",
+          "answers": [
+            "I'm interested in history.",
+            "I am interested in history."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How did the other beasts treat the Hares?",
+      "options": [
+        "They persecuted them",
+        "They helped them",
+        "They ignored them"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Hares do when an animal came near?",
+      "options": [
+        "They fought",
+        "They hid in trees",
+        "They ran off"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did they see one day?",
+      "options": [
+        "A hunter",
+        "A troop of wild Horses stampeding",
+        "A pack of hounds"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where did the Hares run?",
+      "options": [
+        "To a lake near by",
+        "Into a forest",
+        "Up a hill"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did they go there?",
+      "options": [
+        "To drink water",
+        "To catch fish",
+        "To drown themselves rather than live in fear"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did they see near the bank?",
+      "options": [
+        "A boat",
+        "A troop of Frogs",
+        "A sleeping lion"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the Frogs feel?",
+      "options": [
+        "Frightened by the Hares",
+        "Happy to see them",
+        "Angry"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Frogs do?",
+      "options": [
+        "They attacked the Hares",
+        "They ran away on land",
+        "They jumped into the water"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did one Hare understand?",
+      "options": [
+        "Lakes are deep",
+        "Things are not so bad as they seem",
+        "Frogs are dangerous"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "There is always someone worse off than yourself",
+        "Hares are brave",
+        "Never go near a lake"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Hares and the Frogs. Then talk about a time you felt your situation was very bad, and what helped you to see it differently.",
+    "mustUse": [
+      "to, at, in or into",
+      "two adjective + preposition (afraid of, tired of ...)",
+      "one noun + preposition or by"
+    ],
+    "modelAnswer": "The Hares were afraid of every animal. They were tired of living in fear, so they ran to a lake to jump in. But when they arrived at the lake, some Frogs, who were afraid of the Hares, jumped into the water. The Hares saw that someone was worse off. Last year I was tired of failing my driving test. I was angry with myself. Then I went to a hospital by bus to visit a friend, and I saw people with real problems. I was surprised at how lucky I was. The reason for my stress was very small.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "126–131"
+}

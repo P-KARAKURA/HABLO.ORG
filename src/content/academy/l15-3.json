@@ -1,0 +1,644 @@
+{
+  "id": "l15-3",
+  "course": "m15",
+  "number": 3,
+  "title": "Hercules and the Waggoner",
+  "summary": "An authentic Aesop fable. Verb + preposition: ask for, wait for, depend on, rely on, pray to, listen to, think about / of, complain about, apologise for ...",
+  "moral": "The gods help them that help themselves.",
+  "warmup": [
+    "Do you wait for others to solve your problems, or do you try first?",
+    "Who do you depend on most in your life?"
+  ],
+  "story": {
+    "title": "Hercules and the Waggoner",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Waggoner was once driving a heavy load along a very muddy way. At last he came to a part of the road where the wheels sank half-way into the mire, and the more the horses pulled, the deeper sank the wheels. So the Waggoner threw down his whip, and knelt down and prayed to Hercules the Strong. “O Hercules, help me in this my hour of distress,” quoth he. But Hercules appeared to him, and said:",
+      "“Tut, man, don’t sprawl there. Get up and put your shoulder to the wheel.”"
+    ],
+    "moral": "The gods help them that help themselves.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A man is driving a heavy wagon along a muddy road. The wheels get stuck in the deep mud. The horses pull and pull, but the wheels sink deeper.",
+      "The man doesn’t think about a solution. He kneels down and prays to Hercules, the strong god. \"Hercules, help me! I depend on you!\" he cries, and waits for help.",
+      "Hercules appears. \"Don’t lie there and complain about your problem!\" he says. \"Get up and push the wheel. Don’t rely on others before you try yourself.\" The gods help those who help themselves."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "waggoner",
+      "type": "n",
+      "meaning": "a person who drives a wagon (a cart pulled by horses)",
+      "example": "A Waggoner was once driving"
+    },
+    {
+      "word": "load",
+      "type": "n",
+      "meaning": "things that are carried",
+      "example": "a heavy load"
+    },
+    {
+      "word": "muddy",
+      "type": "adj",
+      "meaning": "covered in wet earth",
+      "example": "a very muddy way"
+    },
+    {
+      "word": "wheel",
+      "type": "n",
+      "meaning": "a round thing that turns so a vehicle can move",
+      "example": "the wheels sank half-way"
+    },
+    {
+      "word": "sink",
+      "type": "v",
+      "meaning": "to go down into something soft or into water",
+      "example": "the wheels sank half-way into the mire"
+    },
+    {
+      "word": "mire",
+      "type": "n",
+      "meaning": "deep, soft mud",
+      "example": "into the mire"
+    },
+    {
+      "word": "whip",
+      "type": "n",
+      "meaning": "a long piece of leather used to hit animals",
+      "example": "threw down his whip"
+    },
+    {
+      "word": "kneel",
+      "type": "v",
+      "meaning": "to go down on your knees (past: knelt)",
+      "example": "knelt down and prayed"
+    },
+    {
+      "word": "distress",
+      "type": "n",
+      "meaning": "great worry or trouble",
+      "example": "my hour of distress"
+    },
+    {
+      "word": "sprawl",
+      "type": "v",
+      "meaning": "to lie with arms and legs spread out",
+      "example": "don’t sprawl there"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Verb + preposition",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Verb",
+            "Example"
+          ],
+          "rows": [
+            [
+              "ask for, wait for, look for, pay for, apply for",
+              "He waited for help. I applied for a job."
+            ],
+            [
+              "depend on, rely on, concentrate on, insist on",
+              "I depend on you. Concentrate on your work."
+            ],
+            [
+              "listen to, talk to, belong to, happen to, pray to",
+              "He prayed to Hercules. What happened to you?"
+            ],
+            [
+              "think about / of, dream about / of, complain about, worry about",
+              "Don’t complain about it. Think about a solution."
+            ],
+            [
+              "apologise (to someone) for, blame (someone) for, thank (someone) for",
+              "He apologised to me for being late."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A verb after a preposition takes -ing: \"Thank you for helping me.\" Some verbs take no preposition: discuss something, enter a room, phone / call someone, answer a question."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Which preposition?",
+      "instructions": "Choose the correct preposition.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Waggoner prayed ___ Hercules.",
+          "options": [
+            "to",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He waited ___ help.",
+          "options": [
+            "for",
+            "to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don’t depend ___ other people.",
+          "options": [
+            "on",
+            "of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Please listen ___ me.",
+          "options": [
+            "to",
+            "at"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What are you thinking ___?",
+          "options": [
+            "about",
+            "on"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Who does this bag belong ___?",
+          "options": [
+            "to",
+            "for"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Complete the sentence",
+      "instructions": "Write the preposition.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Can I ask you ___ some advice?",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "You can rely ___ me.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "She is always complaining ___ the weather.",
+          "blanks": [
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’m looking ___ my keys. Have you seen them?",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "What happened ___ your phone?",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "I can’t concentrate ___ my work with this noise.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Preposition + -ing",
+      "instructions": "Complete with the verb in -ing form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Thank you for ___ (help) me.",
+          "blanks": [
+            [
+              "helping"
+            ]
+          ]
+        },
+        {
+          "prompt": "He apologised for ___ (be) late.",
+          "blanks": [
+            [
+              "being"
+            ]
+          ]
+        },
+        {
+          "prompt": "She insisted on ___ (pay) for dinner.",
+          "blanks": [
+            [
+              "paying"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’m thinking about ___ (change) my job.",
+          "blanks": [
+            [
+              "changing"
+            ]
+          ]
+        },
+        {
+          "prompt": "Don’t blame me for ___ (break) it!",
+          "blanks": [
+            [
+              "breaking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Preposition or no preposition?",
+      "instructions": "Choose the correct sentence.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "We discussed the problem.",
+            "We discussed about the problem."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "I called my mother.",
+            "I called to my mother."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "She entered the room.",
+            "She entered into the room."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "I’m waiting for the bus.",
+            "I’m waiting the bus."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which is correct? ___",
+          "options": [
+            "Please answer the question.",
+            "Please answer to the question."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Make the sentence",
+      "instructions": "Use the verb + preposition.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I / apologise / you / being rude",
+          "answers": [
+            "I apologise to you for being rude."
+          ]
+        },
+        {
+          "prompt": "He / pay / the meal",
+          "answers": [
+            "He paid for the meal.",
+            "He pays for the meal."
+          ]
+        },
+        {
+          "prompt": "They / talk / the teacher / yesterday",
+          "answers": [
+            "They talked to the teacher yesterday."
+          ]
+        },
+        {
+          "prompt": "She / dream / becoming a pilot",
+          "answers": [
+            "She dreams about becoming a pilot.",
+            "She dreams of becoming a pilot."
+          ]
+        },
+        {
+          "prompt": "We / thank / them / the gift",
+          "answers": [
+            "We thanked them for the gift.",
+            "We thank them for the gift."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He prayed at Hercules.",
+          "answers": [
+            "He prayed to Hercules."
+          ]
+        },
+        {
+          "prompt": "I am waiting you.",
+          "answers": [
+            "I am waiting for you."
+          ]
+        },
+        {
+          "prompt": "It depends of the weather.",
+          "answers": [
+            "It depends on the weather."
+          ]
+        },
+        {
+          "prompt": "Listen me, please.",
+          "answers": [
+            "Listen to me, please."
+          ]
+        },
+        {
+          "prompt": "Thank you for help me.",
+          "answers": [
+            "Thank you for helping me."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "On the muddy road",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Waggoner prayed ___ Hercules.",
+          "blanks": [
+            [
+              "to"
+            ]
+          ]
+        },
+        {
+          "prompt": "He waited ___ the god to help.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I depend ___ you!\" he cried.",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Stop complaining ___ the mud!\" said Hercules.",
+          "blanks": [
+            [
+              "about"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Don’t rely ___ others before you try.\"",
+          "blanks": [
+            [
+              "on"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Who do you depend on? (my parents)",
+          "answers": [
+            "I depend on my parents."
+          ]
+        },
+        {
+          "prompt": "What are you waiting for? (my exam results)",
+          "answers": [
+            "I'm waiting for my exam results.",
+            "I am waiting for my exam results."
+          ]
+        },
+        {
+          "prompt": "What do you often worry about? (money)",
+          "answers": [
+            "I often worry about money."
+          ]
+        },
+        {
+          "prompt": "What music do you listen to? (Afrobeat)",
+          "answers": [
+            "I listen to Afrobeat."
+          ]
+        },
+        {
+          "prompt": "What do you dream of? (having my own business)",
+          "answers": [
+            "I dream of having my own business.",
+            "I dream about having my own business."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the Waggoner driving?",
+      "options": [
+        "A heavy load along a muddy way",
+        "A car on a highway",
+        "Sheep to the market"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to the wheels?",
+      "options": [
+        "They broke",
+        "They fell off",
+        "They sank half-way into the mire"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened when the horses pulled?",
+      "options": [
+        "The horses ran away",
+        "The wheels sank deeper",
+        "The wagon moved"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Waggoner throw down?",
+      "options": [
+        "His whip",
+        "His hat",
+        "His load"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who did he pray to?",
+      "options": [
+        "Jove",
+        "Juno",
+        "Hercules the Strong"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he call this time?",
+      "options": [
+        "His holiday",
+        "His hour of distress",
+        "His lucky day"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Did Hercules appear?",
+      "options": [
+        "Yes",
+        "No",
+        "Only in a dream"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did Hercules tell him not to do?",
+      "options": [
+        "Pray to him",
+        "Use his horses",
+        "Sprawl there"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did Hercules tell him to do?",
+      "options": [
+        "Wait for help",
+        "Get up and put his shoulder to the wheel",
+        "Go home"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "The gods help them that help themselves",
+        "Never drive in mud",
+        "Hercules is lazy"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of Hercules and the Waggoner. Then talk about a problem you solved yourself instead of waiting for others.",
+    "mustUse": [
+      "three verb + preposition (wait for, depend on, think about ...)",
+      "one preposition + -ing",
+      "one verb with no preposition (discuss, call, enter)"
+    ],
+    "modelAnswer": "A Waggoner’s wheels got stuck in the mud. Instead of pushing, he knelt and prayed to Hercules and waited for help. Hercules told him to stop complaining about the problem and push the wheel himself. Last year our village needed a football pitch. We didn’t wait for the government. We discussed the problem and called a meeting. Everyone thought about what they could do. I asked for help from local shops, and they paid for the goal posts. Thank you for listening to my story!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "132–136"
+}

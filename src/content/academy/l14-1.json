@@ -1,0 +1,652 @@
+{
+  "id": "l14-1",
+  "course": "m14",
+  "number": 1,
+  "title": "The Wolf in Sheep’s Clothing",
+  "summary": "An authentic Aesop fable. Although, though, even though; in spite of and despite; in case; unless; as (because / when).",
+  "moral": "Appearances are deceptive.",
+  "warmup": [
+    "Can you always judge people by how they look?",
+    "What do you take with you in case something goes wrong?"
+  ],
+  "story": {
+    "title": "The Wolf in Sheep’s Clothing",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Wolf found great difficulty in getting at the sheep owing to the vigilance of the shepherd and his dogs. But one day it found the skin of a sheep that had been flayed and thrown aside, so it put it on over its own pelt and strolled down among the sheep. The Lamb that belonged to the sheep, whose skin the Wolf was wearing, began to follow the Wolf in the Sheep’s clothing; so, leading the Lamb a little apart, he soon made a meal off her, and for some time he succeeded in deceiving the sheep, and enjoying hearty meals."
+    ],
+    "moral": "Appearances are deceptive.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Wolf is hungry, but he can’t get near the sheep, as the shepherd and his dogs watch them all the time. Although he tries every day, he always fails.",
+      "One day he finds an old sheepskin. He puts it on in case the dogs see him. In spite of his big teeth, he looks just like a sheep. Even though a Lamb is careful, she follows him.",
+      "He leads the Lamb away and eats her. Unless the shepherd looks very carefully, he will never know the truth. Despite looking gentle, the \"sheep\" is a wolf. Appearances are deceptive."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "difficulty",
+      "type": "n",
+      "meaning": "a problem; something hard to do",
+      "example": "A Wolf found great difficulty"
+    },
+    {
+      "word": "owing to",
+      "type": "prep",
+      "meaning": "because of",
+      "example": "owing to the vigilance of the shepherd"
+    },
+    {
+      "word": "vigilance",
+      "type": "n",
+      "meaning": "careful watching for danger",
+      "example": "the vigilance of the shepherd"
+    },
+    {
+      "word": "flay",
+      "type": "v",
+      "meaning": "to remove the skin from a dead animal",
+      "example": "that had been flayed"
+    },
+    {
+      "word": "throw aside",
+      "type": "phr v",
+      "meaning": "to throw away as not wanted",
+      "example": "thrown aside"
+    },
+    {
+      "word": "pelt",
+      "type": "n",
+      "meaning": "the skin and fur of an animal",
+      "example": "over its own pelt"
+    },
+    {
+      "word": "stroll",
+      "type": "v",
+      "meaning": "to walk slowly and calmly",
+      "example": "strolled down among the sheep"
+    },
+    {
+      "word": "apart",
+      "type": "adv",
+      "meaning": "away from others",
+      "example": "leading the Lamb a little apart"
+    },
+    {
+      "word": "hearty",
+      "type": "adj",
+      "meaning": "(of a meal) large and satisfying",
+      "example": "enjoying hearty meals"
+    },
+    {
+      "word": "deceptive",
+      "type": "adj",
+      "meaning": "giving a false idea",
+      "example": "Appearances are deceptive"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Although and in spite of",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "+ subject + verb",
+            "+ noun or -ing"
+          ],
+          "rows": [
+            [
+              "although / though / even though",
+              "in spite of / despite"
+            ],
+            [
+              "Although he tried, he failed.",
+              "In spite of trying, he failed. Despite his efforts, he failed."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Even though is stronger. Though can come at the end in speech: \"He tried. He failed, though.\""
+        }
+      ]
+    },
+    {
+      "title": "In case, unless, as",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "in case = because it is possible: \"Take an umbrella in case it rains.\" (not in case it will rain)",
+            "unless = except if: \"You won’t know unless you look carefully.\" (= if you don’t look)",
+            "as = because: \"As the dogs were watching, he couldn’t get near.\" Also as = while: \"As he walked, the Lamb followed.\""
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Although or in spite of?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ he tried every day, he failed.",
+          "options": [
+            "Although",
+            "In spite of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ his big teeth, he looked like a sheep.",
+          "options": [
+            "In spite of",
+            "Although"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ it was raining, we went out.",
+          "options": [
+            "Although",
+            "Despite"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She passed the exam ___ being ill.",
+          "options": [
+            "despite",
+            "although"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ the noise, I slept well.",
+          "options": [
+            "In spite of",
+            "Even though"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He is poor ___ he works hard.",
+          "options": [
+            "although",
+            "in spite of"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Join with although",
+      "instructions": "Join the sentences with although.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Wolf tried hard. He couldn’t get the sheep.",
+          "answers": [
+            "Although the Wolf tried hard, he couldn't get the sheep."
+          ]
+        },
+        {
+          "prompt": "It was cold. She didn’t wear a jacket.",
+          "answers": [
+            "Although it was cold, she didn't wear a jacket."
+          ]
+        },
+        {
+          "prompt": "I studied a lot. I failed the test.",
+          "answers": [
+            "Although I studied a lot, I failed the test."
+          ]
+        },
+        {
+          "prompt": "He is rich. He is not happy.",
+          "answers": [
+            "Although he is rich, he is not happy.",
+            "Although he is rich, he isn't happy."
+          ]
+        },
+        {
+          "prompt": "The Lamb was careful. She followed the Wolf.",
+          "answers": [
+            "Although the Lamb was careful, she followed the Wolf."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "In spite of / despite",
+      "instructions": "Rewrite with the word in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Although it rained, we played. (in spite of)",
+          "answers": [
+            "In spite of the rain, we played.",
+            "We played in spite of the rain."
+          ]
+        },
+        {
+          "prompt": "Although he was tired, he kept working. (despite)",
+          "answers": [
+            "Despite being tired, he kept working.",
+            "He kept working despite being tired."
+          ]
+        },
+        {
+          "prompt": "Although she was ill, she came. (in spite of)",
+          "answers": [
+            "In spite of being ill, she came.",
+            "She came in spite of being ill.",
+            "In spite of her illness, she came."
+          ]
+        },
+        {
+          "prompt": "Although the dogs watched, the Wolf got in. (despite)",
+          "answers": [
+            "Despite the dogs watching, the Wolf got in.",
+            "The Wolf got in despite the dogs."
+          ]
+        },
+        {
+          "prompt": "Although it was expensive, I bought it. (in spite of)",
+          "answers": [
+            "In spite of the price, I bought it.",
+            "I bought it in spite of the price.",
+            "In spite of it being expensive, I bought it."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "In case or unless?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Take some money ___ you need a taxi.",
+          "options": [
+            "in case",
+            "unless"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You won’t pass ___ you study.",
+          "options": [
+            "unless",
+            "in case"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Wolf wore the skin ___ the dogs saw him.",
+          "options": [
+            "in case",
+            "unless"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ll be there at six ___ the bus is late.",
+          "options": [
+            "unless",
+            "in case"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Write down my number ___ you forget it.",
+          "options": [
+            "in case",
+            "unless"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don’t call me ___ it’s very important.",
+          "options": [
+            "unless",
+            "in case"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Unless",
+      "instructions": "Rewrite with unless.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "If you don’t hurry, you will miss the bus.",
+          "answers": [
+            "Unless you hurry, you will miss the bus.",
+            "Unless you hurry, you'll miss the bus.",
+            "You will miss the bus unless you hurry."
+          ]
+        },
+        {
+          "prompt": "If the shepherd doesn’t look carefully, he won’t see the Wolf.",
+          "answers": [
+            "Unless the shepherd looks carefully, he won't see the Wolf.",
+            "The shepherd won't see the Wolf unless he looks carefully."
+          ]
+        },
+        {
+          "prompt": "If it doesn’t rain, we’ll go to the lake.",
+          "answers": [
+            "Unless it rains, we'll go to the lake.",
+            "Unless it rains, we will go to the lake.",
+            "We'll go to the lake unless it rains."
+          ]
+        },
+        {
+          "prompt": "I can’t help you if you don’t tell me the problem.",
+          "answers": [
+            "I can't help you unless you tell me the problem."
+          ]
+        },
+        {
+          "prompt": "If you don’t practise, you won’t improve.",
+          "answers": [
+            "Unless you practise, you won't improve.",
+            "You won't improve unless you practise."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Although the rain, we went out.",
+          "answers": [
+            "Although it rained, we went out.",
+            "In spite of the rain, we went out.",
+            "Despite the rain, we went out."
+          ]
+        },
+        {
+          "prompt": "In spite of he was tired, he worked.",
+          "answers": [
+            "Although he was tired, he worked.",
+            "In spite of being tired, he worked."
+          ]
+        },
+        {
+          "prompt": "Take a jacket in case it will be cold.",
+          "answers": [
+            "Take a jacket in case it is cold.",
+            "Take a jacket in case it's cold."
+          ]
+        },
+        {
+          "prompt": "Unless you don’t study, you will fail.",
+          "answers": [
+            "Unless you study, you will fail.",
+            "If you don't study, you will fail."
+          ]
+        },
+        {
+          "prompt": "Despite of the dogs, the Wolf came.",
+          "answers": [
+            "Despite the dogs, the Wolf came.",
+            "In spite of the dogs, the Wolf came."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Wolf’s trick",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "___ the dogs were always watching, the Wolf couldn’t get near. (because)",
+          "blanks": [
+            [
+              "As"
+            ]
+          ]
+        },
+        {
+          "prompt": "He put on the sheepskin ___ case the shepherd saw him.",
+          "blanks": [
+            [
+              "in"
+            ]
+          ]
+        },
+        {
+          "prompt": "In ___ of his big teeth, he looked like a sheep.",
+          "blanks": [
+            [
+              "spite"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lamb followed him, even ___ she was careful.",
+          "blanks": [
+            [
+              "though"
+            ]
+          ]
+        },
+        {
+          "prompt": "Nobody will know the truth ___ they look carefully.",
+          "blanks": [
+            [
+              "unless"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete about you.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I always carry my phone in ___ my family calls.",
+          "blanks": [
+            [
+              "case"
+            ]
+          ]
+        },
+        {
+          "prompt": "I can’t sleep ___ it is quiet.",
+          "blanks": [
+            [
+              "unless"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ I was tired, I came to class today.",
+          "blanks": [
+            [
+              "Although",
+              "Even though",
+              "Though"
+            ]
+          ]
+        },
+        {
+          "prompt": "I enjoy my job ___ the long hours.",
+          "blanks": [
+            [
+              "despite",
+              "in spite of"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ it was late, I took a moto home. (because)",
+          "blanks": [
+            [
+              "As"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why was it hard for the Wolf to get the sheep?",
+      "options": [
+        "The shepherd and his dogs were watchful",
+        "The sheep were too fast",
+        "He was too old"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Wolf find?",
+      "options": [
+        "A dead lamb",
+        "A shepherd’s coat",
+        "The skin of a sheep"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What had happened to the skin?",
+      "options": [
+        "A lion left it",
+        "It had been flayed and thrown aside",
+        "It was sold at market"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Wolf do with it?",
+      "options": [
+        "He put it on over his own pelt",
+        "He ate it",
+        "He hid it"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did he walk?",
+      "options": [
+        "Into the village",
+        "Into the forest",
+        "Down among the sheep"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who began to follow him?",
+      "options": [
+        "A dog",
+        "The Lamb of the sheep whose skin he wore",
+        "The shepherd"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he do with the Lamb?",
+      "options": [
+        "He led her apart and ate her",
+        "He took her home",
+        "He let her go"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Was the trick successful?",
+      "options": [
+        "No, the dogs saw him at once",
+        "No, the Lamb ran away",
+        "Yes, for some time he deceived the sheep"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Wolf enjoy?",
+      "options": [
+        "Playing with the Lamb",
+        "Hearty meals",
+        "Sleeping with the sheep"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Appearances are deceptive",
+        "Sheep are clever",
+        "Dogs are always right"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Wolf in Sheep’s Clothing. Then talk about a time when someone looked one way but was really different, and how we can protect ourselves.",
+    "mustUse": [
+      "although / even though",
+      "in spite of or despite",
+      "unless or in case"
+    ],
+    "modelAnswer": "A Wolf couldn’t get the sheep, as the shepherd and his dogs were watching. He found a sheepskin and wore it, and although he was a wolf, he looked like a sheep. A Lamb followed him, and he ate her. Last year a man online said he could get me a job in Dubai. Although he looked very professional, he wanted money first. In spite of his nice website, it was a trick. Don’t send money unless you have checked the company, and always ask a friend in case you are not sure.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "113–116"
+}
