@@ -1,0 +1,665 @@
+{
+  "id": "l2-5",
+  "course": "m02",
+  "number": 5,
+  "title": "The Dog and the Wolf",
+  "summary": "An authentic Aesop fable. Have and have got; used to (do), be used to and get used to.",
+  "moral": "Better starve free than be a fat slave.",
+  "warmup": [
+    "Would you prefer a safe job with little freedom, or freedom with no safe job?",
+    "What did you use to do when you were a child?"
+  ],
+  "story": {
+    "title": "The Dog and the Wolf",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A gaunt Wolf was almost dead with hunger when he happened to meet a House-dog who was passing by. “Ah, Cousin,” said the Dog. “I knew how it would be; your irregular life will soon be the ruin of you. Why do you not work steadily as I do, and get your food regularly given to you?”",
+      "“I would have no objection,” said the Wolf, “if I could only get a place.”",
+      "“I will easily arrange that for you,” said the Dog; “come with me to my master and you shall share my work.”",
+      "So the Wolf and the Dog went towards the town together. On the way there the Wolf noticed that the hair on a certain part of the Dog’s neck was very much worn away, so he asked him how that had come about.",
+      "“Oh, it is nothing,” said the Dog. “That is only the place where the collar is put on at night to keep me chained up; it chafes a bit, but one soon gets used to it.”",
+      "“Is that all?” said the Wolf. “Then good-bye to you, Master Dog.”"
+    ],
+    "moral": "Better starve free than be a fat slave.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A thin Wolf was very hungry. He met a fat House-dog. \"Why don’t you work like me?\" said the Dog. \"I’ve got food every day. I have a warm place to sleep.\"",
+      "The Wolf liked the idea, and they walked towards the town. On the way, the Wolf saw that the hair on the Dog’s neck had gone. \"What happened?\" he asked.",
+      "\"Oh, it’s nothing,\" said the Dog. \"My master puts a collar on me at night. I used to hate it, but I’m used to it now.\" \"Good-bye,\" said the Wolf. \"I’d rather be hungry and free.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "gaunt",
+      "type": "adj",
+      "meaning": "very thin, because of hunger or illness",
+      "example": "A gaunt Wolf"
+    },
+    {
+      "word": "cousin",
+      "type": "n",
+      "meaning": "a relative (here: an animal of the same family)",
+      "example": "Ah, Cousin"
+    },
+    {
+      "word": "irregular",
+      "type": "adj",
+      "meaning": "not steady; not at the same time every day",
+      "example": "your irregular life"
+    },
+    {
+      "word": "ruin",
+      "type": "n",
+      "meaning": "something that destroys you",
+      "example": "will soon be the ruin of you"
+    },
+    {
+      "word": "steadily",
+      "type": "adv",
+      "meaning": "regularly, without stopping",
+      "example": "work steadily as I do"
+    },
+    {
+      "word": "objection",
+      "type": "n",
+      "meaning": "a reason to say no",
+      "example": "I would have no objection"
+    },
+    {
+      "word": "arrange",
+      "type": "v",
+      "meaning": "to plan or organise",
+      "example": "I will easily arrange that for you"
+    },
+    {
+      "word": "collar",
+      "type": "n",
+      "meaning": "a band put around an animal’s neck",
+      "example": "where the collar is put on at night"
+    },
+    {
+      "word": "chain up",
+      "type": "phr v",
+      "meaning": "to tie with a chain",
+      "example": "to keep me chained up"
+    },
+    {
+      "word": "chafe",
+      "type": "v",
+      "meaning": "to rub and hurt the skin",
+      "example": "it chafes a bit"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Have and have got",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "have (all English)",
+            "have got (spoken British English)"
+          ],
+          "rows": [
+            [
+              "I have a warm bed.",
+              "I’ve got a warm bed."
+            ],
+            [
+              "Do you have food?",
+              "Have you got food?"
+            ],
+            [
+              "He doesn’t have a collar.",
+              "He hasn’t got a collar."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For actions, use have only (not have got): have breakfast, have a rest, have a shower. In the past use had: \"I had no food yesterday.\""
+        }
+      ]
+    },
+    {
+      "title": "Used to",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "used to + verb",
+              "a past habit, not true now",
+              "I used to hate the collar."
+            ],
+            [
+              "be used to + noun / -ing",
+              "it is normal for me now",
+              "I am used to the collar. I’m used to wearing it."
+            ],
+            [
+              "get used to + noun / -ing",
+              "become normal for me",
+              "One soon gets used to it."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Question and negative: Did you use to...? I didn’t use to..."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Have or have got",
+      "instructions": "Rewrite with have got.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Dog has a master.",
+          "answers": [
+            "The Dog has got a master.",
+            "The Dog's got a master."
+          ]
+        },
+        {
+          "prompt": "I have two brothers.",
+          "answers": [
+            "I have got two brothers.",
+            "I've got two brothers."
+          ]
+        },
+        {
+          "prompt": "Do you have a phone?",
+          "answers": [
+            "Have you got a phone?"
+          ]
+        },
+        {
+          "prompt": "The Wolf doesn’t have any food.",
+          "answers": [
+            "The Wolf hasn't got any food.",
+            "The Wolf has not got any food."
+          ]
+        },
+        {
+          "prompt": "We have a test tomorrow.",
+          "answers": [
+            "We have got a test tomorrow.",
+            "We've got a test tomorrow."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Action or possession?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Dog ___ a good meal every day.",
+          "options": [
+            "has",
+            "has got"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ a shower every morning.",
+          "options": [
+            "have",
+            "have got"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ the Wolf ___ a home?",
+          "options": [
+            "Has / got",
+            "Is / having"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We ___ lunch at one o’clock.",
+          "options": [
+            "have",
+            "'ve got"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ long hair.",
+          "options": [
+            "has got",
+            "is having"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Used to",
+      "instructions": "Write used to + the verb.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Dog ___ (hate) the collar, but now he doesn’t mind.",
+          "blanks": [
+            [
+              "used to hate"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (live) in Nyagatare when I was small.",
+          "blanks": [
+            [
+              "used to live"
+            ]
+          ]
+        },
+        {
+          "prompt": "My grandfather ___ (walk) ten kilometres to school.",
+          "blanks": [
+            [
+              "used to walk"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (not / have) a television.",
+          "blanks": [
+            [
+              "didn't use to have",
+              "did not use to have"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ you ___ (play) football as a child?",
+          "blanks": [
+            [
+              "did"
+            ],
+            [
+              "use to play"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Used to, be used to or get used to?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Dog ___ wearing a collar. It’s normal for him now.",
+          "options": [
+            "is used to",
+            "used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ drink a lot of soda, but now I drink water.",
+          "options": [
+            "used to",
+            "am used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It was hard at first, but I ___ the cold weather.",
+          "options": [
+            "got used to",
+            "used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ getting up early. She has done it for years.",
+          "options": [
+            "is used to",
+            "used to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"One soon ___ it,\" said the Dog.",
+          "options": [
+            "gets used to",
+            "used to"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Past and present",
+      "instructions": "Write a sentence with used to.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I was afraid of dogs. Now I’m not. (used to)",
+          "answers": [
+            "I used to be afraid of dogs."
+          ]
+        },
+        {
+          "prompt": "She lived in Rusizi. Now she lives in Kigali. (used to)",
+          "answers": [
+            "She used to live in Rusizi."
+          ]
+        },
+        {
+          "prompt": "He smoked. Now he doesn’t. (used to)",
+          "answers": [
+            "He used to smoke."
+          ]
+        },
+        {
+          "prompt": "We didn’t have internet then. (use to)",
+          "answers": [
+            "We didn't use to have internet.",
+            "We did not use to have internet."
+          ]
+        },
+        {
+          "prompt": "Was the Wolf free before? (use to)",
+          "answers": [
+            "Did the Wolf use to be free?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I use to live in Huye.",
+          "answers": [
+            "I used to live in Huye."
+          ]
+        },
+        {
+          "prompt": "Did you used to play football?",
+          "answers": [
+            "Did you use to play football?"
+          ]
+        },
+        {
+          "prompt": "She is used to get up early.",
+          "answers": [
+            "She is used to getting up early."
+          ]
+        },
+        {
+          "prompt": "I am having a sister.",
+          "answers": [
+            "I have a sister.",
+            "I have got a sister."
+          ]
+        },
+        {
+          "prompt": "Have you got breakfast every day?",
+          "answers": [
+            "Do you have breakfast every day?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "About the fable",
+      "instructions": "Complete the sentences.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Dog ___ (have got) a master and a warm house.",
+          "blanks": [
+            [
+              "has got",
+              "'s got"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Wolf ___ (not / have got) a regular meal.",
+          "blanks": [
+            [
+              "hasn't got",
+              "has not got"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Dog says, \"You soon get used to ___ (wear) a collar.\"",
+          "blanks": [
+            [
+              "wearing"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Wolf is used to ___ (be) free.",
+          "blanks": [
+            [
+              "being"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Dog ___ (use to) be free too, a long time ago.",
+          "blanks": [
+            [
+              "used to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete with the right form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "When I was a child, I ___ (use to / love) mangoes.",
+          "blanks": [
+            [
+              "used to love"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’m not ___ (use to / speak) English all day yet.",
+          "blanks": [
+            [
+              "used to speaking"
+            ]
+          ]
+        },
+        {
+          "prompt": "It took me a month to get used to my new ___ (school).",
+          "blanks": [
+            [
+              "school"
+            ]
+          ]
+        },
+        {
+          "prompt": "Have you ___ (got) any brothers or sisters?",
+          "blanks": [
+            [
+              "got"
+            ]
+          ]
+        },
+        {
+          "prompt": "We usually ___ (have) dinner at seven.",
+          "blanks": [
+            [
+              "have"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How did the Wolf look?",
+      "options": [
+        "Gaunt and almost dead with hunger",
+        "Fat and happy",
+        "Old and sick"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who did the Wolf meet?",
+      "options": [
+        "A shepherd",
+        "A fox",
+        "A House-dog"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Dog say about the Wolf’s life?",
+      "options": [
+        "It was boring",
+        "It was irregular and would ruin him",
+        "It was perfect"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Dog offer?",
+      "options": [
+        "To take him to his master and share his work",
+        "To give him meat",
+        "To fight for him"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did they walk?",
+      "options": [
+        "Into the forest",
+        "To the river",
+        "Towards the town"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Wolf notice?",
+      "options": [
+        "The Dog was limping",
+        "The hair on the Dog’s neck was worn away",
+        "The Dog had no tail"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why was the hair worn away?",
+      "options": [
+        "A collar was put on at night to chain him up",
+        "He had a fight",
+        "He was ill"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Dog say about the collar?",
+      "options": [
+        "He loved it",
+        "He hated it every day",
+        "It chafes a bit, but one soon gets used to it"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Wolf do?",
+      "options": [
+        "He asked for a collar",
+        "He said good-bye",
+        "He went to the master"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Better starve free than be a fat slave",
+        "Dogs are better than wolves",
+        "Work is bad"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Dog and the Wolf. Then answer: what is something you used to do and stopped, and something you have got used to?",
+    "mustUse": [
+      "have or have got",
+      "used to + verb",
+      "be used to or get used to + -ing"
+    ],
+    "modelAnswer": "A hungry Wolf met a fat Dog. The Dog said, \"I’ve got food every day. Come and work with me.\" But the Wolf saw that the Dog had a collar mark on his neck. The Dog said you soon get used to it. The Wolf said good-bye because he wanted to be free. When I was younger, I used to sleep until nine. Now I have got a job, and I have got used to waking up at five. At first it was hard, but now I am used to it.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "17–18"
+}

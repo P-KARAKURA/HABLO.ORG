@@ -1,0 +1,671 @@
+{
+  "id": "l2-2",
+  "course": "m02",
+  "number": 2,
+  "title": "The Crow and the Pitcher",
+  "summary": "An authentic Aesop fable. Present perfect continuous (I have been doing); how long, for and since.",
+  "moral": "Little by little does the trick.",
+  "warmup": [
+    "How long have you been learning English?",
+    "Tell a partner about a problem you solved slowly, little by little."
+  ],
+  "story": {
+    "title": "The Crow and the Pitcher",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Crow, half-dead with thirst, came upon a Pitcher which had once been full of water; but when the Crow put its beak into the mouth of the Pitcher he found that only very little water was left in it, and that he could not reach far enough down to get at it. He tried, and he tried, but at last had to give up in despair. Then a thought came to him, and he took a pebble and dropped it into the Pitcher. Then he took another pebble and dropped it into the Pitcher. Then he took another pebble and dropped that into the Pitcher. Then he took another pebble and dropped that into the Pitcher. Then he took another pebble and dropped that into the Pitcher. Then he took another pebble and dropped that into the Pitcher. At last, at last, he saw the water mount up near him, and after casting in a few more pebbles he was able to quench his thirst and save his life."
+    ],
+    "moral": "Little by little does the trick.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Crow has been flying all day in the heat. He is very thirsty. He finds a pitcher, but there is only a little water at the bottom, and his beak can’t reach it.",
+      "He has been trying for a long time, and he is tired. Then he has an idea. He picks up a pebble and drops it into the pitcher. Then another, and another.",
+      "He has been dropping pebbles since the morning. Slowly the water has risen. At last he can drink. Little by little does the trick."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "thirst",
+      "type": "n",
+      "meaning": "the feeling that you need to drink",
+      "example": "half-dead with thirst"
+    },
+    {
+      "word": "pitcher",
+      "type": "n",
+      "meaning": "a tall pot for water, with a handle",
+      "example": "came upon a Pitcher"
+    },
+    {
+      "word": "beak",
+      "type": "n",
+      "meaning": "the hard mouth of a bird",
+      "example": "put its beak into the mouth of the Pitcher"
+    },
+    {
+      "word": "reach",
+      "type": "v",
+      "meaning": "to get to something by stretching",
+      "example": "could not reach far enough down"
+    },
+    {
+      "word": "give up",
+      "type": "phr v",
+      "meaning": "to stop trying",
+      "example": "had to give up in despair"
+    },
+    {
+      "word": "despair",
+      "type": "n",
+      "meaning": "the feeling that there is no hope",
+      "example": "give up in despair"
+    },
+    {
+      "word": "pebble",
+      "type": "n",
+      "meaning": "a small, smooth stone",
+      "example": "he took a pebble"
+    },
+    {
+      "word": "drop",
+      "type": "v",
+      "meaning": "to let something fall",
+      "example": "dropped it into the Pitcher"
+    },
+    {
+      "word": "mount up",
+      "type": "phr v",
+      "meaning": "to rise, go higher",
+      "example": "he saw the water mount up near him"
+    },
+    {
+      "word": "quench",
+      "type": "v",
+      "meaning": "to stop your thirst by drinking",
+      "example": "he was able to quench his thirst"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect continuous: have / has been + -ing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use it for an action that started in the past and is still going on, or has just stopped, often with how long, for or since."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"He has been dropping pebbles for an hour.\" (and he is still doing it)",
+            "\"I’m tired. I have been running.\" (just stopped, the result is visible)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "For and since; simple or continuous?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "for + a period",
+            "since + a starting point"
+          ],
+          "rows": [
+            [
+              "for two hours",
+              "since 9 o’clock"
+            ],
+            [
+              "for three years",
+              "since 2023"
+            ],
+            [
+              "for a long time",
+              "since Monday"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Use the present perfect simple for how many / how much (He has dropped ten pebbles) and with state verbs (I have known her for years)."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "For or since?",
+      "instructions": "Choose for or since.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Crow has been flying ___ six hours.",
+          "options": [
+            "for",
+            "since"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I have lived in Huye ___ 2019.",
+          "options": [
+            "since",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We have been waiting ___ ten o’clock.",
+          "options": [
+            "since",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She has known him ___ a long time.",
+          "options": [
+            "for",
+            "since"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It has been raining ___ yesterday.",
+          "options": [
+            "since",
+            "for"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They have been married ___ twenty years.",
+          "options": [
+            "for",
+            "since"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Make the continuous",
+      "instructions": "Write the present perfect continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Crow ___ (try) to drink for an hour.",
+          "blanks": [
+            [
+              "has been trying",
+              "'s been trying"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (study) English since January.",
+          "blanks": [
+            [
+              "have been studying",
+              "'ve been studying"
+            ]
+          ]
+        },
+        {
+          "prompt": "How long ___ you ___ (wait)?",
+          "blanks": [
+            [
+              "have"
+            ],
+            [
+              "been waiting"
+            ]
+          ]
+        },
+        {
+          "prompt": "It ___ (rain) all morning.",
+          "blanks": [
+            [
+              "has been raining",
+              "'s been raining"
+            ]
+          ]
+        },
+        {
+          "prompt": "They ___ (not / sleep) well recently.",
+          "blanks": [
+            [
+              "haven't been sleeping",
+              "have not been sleeping"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (work) here for two years.",
+          "blanks": [
+            [
+              "has been working",
+              "'s been working"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "How long?",
+      "instructions": "Make a question with How long.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "the Crow / fly?",
+          "answers": [
+            "How long has the Crow been flying?"
+          ]
+        },
+        {
+          "prompt": "you / learn / English?",
+          "answers": [
+            "How long have you been learning English?"
+          ]
+        },
+        {
+          "prompt": "they / live / in Rubavu?",
+          "answers": [
+            "How long have they been living in Rubavu?",
+            "How long have they lived in Rubavu?"
+          ]
+        },
+        {
+          "prompt": "she / play / the guitar?",
+          "answers": [
+            "How long has she been playing the guitar?"
+          ]
+        },
+        {
+          "prompt": "it / rain?",
+          "answers": [
+            "How long has it been raining?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Simple or continuous?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Crow ___ ten pebbles into the pitcher.",
+          "options": [
+            "has dropped",
+            "has been dropping"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He ___ pebbles all afternoon.",
+          "options": [
+            "has been dropping",
+            "has dropped"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ my teacher for three years.",
+          "options": [
+            "have known",
+            "have been knowing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You look tired. What ___ you ___?",
+          "options": [
+            "have / been doing",
+            "have / done"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ three chapters of the book.",
+          "options": [
+            "have read",
+            "have been reading"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ the same phone since 2018.",
+          "options": [
+            "has had",
+            "has been having"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Write the sentence",
+      "instructions": "Use for or since.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I started this job in 2021. I still work here. (since)",
+          "answers": [
+            "I have been working here since 2021.",
+            "I have worked here since 2021."
+          ]
+        },
+        {
+          "prompt": "It started raining two hours ago. It is still raining. (for)",
+          "answers": [
+            "It has been raining for two hours."
+          ]
+        },
+        {
+          "prompt": "The Crow began trying at noon. He is still trying. (since)",
+          "answers": [
+            "The Crow has been trying since noon."
+          ]
+        },
+        {
+          "prompt": "We met five years ago. We are still friends. (for)",
+          "answers": [
+            "We have been friends for five years.",
+            "We have known each other for five years."
+          ]
+        },
+        {
+          "prompt": "She started learning French in March. (since)",
+          "answers": [
+            "She has been learning French since March."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I am living here since 2020.",
+          "answers": [
+            "I have been living here since 2020.",
+            "I have lived here since 2020."
+          ]
+        },
+        {
+          "prompt": "She has been working here since three years.",
+          "answers": [
+            "She has been working here for three years."
+          ]
+        },
+        {
+          "prompt": "How long are you waiting?",
+          "answers": [
+            "How long have you been waiting?"
+          ]
+        },
+        {
+          "prompt": "He has been knowing her for years.",
+          "answers": [
+            "He has known her for years."
+          ]
+        },
+        {
+          "prompt": "The Crow have been trying all day.",
+          "answers": [
+            "The Crow has been trying all day."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Tell the story",
+      "instructions": "Complete with the present perfect simple or continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Crow ___ (fly) since sunrise, and he is thirsty.",
+          "blanks": [
+            [
+              "has been flying",
+              "'s been flying"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (find) a pitcher.",
+          "blanks": [
+            [
+              "has found",
+              "'s found"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (try) to reach the water for an hour.",
+          "blanks": [
+            [
+              "has been trying",
+              "'s been trying"
+            ]
+          ]
+        },
+        {
+          "prompt": "So far he ___ (drop) twenty pebbles.",
+          "blanks": [
+            [
+              "has dropped",
+              "'s dropped"
+            ]
+          ]
+        },
+        {
+          "prompt": "The water ___ (rise) a little.",
+          "blanks": [
+            [
+              "has risen",
+              "'s risen"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete the sentence with for or since.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I have been learning English ___ two years.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "My family has lived in this house ___ I was born.",
+          "blanks": [
+            [
+              "since"
+            ]
+          ]
+        },
+        {
+          "prompt": "She has been sleeping ___ ten hours!",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        },
+        {
+          "prompt": "We haven’t eaten ___ breakfast.",
+          "blanks": [
+            [
+              "since"
+            ]
+          ]
+        },
+        {
+          "prompt": "He has been coughing ___ three days.",
+          "blanks": [
+            [
+              "for"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How did the Crow feel at the start?",
+      "options": [
+        "Half-dead with thirst",
+        "Very hungry",
+        "Happy and strong"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Crow find?",
+      "options": [
+        "A river",
+        "A bucket of milk",
+        "A pitcher"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was the problem?",
+      "options": [
+        "The water was dirty",
+        "Only a little water was left and he could not reach it",
+        "The pitcher was broken"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he do first?",
+      "options": [
+        "He tried and tried, and then gave up in despair",
+        "He broke the pitcher",
+        "He flew away"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What idea came to him?",
+      "options": [
+        "To ask another bird",
+        "To wait for rain",
+        "To drop pebbles into the pitcher"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How many pebbles did he use?",
+      "options": [
+        "None",
+        "Many, one by one",
+        "One big stone"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What happened to the water?",
+      "options": [
+        "It mounted up near him",
+        "It disappeared",
+        "It became hot"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he do at the end?",
+      "options": [
+        "He gave the water to his friends",
+        "He went home",
+        "He quenched his thirst"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What saved his life?",
+      "options": [
+        "The rain",
+        "His patience and his idea",
+        "A friend"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Little by little does the trick",
+        "Crows are lazy",
+        "Never drink from a pitcher"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Crow and the Pitcher. Then talk about something you have been doing little by little. How long have you been doing it?",
+    "mustUse": [
+      "at least two verbs in the present perfect continuous",
+      "for and since",
+      "at least one How long question"
+    ],
+    "modelAnswer": "A thirsty Crow found a pitcher with a little water at the bottom. He couldn’t reach it, so he dropped pebbles in, one by one, until the water rose and he could drink. I have been saving money for a new phone since March. I have been putting a little money in a box every week. How long have I been doing it? For nine months now. I have saved half of the money. Little by little does the trick!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "9–12"
+}

@@ -1,0 +1,645 @@
+{
+  "id": "l2-4",
+  "course": "m02",
+  "number": 4,
+  "title": "The Dog and the Shadow",
+  "summary": "An authentic Aesop fable. Past perfect (I had done) and past perfect continuous (I had been doing).",
+  "moral": "Beware lest you lose the substance by grasping at the shadow.",
+  "warmup": [
+    "Have you ever lost something because you wanted more?",
+    "What does \"greedy\" mean? Give an example."
+  ],
+  "story": {
+    "title": "The Dog and the Shadow",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "It happened that a Dog had got a piece of meat and was carrying it home in his mouth to eat it in peace. Now on his way home he had to cross a plank lying across a running brook. As he crossed, he looked down and saw his own shadow reflected in the water beneath. Thinking it was another dog with another piece of meat, he made up his mind to have that also. So he made a snap at the shadow in the water, but as he opened his mouth the piece of meat fell out, dropped into the water and was never seen more."
+    ],
+    "moral": "Beware lest you lose the substance by grasping at the shadow.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Dog had found a piece of meat, and he was carrying it home. He had been walking for some time when he came to a small river.",
+      "He crossed it on a plank. He looked down and saw another dog in the water with another piece of meat. He didn’t know that he had seen his own shadow.",
+      "He wanted that meat too, so he opened his mouth to snap at it. His own meat fell into the water. By the time he understood, the meat had disappeared."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "happen",
+      "type": "v",
+      "meaning": "to take place",
+      "example": "It happened that a Dog had got a piece of meat"
+    },
+    {
+      "word": "in peace",
+      "type": "phrase",
+      "meaning": "quietly, with no problems",
+      "example": "to eat it in peace"
+    },
+    {
+      "word": "plank",
+      "type": "n",
+      "meaning": "a long, flat piece of wood",
+      "example": "cross a plank"
+    },
+    {
+      "word": "brook",
+      "type": "n",
+      "meaning": "a small river",
+      "example": "a running brook"
+    },
+    {
+      "word": "shadow",
+      "type": "n",
+      "meaning": "a dark shape, or a reflection in water",
+      "example": "saw his own shadow"
+    },
+    {
+      "word": "reflect",
+      "type": "v",
+      "meaning": "to show an image, like a mirror",
+      "example": "reflected in the water beneath"
+    },
+    {
+      "word": "beneath",
+      "type": "prep",
+      "meaning": "under",
+      "example": "the water beneath"
+    },
+    {
+      "word": "make up your mind",
+      "type": "phrase",
+      "meaning": "to decide",
+      "example": "he made up his mind to have that also"
+    },
+    {
+      "word": "snap",
+      "type": "n / v",
+      "meaning": "a quick bite",
+      "example": "he made a snap at the shadow"
+    },
+    {
+      "word": "substance",
+      "type": "n",
+      "meaning": "the real thing",
+      "example": "lest you lose the substance"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past perfect: had + past participle",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the past perfect for something that happened BEFORE another past moment."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"The Dog had got a piece of meat.\" (before he crossed the brook)",
+            "\"By the time he understood, the meat had disappeared.\"",
+            "Common words: before, after, already, by the time, when"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Past perfect continuous: had been + -ing",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use it for a longer action that continued up to a past moment."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"He had been walking for some time when he came to the brook.\"",
+            "\"She was tired because she had been working all day.\""
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Past perfect",
+      "instructions": "Write the past perfect.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Dog ___ (find) some meat before he came to the brook.",
+          "blanks": [
+            [
+              "had found",
+              "'d found"
+            ]
+          ]
+        },
+        {
+          "prompt": "When I arrived, the bus ___ (leave).",
+          "blanks": [
+            [
+              "had left",
+              "'d left"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (never / see) the sea before that trip.",
+          "blanks": [
+            [
+              "had never seen",
+              "'d never seen"
+            ]
+          ]
+        },
+        {
+          "prompt": "By the time we got there, the film ___ (start).",
+          "blanks": [
+            [
+              "had started",
+              "'d started"
+            ]
+          ]
+        },
+        {
+          "prompt": "He couldn’t pay because he ___ (lose) his wallet.",
+          "blanks": [
+            [
+              "had lost",
+              "'d lost"
+            ]
+          ]
+        },
+        {
+          "prompt": "They ___ (not / eat) when we visited them.",
+          "blanks": [
+            [
+              "hadn't eaten",
+              "had not eaten"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Which happened first?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "When the Dog looked down, he ___ another dog.",
+          "options": [
+            "saw",
+            "had seen"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The meat ___ into the water before he understood.",
+          "options": [
+            "had fallen",
+            "fell after"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I was hungry because I ___ breakfast.",
+          "options": [
+            "hadn't had",
+            "didn't have yet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "After she ___ her homework, she went out.",
+          "options": [
+            "had finished",
+            "has finished"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "When the police arrived, the thief ___ away.",
+          "options": [
+            "had run",
+            "has run"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Past perfect continuous",
+      "instructions": "Write the past perfect continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Dog ___ (walk) for an hour when he reached the brook.",
+          "blanks": [
+            [
+              "had been walking",
+              "'d been walking"
+            ]
+          ]
+        },
+        {
+          "prompt": "Her eyes were red. She ___ (cry).",
+          "blanks": [
+            [
+              "had been crying",
+              "'d been crying"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (wait) for two hours when the bus came.",
+          "blanks": [
+            [
+              "had been waiting",
+              "'d been waiting"
+            ]
+          ]
+        },
+        {
+          "prompt": "He was tired because he ___ (work) all night.",
+          "blanks": [
+            [
+              "had been working",
+              "'d been working"
+            ]
+          ]
+        },
+        {
+          "prompt": "The ground was wet. It ___ (rain).",
+          "blanks": [
+            [
+              "had been raining",
+              "'d been raining"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Join the sentences",
+      "instructions": "Use the past perfect.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Dog dropped the meat. Then he understood. (By the time he understood, ...)",
+          "answers": [
+            "By the time he understood, the Dog had dropped the meat.",
+            "By the time he understood, he had dropped the meat."
+          ]
+        },
+        {
+          "prompt": "I finished my work. Then I went home. (After I ...)",
+          "answers": [
+            "After I had finished my work, I went home."
+          ]
+        },
+        {
+          "prompt": "The film started. Then we arrived. (When we arrived, ...)",
+          "answers": [
+            "When we arrived, the film had started.",
+            "When we arrived, the film had already started."
+          ]
+        },
+        {
+          "prompt": "She saved money for years. Then she bought a car. (She bought a car after ...)",
+          "answers": [
+            "She bought a car after she had saved money for years.",
+            "She bought a car after she had been saving money for years."
+          ]
+        },
+        {
+          "prompt": "He never flew before. Then he flew to Dubai. (Before he flew to Dubai, ...)",
+          "answers": [
+            "Before he flew to Dubai, he had never flown.",
+            "Before he flew to Dubai, he had never flown before."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "When I arrived, they have left.",
+          "answers": [
+            "When I arrived, they had left."
+          ]
+        },
+        {
+          "prompt": "The Dog had saw his shadow.",
+          "answers": [
+            "The Dog had seen his shadow."
+          ]
+        },
+        {
+          "prompt": "She had been work all day.",
+          "answers": [
+            "She had been working all day."
+          ]
+        },
+        {
+          "prompt": "By the time he understood, the meat disappeared already.",
+          "answers": [
+            "By the time he understood, the meat had already disappeared."
+          ]
+        },
+        {
+          "prompt": "I didn’t know him because I had never meet him.",
+          "answers": [
+            "I didn't know him because I had never met him."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Tell the story",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Dog ___ a piece of meat earlier that day.",
+          "options": [
+            "had got",
+            "has got"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He ___ the plank across the brook.",
+          "options": [
+            "crossed",
+            "had been crossing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He ___ that the other dog was only his shadow.",
+          "options": [
+            "didn't know",
+            "hadn't been knowing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He ___ to the brook many times before.",
+          "options": [
+            "had been",
+            "has been"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "When he got home, he was sad because he ___ his dinner.",
+          "options": [
+            "had lost",
+            "was losing"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Questions",
+      "instructions": "Make a question in the past perfect.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What / the Dog / find / before he crossed the brook?",
+          "answers": [
+            "What had the Dog found before he crossed the brook?"
+          ]
+        },
+        {
+          "prompt": "you / ever / see / the sea / before your trip?",
+          "answers": [
+            "Had you ever seen the sea before your trip?"
+          ]
+        },
+        {
+          "prompt": "How long / she / wait / when the bus came?",
+          "answers": [
+            "How long had she been waiting when the bus came?"
+          ]
+        },
+        {
+          "prompt": "they / eat / before the guests arrived?",
+          "answers": [
+            "Had they eaten before the guests arrived?"
+          ]
+        },
+        {
+          "prompt": "Why / he / be / so tired?",
+          "answers": [
+            "Why had he been so tired?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete the sentence with the past perfect.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Before I came to this class, I ___ (study) English at school.",
+          "blanks": [
+            [
+              "had studied",
+              "'d studied"
+            ]
+          ]
+        },
+        {
+          "prompt": "When I woke up this morning, my mother ___ (already / go) to work.",
+          "blanks": [
+            [
+              "had already gone",
+              "'d already gone"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (never / use) a computer before I was twelve.",
+          "blanks": [
+            [
+              "had never used",
+              "'d never used"
+            ]
+          ]
+        },
+        {
+          "prompt": "We were late because we ___ (miss) the bus.",
+          "blanks": [
+            [
+              "had missed",
+              "'d missed"
+            ]
+          ]
+        },
+        {
+          "prompt": "By the age of ten, she ___ (read) all her father’s books.",
+          "blanks": [
+            [
+              "had read",
+              "'d read"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Dog have?",
+      "options": [
+        "A piece of meat",
+        "A bone",
+        "A loaf of bread"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where was he taking it?",
+      "options": [
+        "To the market",
+        "To his friend",
+        "Home, to eat it in peace"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did he cross the brook?",
+      "options": [
+        "On a boat",
+        "On a plank",
+        "By swimming"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he see in the water?",
+      "options": [
+        "His own shadow",
+        "A fish",
+        "Another real dog"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he think he saw?",
+      "options": [
+        "A wolf",
+        "A stone",
+        "Another dog with another piece of meat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he decide?",
+      "options": [
+        "To share his meat",
+        "To have that meat also",
+        "To go home quickly"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he do?",
+      "options": [
+        "He made a snap at the shadow",
+        "He jumped into the water",
+        "He barked and ran away"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to his meat?",
+      "options": [
+        "He ate it",
+        "Another dog took it",
+        "It fell into the water and was never seen again"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why did he lose his meat?",
+      "options": [
+        "Because he was tired",
+        "Because he was greedy",
+        "Because the plank broke"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Beware lest you lose the substance by grasping at the shadow",
+        "Dogs cannot swim",
+        "Always eat your food at once"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Dog and the Shadow. Then tell a short story about a time you (or someone you know) lost something because of wanting more.",
+    "mustUse": [
+      "at least three verbs in the past perfect",
+      "by the time, before or after",
+      "at least one verb in the past perfect continuous"
+    ],
+    "modelAnswer": "A Dog had found some meat and he was carrying it home. He had been walking for a while when he crossed a brook and saw his shadow. He thought it was another dog with more meat, so he snapped at it, and his own meat fell in the water. By the time he understood, the meat had gone. My cousin had been saving money for a year, but he wanted to double it quickly. He gave it to a man who had promised big profits. By the time he understood, the man had disappeared.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "15–16"
+}

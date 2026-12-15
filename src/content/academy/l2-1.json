@@ -1,0 +1,669 @@
+{
+  "id": "l2-1",
+  "course": "m02",
+  "number": 1,
+  "title": "The Shepherd’s Boy",
+  "summary": "An authentic Aesop fable. Present perfect (I have done): experience, news, and results now.",
+  "moral": "A liar will not be believed, even when he speaks the truth.",
+  "warmup": [
+    "Have you ever told a lie and been caught?",
+    "Why is it hard to believe someone who has lied before?"
+  ],
+  "story": {
+    "title": "The Shepherd’s Boy",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "There was once a young Shepherd Boy who tended his sheep at the foot of a mountain near a dark forest. It was rather lonely for him all day, so he thought upon a plan by which he could get a little company and some excitement. He rushed down towards the village calling out “Wolf, Wolf,” and the villagers came out to meet him, and some of them stopped with him for a considerable time. This pleased the boy so much that a few days afterwards he tried the same trick, and again the villagers came to his help. But shortly after this a Wolf actually did come out from the forest, and began to worry the sheep, and the boy of course cried out “Wolf, Wolf,” still louder than before. But this time the villagers, who had been fooled twice before, thought the boy was again deceiving them, and nobody stirred to come to his help. So the Wolf made a good meal off the boy’s flock, and when the boy complained, the wise man of the village said:"
+    ],
+    "moral": "A liar will not be believed, even when he speaks the truth.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A young shepherd boy looks after sheep near a forest. He is bored. One day he runs to the village and shouts, \"Wolf! Wolf! A wolf has come!\" The villagers run to help, but there is no wolf.",
+      "A few days later he does it again. \"I have seen a wolf!\" he cries. Again the villagers come, and again there is no wolf. The boy has fooled them twice.",
+      "Then a real wolf comes out of the forest. \"Help! The wolf has attacked my sheep!\" he shouts. But nobody comes. \"He has lied to us before,\" they say. The wolf has eaten the flock."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "shepherd",
+      "type": "n",
+      "meaning": "a person who looks after sheep",
+      "example": "a young Shepherd Boy"
+    },
+    {
+      "word": "tend",
+      "type": "v",
+      "meaning": "to look after",
+      "example": "who tended his sheep"
+    },
+    {
+      "word": "lonely",
+      "type": "adj",
+      "meaning": "sad because you are alone",
+      "example": "It was rather lonely for him"
+    },
+    {
+      "word": "company",
+      "type": "n",
+      "meaning": "other people being with you",
+      "example": "get a little company"
+    },
+    {
+      "word": "villager",
+      "type": "n",
+      "meaning": "a person who lives in a village",
+      "example": "the villagers came out to meet him"
+    },
+    {
+      "word": "trick",
+      "type": "n",
+      "meaning": "something you do to fool people",
+      "example": "he tried the same trick"
+    },
+    {
+      "word": "fool",
+      "type": "v",
+      "meaning": "to make someone believe something false",
+      "example": "who had been fooled twice before"
+    },
+    {
+      "word": "deceive",
+      "type": "v",
+      "meaning": "to make someone believe a lie",
+      "example": "was again deceiving them"
+    },
+    {
+      "word": "flock",
+      "type": "n",
+      "meaning": "a group of sheep",
+      "example": "off the boy’s flock"
+    },
+    {
+      "word": "liar",
+      "type": "n",
+      "meaning": "a person who tells lies",
+      "example": "A liar will not be believed"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present perfect: have / has + past participle",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Experience (ever / never)",
+              "Have you ever seen a wolf? I have never seen one."
+            ],
+            [
+              "News, a past action with a result now",
+              "A wolf has come! (it is here now)"
+            ],
+            [
+              "just, already, yet",
+              "The wolf has just attacked. Have they come yet? They haven’t come yet."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Past participles: see → seen, come → come, eat → eaten, lie → lied, fool → fooled, tell → told, be → been, go → gone."
+        }
+      ]
+    },
+    {
+      "title": "Present perfect or past simple?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the past simple with a finished time: yesterday, last week, in 2020, ago. Use the present perfect when no finished time is given."
+        },
+        {
+          "type": "list",
+          "items": [
+            "He has lied twice. (no time given)",
+            "He lied yesterday. (finished time)"
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Past participles",
+      "instructions": "Write the past participle.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "see → ___",
+          "blanks": [
+            [
+              "seen"
+            ]
+          ]
+        },
+        {
+          "prompt": "eat → ___",
+          "blanks": [
+            [
+              "eaten"
+            ]
+          ]
+        },
+        {
+          "prompt": "come → ___",
+          "blanks": [
+            [
+              "come"
+            ]
+          ]
+        },
+        {
+          "prompt": "tell → ___",
+          "blanks": [
+            [
+              "told"
+            ]
+          ]
+        },
+        {
+          "prompt": "be → ___",
+          "blanks": [
+            [
+              "been"
+            ]
+          ]
+        },
+        {
+          "prompt": "lose → ___",
+          "blanks": [
+            [
+              "lost"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Make the present perfect",
+      "instructions": "Write the verb in the present perfect.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"A wolf ___ (come)!\" shouts the boy.",
+          "blanks": [
+            [
+              "has come",
+              "'s come"
+            ]
+          ]
+        },
+        {
+          "prompt": "The boy ___ (tell) a lie again.",
+          "blanks": [
+            [
+              "has told",
+              "'s told"
+            ]
+          ]
+        },
+        {
+          "prompt": "The villagers ___ (run) up the hill twice.",
+          "blanks": [
+            [
+              "have run",
+              "'ve run"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (never / see) a real wolf.",
+          "blanks": [
+            [
+              "have never seen",
+              "'ve never seen"
+            ]
+          ]
+        },
+        {
+          "prompt": "The wolf ___ (eat) three sheep.",
+          "blanks": [
+            [
+              "has eaten",
+              "'s eaten"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (not / finish) the lesson yet.",
+          "blanks": [
+            [
+              "haven't finished",
+              "have not finished"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Ever and never",
+      "instructions": "Make a question with ever.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "you / see / a wolf?",
+          "answers": [
+            "Have you ever seen a wolf?"
+          ]
+        },
+        {
+          "prompt": "she / tell / a lie?",
+          "answers": [
+            "Has she ever told a lie?"
+          ]
+        },
+        {
+          "prompt": "they / visit / Nyungwe Forest?",
+          "answers": [
+            "Have they ever visited Nyungwe Forest?"
+          ]
+        },
+        {
+          "prompt": "he / be / to Kigali?",
+          "answers": [
+            "Has he ever been to Kigali?"
+          ]
+        },
+        {
+          "prompt": "you / win / a race?",
+          "answers": [
+            "Have you ever won a race?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Just, already, yet",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The wolf has ___ come out of the forest. It’s here now!",
+          "options": [
+            "just",
+            "yet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Have the villagers arrived ___?",
+          "options": [
+            "yet",
+            "already"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I have ___ done my homework. I finished it at four.",
+          "options": [
+            "already",
+            "yet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The boy hasn’t learned his lesson ___.",
+          "options": [
+            "yet",
+            "just"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Don’t call them. They have ___ come twice.\"",
+          "options": [
+            "already",
+            "yet"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Present perfect or past simple?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The boy ___ \"Wolf!\" two days ago.",
+          "options": [
+            "shouted",
+            "has shouted"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Look! The wolf ___ my sheep!",
+          "options": [
+            "has killed",
+            "killed"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ to Musanze last year.",
+          "options": [
+            "went",
+            "have been"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ you ever ___ a lie?",
+          "options": [
+            "Have / told",
+            "Did / tell"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "When ___ the wolf ___?",
+          "options": [
+            "did / come",
+            "has / come"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ here since 2020. (and she still lives here)",
+          "options": [
+            "has lived",
+            "lived"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The wolf has came.",
+          "answers": [
+            "The wolf has come."
+          ]
+        },
+        {
+          "prompt": "I have saw a wolf.",
+          "answers": [
+            "I have seen a wolf."
+          ]
+        },
+        {
+          "prompt": "He has lied yesterday.",
+          "answers": [
+            "He lied yesterday."
+          ]
+        },
+        {
+          "prompt": "Have you ever eat cassava?",
+          "answers": [
+            "Have you ever eaten cassava?"
+          ]
+        },
+        {
+          "prompt": "She have finished.",
+          "answers": [
+            "She has finished."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "News",
+      "instructions": "Write the news in the present perfect.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The wolf / attack / the sheep",
+          "answers": [
+            "The wolf has attacked the sheep."
+          ]
+        },
+        {
+          "prompt": "The villagers / leave",
+          "answers": [
+            "The villagers have left."
+          ]
+        },
+        {
+          "prompt": "The boy / lose / his flock",
+          "answers": [
+            "The boy has lost his flock."
+          ]
+        },
+        {
+          "prompt": "I / find / my phone",
+          "answers": [
+            "I have found my phone.",
+            "I've found my phone."
+          ]
+        },
+        {
+          "prompt": "Our team / win / the match",
+          "answers": [
+            "Our team has won the match."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete with the present perfect.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I ___ (live) in this town all my life.",
+          "blanks": [
+            [
+              "have lived",
+              "'ve lived"
+            ]
+          ]
+        },
+        {
+          "prompt": "My sister ___ (just / start) a new job.",
+          "blanks": [
+            [
+              "has just started",
+              "'s just started"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ you ___ (read) any Aesop fables before?",
+          "blanks": [
+            [
+              "have"
+            ],
+            [
+              "read"
+            ]
+          ]
+        },
+        {
+          "prompt": "They ___ (not / call) me yet.",
+          "blanks": [
+            [
+              "haven't called",
+              "have not called"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (learn) a lot this year.",
+          "blanks": [
+            [
+              "have learned",
+              "'ve learned",
+              "have learnt"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the boy’s job?",
+      "options": [
+        "He looked after sheep",
+        "He was a hunter",
+        "He sold milk"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did he play the trick?",
+      "options": [
+        "He was afraid",
+        "He wanted money",
+        "He was lonely and wanted company"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he shout?",
+      "options": [
+        "\"Help, a lion\"",
+        "\"Wolf, Wolf\"",
+        "\"Fire, Fire\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the villagers do the first time?",
+      "options": [
+        "They came out to meet him",
+        "They stayed at home",
+        "They laughed at him"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How many times did he play the trick before the real wolf came?",
+      "options": [
+        "Once",
+        "Four times",
+        "Twice"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the real wolf do?",
+      "options": [
+        "It slept",
+        "It worried the sheep",
+        "It ran away"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did nobody come the last time?",
+      "options": [
+        "They thought he was deceiving them again",
+        "They were asleep",
+        "They were afraid of wolves"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to the flock?",
+      "options": [
+        "It ran to the village",
+        "The boy saved it",
+        "The Wolf made a good meal of it"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who spoke at the end?",
+      "options": [
+        "The boy’s mother",
+        "The wise man of the village",
+        "The wolf"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "A liar will not be believed, even when he speaks the truth",
+        "Wolves are dangerous",
+        "Never live near a forest"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Shepherd’s Boy. Then answer: have you ever lost someone’s trust, or has someone lost yours? What happened?",
+    "mustUse": [
+      "at least three verbs in the present perfect",
+      "ever or never",
+      "at least two verbs in the past simple"
+    ],
+    "modelAnswer": "A shepherd boy was bored, so he shouted \"Wolf!\" two times, but there was no wolf. The villagers came both times. Then a real wolf came, and nobody believed him. The wolf ate his sheep. I have never lied like that, but my friend has. He has told our teacher many stories about his homework. Now the teacher has stopped believing him, even when he tells the truth. I think trust is easy to lose and hard to win back.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "7–8"
+}
