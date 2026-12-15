@@ -1,8 +1,10 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { useAuth } from '../lib/auth'
 import { useProgress } from '../lib/progress'
 import { Alert, Button, Card, TextField } from '../components/ui'
 import { GOALS } from '../content/goals'
+import { platform } from '../lib/platform'
+import { isTeacher } from '../lib/teacher'
 
 export default function Profile() {
   const { user, updateProfile, signOut, hasServer } = useAuth()
@@ -11,6 +13,12 @@ export default function Profile() {
   const [goal, setGoal] = useState(user.goal)
   const [saved, setSaved] = useState(false)
   const [confirmReset, setConfirmReset] = useState(false)
+  const [teacher, setTeacher] = useState(false)
+
+  // Teachers get a link to their dashboard (website only).
+  useEffect(() => {
+    if (platform === 'web') isTeacher().then(setTeacher)
+  }, [user.id])
 
   const save = async () => {
     await updateProfile({ name: name.trim() || user.name, goal })
@@ -27,6 +35,12 @@ export default function Profile() {
           <p className="text-xs text-slate-500">{user.provider === 'google' ? 'Signed in with Google' : 'Email account'}</p>
         </div>
       </section>
+
+      {teacher && (
+        <a href="#/teacher" className="block rounded-2xl bg-forest-900 p-4 font-semibold text-white">
+          👩‍🏫 Open the teacher dashboard →
+        </a>
+      )}
 
       <Card className="space-y-4">
         <h2 className="font-bold text-forest-900">My details</h2>

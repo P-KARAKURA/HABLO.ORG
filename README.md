@@ -116,6 +116,27 @@ How Google sign-in works in each version:
 
 The Supabase library is only downloaded when the keys are set, so device mode stays small.
 
+## Teacher dashboard (website only)
+
+After a course, a teacher checks each learner before the next course opens:
+
+1. The learner passes the final 45-second speaking test. The recording is sent to the teacher (private Supabase Storage bucket `speaking`).
+2. The teacher opens **<website>/#/teacher** in any browser (computer or phone), listens, and scores the speaking test with the course rubric.
+3. The teacher has a **5-minute interview** with the learner, ticks it, gives an interview score and a speaking level (A1 to C2), and writes a short message.
+4. **Approve and open the next course**, or **Ask for more practice** (the learner records the speaking test again and resends it).
+
+The dashboard is not in the Android or desktop apps. Without the server (device mode) there is no teacher check and finishing a course is enough.
+
+Setup: run `supabase/teacher-dashboard.sql` once in Supabase's SQL Editor (safe to run again). Give an account teacher access (the person must have signed up first):
+
+```sql
+insert into public.teachers (user_id) select id from auth.users where lower(email) = lower('teacher@example.com') on conflict do nothing;
+```
+
+Remove it with `delete from public.teachers where user_id = (select id from auth.users where lower(email) = lower('teacher@example.com'));`
+
+Learners' recordings, names and scores live only in Supabase. Never copy them into this repository: it is public.
+
 ## How the code is organised
 
 ```
@@ -132,10 +153,12 @@ src/
     auth.jsx              sign-in (Google, email), device mode or Supabase
     backend.js            Supabase connection and progress sync
     progress.jsx          learner progress, saved per learner
-    progressRules.js      what is open, done and next; scores
+    progressRules.js      what is open, done and next; scores; teacher check
+    teacher.js            recordings to the teacher, learner list, teacher checks
     answers.js            answer checking and option shuffling
     useHashRoute.js       tiny router (#/courses, #/lesson/<id>/<step>, ...)
   screens/                one file per screen
+    teacher/              teacher dashboard (website only, #/teacher)
   components/
     ui.jsx                buttons, cards, fields, progress bar
     steps/                one file per lesson step

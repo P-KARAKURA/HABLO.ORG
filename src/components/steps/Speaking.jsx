@@ -1,9 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
-import { Button, Card, StepTitle } from '../ui'
+import { Button, Card, Spinner, StepTitle } from '../ui'
+import { useAuth } from '../../lib/auth'
+import { sendRecording } from '../../lib/teacher'
 
 // The 45-second speaking test.
-// v1: record on the phone, listen back, compare with the model answer, score yourself.
-// Next (Developers B and C): upload the recording so a teacher can give the real score.
+// Record on the phone, listen back, compare with the model answer, score yourself.
+// With the HABLO server, the passing recording is sent to the teacher (lib/teacher.js), who listens,
+// holds a 5-minute interview, and then opens the next course.
 
 const MIME_TYPES = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/mp4', 'audio/webm']
 
@@ -16,6 +19,7 @@ function useRecorder(seconds) {
   const [status, setStatus] = useState('idle') // idle | recording | recorded | error
   const [left, setLeft] = useState(seconds)
   const [audioUrl, setAudioUrl] = useState(null)
+  const [blob, setBlob] = useState(null)
   const [error, setError] = useState(null)
   const recorder = useRef(null)
   const timer = useRef(null)
@@ -40,10 +44,11 @@ function useRecorder(seconds) {
       rec.ondataavailable = (e) => e.data.size && chunks.push(e.data)
       rec.onstop = () => {
         stream.getTracks().forEach((t) => t.stop())
-        const blob = new Blob(chunks, { type: rec.mimeType })
+        const recording = new Blob(chunks, { type: rec.mimeType })
+        setBlob(recording)
         setAudioUrl((old) => {
           if (old) URL.revokeObjectURL(old)
-          return URL.createObjectURL(blob)
+          return URL.createObjectURL(recording)
         })
         setStatus('recorded')
       }
@@ -65,7 +70,7 @@ function useRecorder(seconds) {
 
   useEffect(() => () => clearInterval(timer.current), [])
 
-  return { status, left, audioUrl, error, start, stop }
+  return { status, left, audioUrl, blob, error, start, stop }
 }
 
 function SelfCheck({ rubric, passMark, onSubmit }) {
@@ -100,15 +105,46 @@ function SelfCheck({ rubric, passMark, onSubmit }) {
   )
 }
 
-export default function Speaking({ lesson, done, score, complete, next, last }) {
+// Sends the passing recording to the teacher, with a retry button for slow or lost internet.
+function SendToTeacher({ state, retry }) {
+  if (state === 'sending') return <p className="rounded-xl bg-white p-3 text-sm text-slate-700"><Spinner /> Sending your recording to your teacher…</p>
+  if (state === 'sent') return <p className="rounded-xl bg-leaf-100 p-3 text-sm text-forest-900">✓ Your recording was sent to your teacher.</p>
+  if (state === 'failed')
+    return (
+      <div className="space-y-2 rounded-xl bg-gold-100 p-3 text-sm text-gold-700">
+        <p>Your recording was not sent to your teacher. Check your internet, then try again.</p>
+        <Button variant="ghost" className="w-full" onClick={retry}>Send again</Button>
+      </div>
+    )
+  return null
+}
+
+export default function Speaking({ lesson, courseId, done, score, complete, next, last }) {
   const { speaking } = lesson
+  const { user, hasServer } = useAuth()
   const rec = useRecorder(speaking.seconds)
   const [selfScore, setSelfScore] = useState(score?.selfScore ?? null)
+  const [sendState, setSendState] = useState(null) // null | sending | sent | failed
   const finished = rec.status === 'recorded' || rec.status === 'error'
+
+  const send = async (total) => {
+    if (!hasServer || !rec.blob) return
+    setSendState('sending')
+    try {
+      await sendRecording({ userId: user.id, courseId, unitId: lesson.id, blob: rec.blob, seconds: speaking.seconds, selfScore: total })
+      setSendState('sent')
+    } catch (e) {
+      console.warn('HABLO:', e.message)
+      setSendState('failed')
+    }
+  }
 
   const submit = (total) => {
     setSelfScore(total)
-    if (total >= speaking.passMark) complete({ selfScore: total, teacherScore: null })
+    if (total >= speaking.passMark) {
+      complete({ selfScore: total, teacherScore: null, sent: hasServer })
+      send(total)
+    }
   }
 
   return (
@@ -165,6 +201,16 @@ export default function Speaking({ lesson, done, score, complete, next, last }) 
               <p className="rounded-xl bg-forest-100 p-3 text-forest-900">
                 Your score: <span className="font-bold">{selfScore} / 20</span>. Well done! You finished {lesson.kind === 'final' ? 'the course' : 'this lesson'}.
               </p>
+              <SendToTeacher state={sendState} retry={() => send(selfScore)} />
+              {done && hasServer && rec.blob && sendState === null && (
+                <Button variant="gold" className="w-full" onClick={() => send(selfScore)}>Send this new recording to my teacher</Button>
+              )}
+              {lesson.kind === 'final' && hasServer && (
+                <p className="rounded-xl bg-white p-3 text-sm text-slate-700">
+                  <span className="font-semibold text-forest-900">Next: the teacher check.</span> Your teacher listens to your recording and has a 5-minute
+                  interview with you. Then your teacher opens the next course.
+                </p>
+              )}
               <Button className="w-full" onClick={next}>{last ? 'Back to the course' : 'Continue'}</Button>
             </>
           )}

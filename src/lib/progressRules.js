@@ -27,9 +27,31 @@ export function isCourseDone(course, unitProgress) {
   return course.units.every((u) => isUnitDone(u, unitProgress(u.id)))
 }
 
+// After each course, a teacher listens to the speaking test and holds a 5-minute interview.
+// 'learning' (course not finished) | 'waiting' (for the teacher) | 'practice' (teacher asked for more practice) | 'approved'.
+// Without the HABLO server there is no teacher, so finishing the course is enough.
+export function teacherCheck(course, unitProgress, reviews, needsTeacher) {
+  if (!isCourseDone(course, unitProgress)) return 'learning'
+  if (!needsTeacher) return 'approved'
+  const review = reviews?.[course.id]
+  if (!review) return 'waiting'
+  return review.decision === 'approved' ? 'approved' : 'practice'
+}
+
+// The first course is always open. Each next course opens when the teacher approves the one before it.
+export function isCourseOpen(index, unitProgress, reviews, needsTeacher) {
+  return index === 0 || teacherCheck(courses[index - 1], unitProgress, reviews, needsTeacher) === 'approved'
+}
+
+// The HABLO Academy opens after the teacher approves the last Starter course.
+export function isAcademyOpen(unitProgress, reviews, needsTeacher) {
+  return isCourseOpen(courses.length, unitProgress, reviews, needsTeacher)
+}
+
 // The next thing the learner should do: first unfinished step of the first unfinished unit.
-export function nextUp(unitProgress) {
-  for (const course of courses) {
+export function nextUp(unitProgress, reviews, needsTeacher) {
+  for (const [index, course] of courses.entries()) {
+    if (!isCourseOpen(index, unitProgress, reviews, needsTeacher)) return null
     for (const unit of course.units) {
       const up = unitProgress(unit.id)
       const steps = stepsFor(unit)

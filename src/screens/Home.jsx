@@ -3,6 +3,7 @@ import { useAuth } from '../lib/auth'
 import { useProgress } from '../lib/progress'
 import { isCourseDone, learnerStats, nextUp, percentDone } from '../lib/progressRules'
 import { Card, ProgressBar } from '../components/ui'
+import TeacherCheck from '../components/TeacherCheck'
 
 function greeting() {
   const h = new Date().getHours()
@@ -11,8 +12,8 @@ function greeting() {
 
 export default function Home() {
   const { user } = useAuth()
-  const { unitProgress } = useProgress()
-  const next = nextUp(unitProgress)
+  const { unitProgress, reviews, needsTeacher } = useProgress()
+  const next = nextUp(unitProgress, reviews, needsTeacher)
   const stats = learnerStats(unitProgress)
   const course = courses[0]
 
@@ -43,6 +44,7 @@ export default function Home() {
           {isCourseDone(course, unitProgress) && <a href={`#/certificate/${course.id}`} className="font-semibold text-forest-700">See your certificate</a>}
         </Card>
       )}
+      {!next && courses.map((c) => <TeacherCheck key={c.id} course={c} />)}
 
       <section className="grid grid-cols-3 gap-3">
         <Card className="text-center">

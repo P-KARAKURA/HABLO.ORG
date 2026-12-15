@@ -2,6 +2,7 @@ import { findCourse } from '../content'
 import { useProgress } from '../lib/progress'
 import { isCourseDone, isUnitDone, isUnitOpen, percentDone } from '../lib/progressRules'
 import { Card, ProgressBar } from '../components/ui'
+import TeacherCheck from '../components/TeacherCheck'
 
 export default function CoursePage({ courseId }) {
   const course = findCourse(courseId)
@@ -52,6 +53,8 @@ export default function CoursePage({ courseId }) {
         </div>
         {done && <a href={`#/certificate/${course.id}`} className="rounded-xl bg-gold-500 px-4 py-2 font-semibold text-forest-900">Open</a>}
       </Card>
+
+      <TeacherCheck course={course} />
     </div>
   )
 }

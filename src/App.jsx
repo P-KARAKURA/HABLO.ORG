@@ -2,6 +2,9 @@ import { useEffect, useState } from 'react'
 import { AuthProvider, useAuth } from './lib/auth'
 import { ProgressProvider } from './lib/progress'
 import { go, useHashRoute } from './lib/useHashRoute'
+import { hasServer } from './lib/backend'
+import { platform } from './lib/platform'
+import { saveStudentProfile } from './lib/teacher'
 import Splash from './screens/Splash'
 import Welcome from './screens/Welcome'
 import SignUp from './screens/SignUp'
@@ -17,6 +20,8 @@ import UnitPage from './screens/UnitPage'
 import ProgressScreen from './screens/Progress'
 import Profile from './screens/Profile'
 import Certificate from './screens/Certificate'
+import TeacherLogIn, { TEACHER_RETURN } from './screens/teacher/TeacherLogIn'
+import TeacherDashboard from './screens/teacher/TeacherDashboard'
 
 const SIGNED_OUT_PAGES = { welcome: Welcome, signup: SignUp, login: LogIn, forgot: ForgotPassword }
 const SPLASH_MS = 1200
@@ -31,16 +36,32 @@ function Router() {
     return () => clearTimeout(t)
   }, [])
 
+  // The teacher dashboard lives on the website only (any browser, phone or computer), not in the installed apps.
+  const teacherPage = page === 'teacher' && platform === 'web' && hasServer
+
   // Signed-out learners only see the welcome and sign-in pages; signed-in learners never see them.
   const signedOutPage = page in SIGNED_OUT_PAGES
   useEffect(() => {
+    if (teacherPage) return
     if (status === 'signedOut' && !signedOutPage) go('/welcome')
     if (status === 'signedIn' && signedOutPage) go('/')
     // Coming back from Google or an email link leaves tokens in the address; tidy it.
     if (status === 'signedIn' && window.location.hash.includes('access_token')) go('/')
-  }, [status, signedOutPage])
+    // A teacher who logged in with Google on the dashboard goes back to it.
+    if (status === 'signedIn' && sessionStorage.getItem(TEACHER_RETURN)) {
+      sessionStorage.removeItem(TEACHER_RETURN)
+      go('/teacher')
+    }
+  }, [status, signedOutPage, teacherPage])
+
+  // Keep the learner's name and email on the server so teachers know who is who.
+  useEffect(() => {
+    if (status === 'signedIn' && !teacherPage) saveStudentProfile(user)
+  }, [status, user, teacherPage])
 
   if (status === 'loading' || !splashDone) return <Splash />
+
+  if (teacherPage) return status === 'signedIn' ? <TeacherDashboard studentId={params[0]} /> : <TeacherLogIn />
 
   if (status === 'signedOut') {
     const Page = SIGNED_OUT_PAGES[page] ?? Welcome

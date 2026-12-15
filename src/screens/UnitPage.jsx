@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
-import { findUnit, stepsFor } from '../content'
+import { courses, findUnit, stepsFor } from '../content'
 import { useProgress } from '../lib/progress'
-import { isStepOpen, isUnitOpen } from '../lib/progressRules'
+import { isCourseOpen, isStepOpen, isUnitOpen } from '../lib/progressRules'
 import { go } from '../lib/useHashRoute'
 import Warmup from '../components/steps/Warmup'
 import Story from '../components/steps/Story'
@@ -17,14 +17,15 @@ const STEP_COMPONENTS = { warmup: Warmup, story: Story, vocabulary: Vocabulary, 
 // One lesson (or the final test): the step bar and the current step.
 export default function UnitPage({ unitId, stepNumber }) {
   const found = findUnit(unitId)
-  const { unitProgress, completeStep } = useProgress()
+  const { unitProgress, completeStep, reviews, needsTeacher } = useProgress()
 
   // Keep the current step visible in the step bar on narrow screens.
   useEffect(() => {
     document.querySelector('[aria-current="step"]')?.scrollIntoView({ inline: 'center', block: 'nearest' })
   }, [unitId, stepNumber])
 
-  if (!found || !isUnitOpen(found.course, found.index, unitProgress)) {
+  const courseOpen = found && isCourseOpen(courses.indexOf(found.course), unitProgress, reviews, needsTeacher)
+  if (!found || !courseOpen || !isUnitOpen(found.course, found.index, unitProgress)) {
     return <p>This lesson is not open yet. <a className="text-forest-700 underline" href="#/courses">See courses</a></p>
   }
   const { course, unit } = found
@@ -71,7 +72,7 @@ export default function UnitPage({ unitId, stepNumber }) {
         })}
       </nav>
 
-      <StepComponent key={`${unit.id}-${step.id}`} lesson={unit} done={up.done.includes(step.id)} score={up.scores[step.id]} complete={complete} next={next} last={last} />
+      <StepComponent key={`${unit.id}-${step.id}`} lesson={unit} done={up.done.includes(step.id)} courseId={course.id} score={up.scores[step.id]} complete={complete} next={next} last={last} />
     </div>
   )
 }

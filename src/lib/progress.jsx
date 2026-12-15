@@ -2,7 +2,8 @@
 // When Supabase is set up, it is also copied to the server (see lib/backend.js).
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from 'react'
 import { useAuth } from './auth'
-import { loadRemoteProgress, saveRemoteProgress } from './backend'
+import { hasServer, loadRemoteProgress, saveRemoteProgress } from './backend'
+import { useMyReviews } from './teacher'
 
 const keyFor = (userId) => `hablo.progress.v2.${userId}`
 const empty = () => ({ units: {}, updatedAt: null })
@@ -22,6 +23,8 @@ export function ProgressProvider({ children }) {
   const userId = user?.id
   const [progress, setProgress] = useState(() => (userId ? loadLocal(userId) : empty()))
   const [loadedFor, setLoadedFor] = useState(userId)
+  // The teacher's checks (speaking level + interview) that open the next course.
+  const reviews = useMyReviews(userId)
 
   // Switch records when a different learner signs in.
   if (loadedFor !== userId) {
@@ -82,8 +85,8 @@ export function ProgressProvider({ children }) {
 
   const value = useMemo(() => {
     const unitProgress = (unitId) => ({ done: [], scores: {}, ...progress.units[unitId] })
-    return { progress, unitProgress, completeStep, reset }
-  }, [progress, completeStep, reset])
+    return { progress, unitProgress, completeStep, reset, reviews, needsTeacher: hasServer }
+  }, [progress, completeStep, reset, reviews])
 
   return <ProgressContext.Provider value={value}>{children}</ProgressContext.Provider>
 }
