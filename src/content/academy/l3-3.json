@@ -1,0 +1,676 @@
+{
+  "id": "l3-3",
+  "course": "m03",
+  "number": 3,
+  "title": "The Goose With the Golden Eggs",
+  "summary": "An authentic Aesop fable. Will be doing and will have done; time and if clauses (when I get, if it rains).",
+  "moral": "Greed oft o’er reaches itself.",
+  "warmup": [
+    "What will you be doing at this time tomorrow?",
+    "Is it better to be rich quickly or to grow rich slowly? Why?"
+  ],
+  "story": {
+    "title": "The Goose With the Golden Eggs",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "One day a countryman going to the nest of his Goose found there an egg all yellow and glittering. When he took it up it was as heavy as lead and he was going to throw it away, because he thought a trick had been played upon him. But he took it home on second thoughts, and soon found to his delight that it was an egg of pure gold. Every morning the same thing occurred, and he soon became rich by selling his eggs. As he grew rich he grew greedy; and thinking to get at once all the gold the Goose could give, he killed it and opened it only to find nothing."
+    ],
+    "moral": "Greed oft o’er reaches itself.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A countryman has a Goose that lays an egg of pure gold every morning. \"This time next year, I will be living in a big house,\" he thinks. \"By the end of the year, I will have sold a hundred golden eggs.\"",
+      "But he wants more. \"If I open the Goose, I will find all the gold at once. When I have all the gold, I will be the richest man in the land.\"",
+      "So he kills the Goose. When he opens it, he finds nothing. \"Tomorrow morning I won’t be collecting any eggs,\" he says sadly. Greed often goes too far."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "countryman",
+      "type": "n",
+      "meaning": "a man who lives in the countryside",
+      "example": "a countryman going to the nest"
+    },
+    {
+      "word": "nest",
+      "type": "n",
+      "meaning": "the home a bird makes for its eggs",
+      "example": "to the nest of his Goose"
+    },
+    {
+      "word": "glittering",
+      "type": "adj",
+      "meaning": "shining with many small flashes of light",
+      "example": "all yellow and glittering"
+    },
+    {
+      "word": "lead",
+      "type": "n",
+      "meaning": "a very heavy grey metal",
+      "example": "as heavy as lead"
+    },
+    {
+      "word": "second thoughts",
+      "type": "n",
+      "meaning": "a change of mind after thinking again",
+      "example": "on second thoughts"
+    },
+    {
+      "word": "delight",
+      "type": "n",
+      "meaning": "great happiness",
+      "example": "to his delight"
+    },
+    {
+      "word": "pure",
+      "type": "adj",
+      "meaning": "not mixed with anything else",
+      "example": "an egg of pure gold"
+    },
+    {
+      "word": "occur",
+      "type": "v",
+      "meaning": "to happen",
+      "example": "the same thing occurred"
+    },
+    {
+      "word": "greedy",
+      "type": "adj",
+      "meaning": "wanting more than you need",
+      "example": "he grew greedy"
+    },
+    {
+      "word": "at once",
+      "type": "phr",
+      "meaning": "all together, at the same time; immediately",
+      "example": "at once all the gold"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Will be doing and will have done",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "will be + -ing",
+              "in the middle of an action at a future time",
+              "This time tomorrow I’ll be collecting eggs."
+            ],
+            [
+              "will have + past participle",
+              "finished before a future time",
+              "By June he will have sold 100 eggs."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "By + a time = not later than that time: by Friday, by the end of the year."
+        }
+      ]
+    },
+    {
+      "title": "When, if, as soon as, until + present",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After these words, use the present simple (or present perfect), not will, even for the future."
+        },
+        {
+          "type": "list",
+          "items": [
+            "If I open the Goose, I’ll find the gold. (not If I will open)",
+            "I’ll call you when I have finished."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Will be doing",
+      "instructions": "Write the verb with will be + -ing.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "This time tomorrow I ___ (sit) in the exam room.",
+          "blanks": [
+            [
+              "will be sitting",
+              "'ll be sitting"
+            ]
+          ]
+        },
+        {
+          "prompt": "At eight tonight we ___ (watch) the match.",
+          "blanks": [
+            [
+              "will be watching",
+              "'ll be watching"
+            ]
+          ]
+        },
+        {
+          "prompt": "Don’t call at six. I ___ (drive) home.",
+          "blanks": [
+            [
+              "will be driving",
+              "'ll be driving"
+            ]
+          ]
+        },
+        {
+          "prompt": "Next year she ___ (study) in Kigali.",
+          "blanks": [
+            [
+              "will be studying",
+              "'ll be studying"
+            ]
+          ]
+        },
+        {
+          "prompt": "Tomorrow morning the farmer ___ (collect) eggs.",
+          "blanks": [
+            [
+              "will be collecting",
+              "'ll be collecting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Will have done",
+      "instructions": "Write the verb with will have + past participle.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "By Friday I ___ (finish) the book.",
+          "blanks": [
+            [
+              "will have finished",
+              "'ll have finished"
+            ]
+          ]
+        },
+        {
+          "prompt": "By the end of the year he ___ (sell) 300 eggs.",
+          "blanks": [
+            [
+              "will have sold",
+              "'ll have sold"
+            ]
+          ]
+        },
+        {
+          "prompt": "By the time you arrive, we ___ (eat).",
+          "blanks": [
+            [
+              "will have eaten",
+              "'ll have eaten"
+            ]
+          ]
+        },
+        {
+          "prompt": "By 2030 she ___ (become) a doctor.",
+          "blanks": [
+            [
+              "will have become",
+              "'ll have become"
+            ]
+          ]
+        },
+        {
+          "prompt": "By tonight I ___ (write) all my emails.",
+          "blanks": [
+            [
+              "will have written",
+              "'ll have written"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Which form?",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "At 9 tomorrow I ___ to work. Call me later.",
+          "options": [
+            "'ll be driving",
+            "'ll have driven"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "By next month, the goose ___ thirty eggs.",
+          "options": [
+            "will have laid",
+            "will be laying"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don’t come at one. We ___ lunch then.",
+          "options": [
+            "'ll be having",
+            "'ll have had"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "By the time he gets home, his wife ___ to bed.",
+          "options": [
+            "will have gone",
+            "will be going"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "In ten years I ___ in a big house, I hope.",
+          "options": [
+            "'ll be living",
+            "'ll have lived"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Present after when and if",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "If I ___ the Goose, I’ll get all the gold.",
+          "options": [
+            "open",
+            "will open"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "When he ___ rich, he’ll buy a farm.",
+          "options": [
+            "is",
+            "will be"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ll phone you as soon as I ___ home.",
+          "options": [
+            "get",
+            "'ll get"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We won’t start until everybody ___.",
+          "options": [
+            "arrives",
+            "will arrive"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ll tell her when I ___ her.",
+          "options": [
+            "see",
+            "will see"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If it ___ tomorrow, the market will be empty.",
+          "options": [
+            "rains",
+            "will rain"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Join the sentences",
+      "instructions": "Use the word in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I will finish work. Then I will call you. (when)",
+          "answers": [
+            "I will call you when I finish work.",
+            "I'll call you when I finish work.",
+            "When I finish work, I will call you.",
+            "When I finish work, I'll call you."
+          ]
+        },
+        {
+          "prompt": "He will kill the Goose. He will find nothing. (if)",
+          "answers": [
+            "If he kills the Goose, he will find nothing.",
+            "If he kills the Goose, he'll find nothing."
+          ]
+        },
+        {
+          "prompt": "The bus will come. We will get on. (as soon as)",
+          "answers": [
+            "We will get on as soon as the bus comes.",
+            "We'll get on as soon as the bus comes.",
+            "As soon as the bus comes, we will get on."
+          ]
+        },
+        {
+          "prompt": "It will stop raining. We will wait. (until)",
+          "answers": [
+            "We will wait until it stops raining.",
+            "We'll wait until it stops raining."
+          ]
+        },
+        {
+          "prompt": "You will be hungry. Eat this. (if)",
+          "answers": [
+            "If you are hungry, eat this.",
+            "Eat this if you are hungry."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "If I will see him, I will tell him.",
+          "answers": [
+            "If I see him, I will tell him.",
+            "If I see him, I'll tell him."
+          ]
+        },
+        {
+          "prompt": "This time tomorrow I will lie on the beach.",
+          "answers": [
+            "This time tomorrow I will be lying on the beach.",
+            "This time tomorrow I'll be lying on the beach."
+          ]
+        },
+        {
+          "prompt": "By Friday I will finish have the work.",
+          "answers": [
+            "By Friday I will have finished the work."
+          ]
+        },
+        {
+          "prompt": "When she will arrive, we will eat.",
+          "answers": [
+            "When she arrives, we will eat.",
+            "When she arrives, we'll eat."
+          ]
+        },
+        {
+          "prompt": "By 2030 I will have be a teacher.",
+          "answers": [
+            "By 2030 I will have been a teacher.",
+            "By 2030 I will be a teacher."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The farmer’s dream",
+      "instructions": "Complete the farmer’s thoughts.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"This time next year I ___ (live) in a big house.\"",
+          "blanks": [
+            [
+              "will be living",
+              "'ll be living"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"By then I ___ (save) a lot of money.\"",
+          "blanks": [
+            [
+              "will have saved",
+              "'ll have saved"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"If I ___ (open) the Goose, I’ll get all the gold now.\"",
+          "blanks": [
+            [
+              "open"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"When I ___ (be) rich, everyone will respect me.\"",
+          "blanks": [
+            [
+              "am"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Tomorrow I ___ (not / collect) any more eggs,\" he said sadly.",
+          "blanks": [
+            [
+              "won't be collecting",
+              "will not be collecting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete the sentence about you.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "This time next week I ___ (relax) at home.",
+          "blanks": [
+            [
+              "will be relaxing",
+              "'ll be relaxing"
+            ]
+          ]
+        },
+        {
+          "prompt": "By the end of this course I ___ (learn) 45 fables.",
+          "blanks": [
+            [
+              "will have learned",
+              "'ll have learned",
+              "will have learnt"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’ll buy a car when I ___ (have) enough money.",
+          "blanks": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "prompt": "If I ___ (pass) this level, I’ll start the next one.",
+          "blanks": [
+            [
+              "pass"
+            ]
+          ]
+        },
+        {
+          "prompt": "By 2030 we ___ (finish) university.",
+          "blanks": [
+            [
+              "will have finished",
+              "'ll have finished"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the countryman find in the nest?",
+      "options": [
+        "An egg all yellow and glittering",
+        "A small goose",
+        "A gold coin"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How heavy was the egg?",
+      "options": [
+        "As light as a feather",
+        "Like a normal egg",
+        "As heavy as lead"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was he going to do at first?",
+      "options": [
+        "Sell it",
+        "Throw it away",
+        "Eat it"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did he want to throw it away?",
+      "options": [
+        "He thought a trick had been played on him",
+        "It was broken",
+        "It smelled bad"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What was the egg made of?",
+      "options": [
+        "Silver",
+        "Stone",
+        "Pure gold"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How often did it happen?",
+      "options": [
+        "Only once",
+        "Every morning",
+        "Once a year"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did he become rich?",
+      "options": [
+        "By selling his eggs",
+        "By selling the goose",
+        "By working hard in the fields"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What changed as he grew rich?",
+      "options": [
+        "He grew kind",
+        "He grew lazy",
+        "He grew greedy"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he find inside the Goose?",
+      "options": [
+        "One more egg",
+        "Nothing",
+        "A lot of gold"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Greed oft o’er reaches itself",
+        "Geese are clever",
+        "Gold is heavy"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Goose with the Golden Eggs. Then describe your life five years from now: what will you be doing, and what will you have done?",
+    "mustUse": [
+      "will be + -ing",
+      "will have + past participle",
+      "an if or when clause with the present simple"
+    ],
+    "modelAnswer": "A farmer had a goose that laid a golden egg every morning. He became rich, but he grew greedy. He killed the goose to get all the gold at once, but he found nothing inside. In five years I will be working as a nurse in Kigali. By then I will have finished my studies, and I will have saved some money. If I work hard, I will buy a small house. But I won’t be greedy. When I have enough, I will help my family.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "24–25"
+}

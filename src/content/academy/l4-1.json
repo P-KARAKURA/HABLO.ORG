@@ -1,0 +1,661 @@
+{
+  "id": "l4-1",
+  "course": "m04",
+  "number": 1,
+  "title": "The Fox and the Goat",
+  "summary": "An authentic Aesop fable. Can, could and be able to; could have done; must and can’t for guessing.",
+  "moral": "Never trust the advice of a man in difficulties.",
+  "warmup": [
+    "Have you ever followed bad advice? What happened?",
+    "What could you do when you were a child that you can’t do now?"
+  ],
+  "story": {
+    "title": "The Fox and the Goat",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "By an unlucky chance a Fox fell into a deep well from which he could not get out. A Goat passed by shortly afterwards, and asked the Fox what he was doing down there. “Oh, have you not heard?” said the Fox; “there is going to be a great drought, so I jumped down here in order to be sure to have water by me. Why don’t you come down too?” The Goat thought well of this advice, and jumped down into the well. But the Fox immediately jumped on her back, and by putting his foot on her long horns managed to jump up to the edge of the well. “Good-bye, friend,” said the Fox, “remember next time,"
+    ],
+    "moral": "Never trust the advice of a man in difficulties.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Fox falls into a deep well. He can swim, but he can’t climb out. He tries and tries, but he isn’t able to reach the top.",
+      "A Goat comes by. \"Why are you down there?\" she asks. \"There is going to be a drought,\" says the Fox. \"Down here I can drink all I want. Come down!\" The Goat jumps in. \"He must be right,\" she thinks. \"He can’t be lying.\"",
+      "The Fox jumps on her back, puts his foot on her horns and is able to get out. \"Goodbye!\" he says. The poor Goat thinks, \"I could have asked more questions. I could have stayed at the top.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "unlucky",
+      "type": "adj",
+      "meaning": "having bad luck",
+      "example": "By an unlucky chance"
+    },
+    {
+      "word": "chance",
+      "type": "n",
+      "meaning": "something that happens by luck",
+      "example": "By an unlucky chance"
+    },
+    {
+      "word": "well",
+      "type": "n",
+      "meaning": "a deep hole in the ground for getting water",
+      "example": "fell into a deep well"
+    },
+    {
+      "word": "shortly",
+      "type": "adv",
+      "meaning": "soon; after a short time",
+      "example": "passed by shortly afterwards"
+    },
+    {
+      "word": "drought",
+      "type": "n",
+      "meaning": "a long time with no rain",
+      "example": "there is going to be a great drought"
+    },
+    {
+      "word": "in order to",
+      "type": "phr",
+      "meaning": "so that you can; to",
+      "example": "in order to be sure to have water"
+    },
+    {
+      "word": "advice",
+      "type": "n",
+      "meaning": "an opinion about what someone should do",
+      "example": "thought well of this advice"
+    },
+    {
+      "word": "immediately",
+      "type": "adv",
+      "meaning": "at once, with no delay",
+      "example": "the Fox immediately jumped on her back"
+    },
+    {
+      "word": "manage",
+      "type": "v",
+      "meaning": "to succeed in doing something difficult",
+      "example": "managed to jump up"
+    },
+    {
+      "word": "difficulties",
+      "type": "n",
+      "meaning": "problems; a hard situation",
+      "example": "a man in difficulties"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Can, could, be able to",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "can / can’t",
+              "ability now",
+              "He can swim, but he can’t climb."
+            ],
+            [
+              "could / couldn’t",
+              "general ability in the past",
+              "When I was young I could run fast."
+            ],
+            [
+              "was able to / managed to",
+              "did it in one particular situation",
+              "The Fox was able to get out."
+            ],
+            [
+              "will be able to",
+              "ability in the future",
+              "You will be able to speak well soon."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Could have done = it was possible, but it did not happen: \"The Goat could have stayed at the top.\""
+        }
+      ]
+    },
+    {
+      "title": "Must and can’t for guessing",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "must = I am sure it is true: \"He must be thirsty.\"",
+            "can’t = I am sure it is not true: \"He can’t be lying.\"",
+            "must have / can’t have done = sure about the past: \"The Fox must have planned it.\""
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Can, could or be able to?",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Fox ___ get out of the well alone.",
+          "options": [
+            "couldn't",
+            "can't to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "When I was five, I ___ swim.",
+          "options": [
+            "could",
+            "can"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "After many tries, the Fox ___ jump out.",
+          "options": [
+            "was able to",
+            "could"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If you practise, you ___ speak English well.",
+          "options": [
+            "'ll be able to",
+            "can be able to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m sorry, I ___ come to your party tomorrow.",
+          "options": [
+            "can't",
+            "couldn't have"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ you speak French?",
+          "options": [
+            "Can",
+            "Are you able"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Be able to",
+      "instructions": "Complete with the right form of be able to.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I haven’t ___ (be able) to sleep well this week.",
+          "blanks": [
+            [
+              "been able"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Goat wasn’t ___ (able) to climb out.",
+          "blanks": [
+            [
+              "able"
+            ]
+          ]
+        },
+        {
+          "prompt": "One day you will ___ (be able) to read novels in English.",
+          "blanks": [
+            [
+              "be able"
+            ]
+          ]
+        },
+        {
+          "prompt": "I’d like ___ (be able) to play the piano.",
+          "blanks": [
+            [
+              "to be able"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (be able / past) to find the key in the end.",
+          "blanks": [
+            [
+              "was able"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Could have done",
+      "instructions": "Write what was possible but did not happen.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Goat jumped in. (stay at the top)",
+          "answers": [
+            "She could have stayed at the top.",
+            "The Goat could have stayed at the top."
+          ]
+        },
+        {
+          "prompt": "I took the bus. (walk)",
+          "answers": [
+            "I could have walked."
+          ]
+        },
+        {
+          "prompt": "He didn’t ask for help. (ask me)",
+          "answers": [
+            "He could have asked me."
+          ]
+        },
+        {
+          "prompt": "We went home early. (stay longer)",
+          "answers": [
+            "We could have stayed longer."
+          ]
+        },
+        {
+          "prompt": "She failed the test. (study more)",
+          "answers": [
+            "She could have studied more."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Must or can’t?",
+      "instructions": "Choose must or can’t.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "He has worked all day. He ___ be tired.",
+          "options": [
+            "must",
+            "can't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She has just eaten. She ___ be hungry.",
+          "options": [
+            "can't",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Fox is smiling. He ___ have a plan.",
+          "options": [
+            "must",
+            "can't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "That ___ be true! Foxes don’t tell the truth.",
+          "options": [
+            "can't",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They have a big house and three cars. They ___ be rich.",
+          "options": [
+            "must",
+            "can't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You ___ be serious! That’s a joke, right?",
+          "options": [
+            "can't",
+            "must"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Must have or can’t have?",
+      "instructions": "Complete the sentence about the past.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The ground is wet. It ___ rained in the night.",
+          "blanks": [
+            [
+              "must have"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Goat ___ thought carefully. She jumped in at once!",
+          "blanks": [
+            [
+              "can't have"
+            ]
+          ]
+        },
+        {
+          "prompt": "He passed easily. He ___ studied hard.",
+          "blanks": [
+            [
+              "must have"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ seen me. She didn’t say hello.",
+          "blanks": [
+            [
+              "can't have"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox ___ planned it from the start.",
+          "blanks": [
+            [
+              "must have"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I can to swim.",
+          "answers": [
+            "I can swim."
+          ]
+        },
+        {
+          "prompt": "She musts be tired.",
+          "answers": [
+            "She must be tired."
+          ]
+        },
+        {
+          "prompt": "He could get out of the well yesterday after many tries.",
+          "answers": [
+            "He was able to get out of the well yesterday after many tries.",
+            "He managed to get out of the well yesterday after many tries."
+          ]
+        },
+        {
+          "prompt": "I will can help you tomorrow.",
+          "answers": [
+            "I will be able to help you tomorrow."
+          ]
+        },
+        {
+          "prompt": "You could have tell me!",
+          "answers": [
+            "You could have told me!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "In the well",
+      "instructions": "Complete the story with can, could, must or can’t.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox ___ not get out of the deep well.",
+          "blanks": [
+            [
+              "could"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Down here I ___ drink as much as I want,\" he said.",
+          "blanks": [
+            [
+              "can"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"He ___ be right,\" thought the Goat. \"He looks so happy.\"",
+          "blanks": [
+            [
+              "must"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"He ___ be lying to me. We are friends.\"",
+          "blanks": [
+            [
+              "can't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I ___ have stayed at the top!\" said the poor Goat later.",
+          "blanks": [
+            [
+              "could"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Can you swim? (yes)",
+          "answers": [
+            "Yes, I can swim.",
+            "Yes, I can."
+          ]
+        },
+        {
+          "prompt": "Could you read when you were four? (no)",
+          "answers": [
+            "No, I couldn't read when I was four.",
+            "No, I couldn't."
+          ]
+        },
+        {
+          "prompt": "Will you be able to come tomorrow? (yes)",
+          "answers": [
+            "Yes, I will be able to come tomorrow.",
+            "Yes, I'll be able to come tomorrow.",
+            "Yes, I will."
+          ]
+        },
+        {
+          "prompt": "Your friend is yawning. (must / tired)",
+          "answers": [
+            "She must be tired.",
+            "He must be tired.",
+            "They must be tired."
+          ]
+        },
+        {
+          "prompt": "Your friend says he is 100 years old. (can’t / true)",
+          "answers": [
+            "That can't be true.",
+            "It can't be true."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where did the Fox fall?",
+      "options": [
+        "Into a deep well",
+        "Into a river",
+        "Into a hole in the forest"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who passed by shortly afterwards?",
+      "options": [
+        "A Stork",
+        "A Dog",
+        "A Goat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Goat ask?",
+      "options": [
+        "If the Fox was hungry",
+        "What the Fox was doing down there",
+        "Where the water was"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Fox say was coming?",
+      "options": [
+        "A great drought",
+        "A big storm",
+        "A hunter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did the Fox say he jumped down?",
+      "options": [
+        "To hide from dogs",
+        "To find food",
+        "To be sure to have water by him"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Goat do?",
+      "options": [
+        "She laughed at the Fox",
+        "She jumped down into the well",
+        "She ran for help"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the Fox get out?",
+      "options": [
+        "He jumped on her back and used her horns",
+        "He climbed the walls",
+        "A man pulled him out"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Fox say at the top?",
+      "options": [
+        "\"Thank you, I will help you\"",
+        "\"Wait for me\"",
+        "\"Good-bye, friend\""
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why was the Fox’s advice bad?",
+      "options": [
+        "He was too young",
+        "He was in difficulties and wanted to help himself",
+        "He did not know about water"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Never trust the advice of a man in difficulties",
+        "Goats are good jumpers",
+        "Always drink from wells"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox and the Goat. Then talk about a time you were able to solve a difficult problem, and what you could have done better.",
+    "mustUse": [
+      "could or was able to",
+      "could have + past participle",
+      "must or can’t for a guess"
+    ],
+    "modelAnswer": "A Fox fell into a well and couldn’t get out. He told a Goat there would be a drought and that she should come down. She jumped in, and the Fox used her back to escape. The Goat could have asked more questions. Last year my phone stopped working before an exam. I couldn’t find my notes, but I was able to borrow a friend’s book. I passed, but I could have saved my notes on paper too. My friend must be very kind, because she helped me at once.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "26–28"
+}

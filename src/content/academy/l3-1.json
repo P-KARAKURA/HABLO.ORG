@@ -1,0 +1,673 @@
+{
+  "id": "l3-1",
+  "course": "m03",
+  "number": 1,
+  "title": "The Milkmaid and Her Pail",
+  "summary": "An authentic Aesop fable. Present tenses for the future, and going to for plans and predictions.",
+  "moral": "Do not count your chickens before they are hatched.",
+  "warmup": [
+    "What are you going to do this weekend?",
+    "Have you ever made big plans that did not happen? What went wrong?"
+  ],
+  "story": {
+    "title": "The Milkmaid and Her Pail",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Patty the Milkmaid was going to market carrying her milk in a Pail on her head. As she went along she began calculating what she would do with the money she would get for the milk. “I’ll buy some fowls from Farmer Brown,” said she, “and they will lay eggs each morning, which I will sell to the parson’s wife. With the money that I get from the sale of these eggs I’ll buy myself a new dimity frock and a chip hat; and when I go to market, won’t all the young men come up and speak to me! Polly Shaw will be that jealous; but I don’t care. I shall just look at her and toss my head like this. As she spoke she tossed her head back, the Pail fell off it, and all the milk was spilt. So she had to go home and tell her mother what had occurred.",
+      "“Ah, my child,” said the mother,"
+    ],
+    "moral": "Do not count your chickens before they are hatched.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "Patty is walking to the market with a pail of milk on her head. She is going to sell the milk. Her bus home leaves at five, and she is meeting her friend at the market at noon.",
+      "\"I’m going to buy some chickens with the money,\" she thinks. \"They are going to lay eggs, and I’m going to sell the eggs. Then I’m going to buy a new dress. Everybody is going to look at me!\"",
+      "She tosses her head proudly. Oh no! The pail is going to fall! It falls, and the milk spills on the road. Her mother says, \"Don’t count your chickens before they are hatched.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "milkmaid",
+      "type": "n",
+      "meaning": "a woman who milks cows and sells milk",
+      "example": "Patty the Milkmaid"
+    },
+    {
+      "word": "pail",
+      "type": "n",
+      "meaning": "a bucket",
+      "example": "her milk in a Pail on her head"
+    },
+    {
+      "word": "calculate",
+      "type": "v",
+      "meaning": "to work out numbers or results in your head",
+      "example": "she began calculating what she would do"
+    },
+    {
+      "word": "fowl",
+      "type": "n",
+      "meaning": "a chicken or other farm bird",
+      "example": "some fowls from Farmer Brown"
+    },
+    {
+      "word": "lay",
+      "type": "v",
+      "meaning": "(of a bird) to produce an egg",
+      "example": "they will lay eggs each morning"
+    },
+    {
+      "word": "sale",
+      "type": "n",
+      "meaning": "the act of selling something",
+      "example": "the sale of these eggs"
+    },
+    {
+      "word": "jealous",
+      "type": "adj",
+      "meaning": "unhappy because someone has what you want",
+      "example": "Polly Shaw will be that jealous"
+    },
+    {
+      "word": "toss",
+      "type": "v",
+      "meaning": "to move or throw quickly upwards",
+      "example": "toss my head like this"
+    },
+    {
+      "word": "spill",
+      "type": "v",
+      "meaning": "(of a liquid) to fall out of its container",
+      "example": "all the milk was spilt"
+    },
+    {
+      "word": "hatch",
+      "type": "v",
+      "meaning": "(of a chick) to come out of an egg",
+      "example": "before they are hatched"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Three ways to talk about the future",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "present continuous",
+              "fixed plans and arrangements",
+              "I’m meeting my friend at noon."
+            ],
+            [
+              "present simple",
+              "timetables and schedules",
+              "The bus leaves at five."
+            ],
+            [
+              "going to",
+              "intentions; predictions from what we see now",
+              "I’m going to buy chickens. Look, the pail is going to fall!"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "After when, if, before, after, until, use the present simple for the future: When I sell the milk, I’ll buy chickens."
+        }
+      ]
+    },
+    {
+      "title": "Was going to",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use was / were going to for a plan in the past that did not happen: \"I was going to buy a dress, but the milk spilled.\""
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Going to",
+      "instructions": "Write the verb with going to.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Patty ___ (sell) her milk at the market.",
+          "blanks": [
+            [
+              "is going to sell",
+              "'s going to sell"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (buy) some chickens.",
+          "blanks": [
+            [
+              "am going to buy",
+              "'m going to buy"
+            ]
+          ]
+        },
+        {
+          "prompt": "The chickens ___ (lay) a lot of eggs.",
+          "blanks": [
+            [
+              "are going to lay",
+              "'re going to lay"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (not / watch) TV tonight.",
+          "blanks": [
+            [
+              "aren't going to watch",
+              "are not going to watch",
+              "'re not going to watch"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ you ___ (study) tonight?",
+          "blanks": [
+            [
+              "are"
+            ],
+            [
+              "going to study"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (visit) her grandmother on Sunday.",
+          "blanks": [
+            [
+              "is going to visit",
+              "'s going to visit"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Plan or timetable?",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The market ___ at seven tomorrow morning.",
+          "options": [
+            "opens",
+            "is opening"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ Polly at the market at twelve. We arranged it yesterday.",
+          "options": [
+            "am meeting",
+            "meet"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The bus to Kigali ___ at 5.30.",
+          "options": [
+            "leaves",
+            "is leaving"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What ___ you ___ this evening?",
+          "options": [
+            "are / doing",
+            "do / do"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The film ___ at eight, so don’t be late.",
+          "options": [
+            "starts",
+            "is starting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We ___ a party on Saturday. Can you come?",
+          "options": [
+            "are having",
+            "have"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Predictions",
+      "instructions": "Use going to. What is going to happen?",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Look at those black clouds. (rain)",
+          "answers": [
+            "It is going to rain.",
+            "It's going to rain."
+          ]
+        },
+        {
+          "prompt": "The pail is moving on her head. (fall)",
+          "answers": [
+            "The pail is going to fall.",
+            "The pail's going to fall."
+          ]
+        },
+        {
+          "prompt": "He is running too fast. (fall over)",
+          "answers": [
+            "He is going to fall over.",
+            "He's going to fall over."
+          ]
+        },
+        {
+          "prompt": "She is studying very hard. (pass the exam)",
+          "answers": [
+            "She is going to pass the exam.",
+            "She's going to pass the exam."
+          ]
+        },
+        {
+          "prompt": "The car has no petrol. (stop)",
+          "answers": [
+            "The car is going to stop.",
+            "The car's going to stop."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "When, if, before, after",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "When I ___ the milk, I’ll buy some chickens.",
+          "options": [
+            "sell",
+            "will sell"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’ll call you as soon as I ___ home.",
+          "options": [
+            "get",
+            "will get"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don’t count your chickens before they ___.",
+          "options": [
+            "hatch",
+            "will hatch"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If it ___ tomorrow, we’ll stay at home.",
+          "options": [
+            "rains",
+            "will rain"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Wait here until I ___ back.",
+          "options": [
+            "come",
+            "will come"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Was going to",
+      "instructions": "Complete with was / were going to.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Patty ___ (buy) a new dress, but the milk spilled.",
+          "blanks": [
+            [
+              "was going to buy"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (walk) to school, but it rained.",
+          "blanks": [
+            [
+              "were going to walk"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (call) you, but I forgot.",
+          "blanks": [
+            [
+              "was going to call"
+            ]
+          ]
+        },
+        {
+          "prompt": "They ___ (sell) the eggs, but the hens died.",
+          "blanks": [
+            [
+              "were going to sell"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (study) last night, but he fell asleep.",
+          "blanks": [
+            [
+              "was going to study"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I going to buy chickens.",
+          "answers": [
+            "I'm going to buy chickens.",
+            "I am going to buy chickens."
+          ]
+        },
+        {
+          "prompt": "When I will sell the milk, I will buy a dress.",
+          "answers": [
+            "When I sell the milk, I will buy a dress.",
+            "When I sell the milk, I'll buy a dress."
+          ]
+        },
+        {
+          "prompt": "She is go to visit her mother.",
+          "answers": [
+            "She is going to visit her mother."
+          ]
+        },
+        {
+          "prompt": "The train is leaving at 6.15 every day.",
+          "answers": [
+            "The train leaves at 6.15 every day."
+          ]
+        },
+        {
+          "prompt": "Are you going see the doctor?",
+          "answers": [
+            "Are you going to see the doctor?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Patty’s dream",
+      "instructions": "Complete Patty’s plans with going to or the present simple.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"When I ___ (get) to the market, I’m going to sell the milk.\"",
+          "blanks": [
+            [
+              "get"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I ___ (buy) fowls with the money.\"",
+          "blanks": [
+            [
+              "'m going to buy",
+              "am going to buy"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"After the hens ___ (lay) eggs, I’ll sell them.\"",
+          "blanks": [
+            [
+              "lay"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Everyone ___ (look) at my new dress!\"",
+          "blanks": [
+            [
+              "is going to look",
+              "'s going to look"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Polly ___ (be) so jealous!\"",
+          "blanks": [
+            [
+              "is going to be",
+              "'s going to be"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What are you doing tomorrow evening? (meet friends)",
+          "answers": [
+            "I'm meeting friends tomorrow evening.",
+            "I am meeting friends tomorrow evening.",
+            "I'm meeting my friends tomorrow evening."
+          ]
+        },
+        {
+          "prompt": "What are you going to do after the lesson? (have lunch)",
+          "answers": [
+            "I'm going to have lunch after the lesson.",
+            "I am going to have lunch after the lesson.",
+            "I'm going to have lunch."
+          ]
+        },
+        {
+          "prompt": "When does your class start? (8 o’clock)",
+          "answers": [
+            "My class starts at 8 o’clock.",
+            "My class starts at 8 o'clock.",
+            "It starts at 8 o’clock.",
+            "It starts at 8 o'clock."
+          ]
+        },
+        {
+          "prompt": "Is it going to rain? (yes, look at the sky)",
+          "answers": [
+            "Yes, it is going to rain. Look at the sky.",
+            "Yes, it's going to rain. Look at the sky."
+          ]
+        },
+        {
+          "prompt": "Are you going to buy a phone? (no)",
+          "answers": [
+            "No, I'm not going to buy a phone.",
+            "No, I am not going to buy a phone.",
+            "No, I'm not."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where was Patty going?",
+      "options": [
+        "To market",
+        "To school",
+        "To the river"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did she carry the milk?",
+      "options": [
+        "In her hands",
+        "On a donkey",
+        "In a pail on her head"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did she want to buy first?",
+      "options": [
+        "A new pail",
+        "Some fowls",
+        "A cow"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who was going to buy the eggs?",
+      "options": [
+        "The parson’s wife",
+        "Farmer Brown",
+        "Polly Shaw"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did she want to buy with the egg money?",
+      "options": [
+        "A house",
+        "More milk",
+        "A dimity frock and a chip hat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who did she think would be jealous?",
+      "options": [
+        "The parson",
+        "Polly Shaw",
+        "Her mother"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did she do with her head?",
+      "options": [
+        "She tossed it",
+        "She shook it slowly",
+        "She covered it"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happened to the milk?",
+      "options": [
+        "She sold it",
+        "She drank it",
+        "It was all spilt"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who did she tell what had happened?",
+      "options": [
+        "Polly Shaw",
+        "Her mother",
+        "Farmer Brown"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Do not count your chickens before they are hatched",
+        "Always carry milk in your hands",
+        "Never go to market"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Milkmaid. Then talk about your plans for next month. What are you going to do, and what arrangements have you already made?",
+    "mustUse": [
+      "going to for plans",
+      "the present continuous for an arrangement",
+      "a time clause with when or after"
+    ],
+    "modelAnswer": "Patty was carrying milk to market on her head. She was planning to buy chickens, sell eggs and buy a new dress. She tossed her head proudly, and all the milk fell. Next month I am going to start a computer course. I’m meeting the teacher on Monday to register. When I finish the course, I’m going to look for a better job. But I am not going to count my chickens before they are hatched. First I need to pass!",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "19–20"
+}

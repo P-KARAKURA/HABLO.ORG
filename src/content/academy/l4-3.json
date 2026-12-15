@@ -1,0 +1,637 @@
+{
+  "id": "l4-3",
+  "course": "m04",
+  "number": 3,
+  "title": "The Man, the Boy, and the Donkey",
+  "summary": "An authentic Aesop fable. Should and shouldn’t; had better; it’s time ...",
+  "moral": "Please all, and you will please none.",
+  "warmup": [
+    "Do you listen to everyone’s advice? Is that a good idea?",
+    "What should a person do when people disagree about what is right?"
+  ],
+  "story": {
+    "title": "The Man, the Boy, and the Donkey",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Man and his son were once going with their Donkey to market. As they were walking along by its side a countryman passed them and said: “You fools, what is a Donkey for but to ride upon?”",
+      "So the Man put the Boy on the Donkey and they went on their way. But soon they passed a group of men, one of whom said: “See that lazy youngster, he lets his father walk while he rides.”",
+      "So the Man ordered his Boy to get off, and got on himself. But they hadn’t gone far when they passed two women, one of whom said to the other: “Shame on that lazy lout to let his poor little son trudge along.”",
+      "Well, the Man didn’t know what to do, but at last he took his Boy up before him on the Donkey. By this time they had come to the town, and the passers-by began to jeer and point at them. The Man stopped and asked what they were scoffing at. The men said: “Aren’t you ashamed of yourself for overloading that poor donkey of yours and your hulking son?”",
+      "The Man and Boy got off and tried to think what to do. They thought and they thought, till at last they cut down a pole, tied the donkey’s feet to it, and raised the pole and the donkey to their shoulders. They went along amid the laughter of all who met them till they came to Market Bridge, when the Donkey, getting one of his feet loose, kicked out and caused the Boy to drop his end of the pole. In the struggle the Donkey fell over the bridge, and his fore-feet being tied together he was drowned.",
+      "“That will teach you,” said an old man who had followed them:"
+    ],
+    "moral": "Please all, and you will please none.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A man and his son are walking to market with their donkey. A man says, \"You should ride the donkey!\" So the boy rides. Then some people say, \"The boy shouldn’t ride while his old father walks!\"",
+      "So the father rides. Then two women say, \"He should let his poor son ride!\" So they both ride. Then people shout, \"You had better get off. That donkey is too small for two!\"",
+      "So they carry the donkey on a pole. At the bridge the donkey kicks, falls in the river and drowns. An old man says, \"It’s time you learned this: if you try to please everybody, you please nobody.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "fool",
+      "type": "n",
+      "meaning": "a silly person",
+      "example": "You fools"
+    },
+    {
+      "word": "youngster",
+      "type": "n",
+      "meaning": "a young person",
+      "example": "See that lazy youngster"
+    },
+    {
+      "word": "lazy",
+      "type": "adj",
+      "meaning": "not wanting to work or move",
+      "example": "that lazy youngster"
+    },
+    {
+      "word": "shame",
+      "type": "n",
+      "meaning": "a bad feeling about doing something wrong",
+      "example": "Shame on that lazy lout"
+    },
+    {
+      "word": "trudge",
+      "type": "v",
+      "meaning": "to walk slowly with heavy steps",
+      "example": "to let his poor little son trudge along"
+    },
+    {
+      "word": "jeer",
+      "type": "v",
+      "meaning": "to laugh at someone in an unkind way",
+      "example": "began to jeer and point at them"
+    },
+    {
+      "word": "scoff",
+      "type": "v",
+      "meaning": "to laugh at something you think is stupid",
+      "example": "what they were scoffing at"
+    },
+    {
+      "word": "ashamed",
+      "type": "adj",
+      "meaning": "feeling bad about something you did",
+      "example": "Aren’t you ashamed of yourself"
+    },
+    {
+      "word": "pole",
+      "type": "n",
+      "meaning": "a long, thin piece of wood",
+      "example": "they cut down a pole"
+    },
+    {
+      "word": "please",
+      "type": "v",
+      "meaning": "to make someone happy",
+      "example": "Please all, and you will please none"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Should and shouldn’t",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Advice or opinion: \"You should ride the donkey.\" \"He shouldn’t let his father walk.\"",
+            "Questions: \"What should we do?\" \"Should I ask him?\"",
+            "Past (a mistake): \"They should have listened to themselves.\" \"He shouldn’t have tied its feet.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Had better and it’s time",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "had better (’d better) + verb",
+              "strong advice now; or there will be a problem",
+              "You’d better get off or the donkey will fall."
+            ],
+            [
+              "had better not",
+              "strong negative advice",
+              "You’d better not be late."
+            ],
+            [
+              "it’s time + past simple",
+              "it should happen now (it is late)",
+              "It’s time we went home."
+            ],
+            [
+              "it’s time to + verb",
+              "it is the right time",
+              "It’s time to go."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Give advice",
+      "instructions": "Use should or shouldn’t.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I’m tired. (go to bed early)",
+          "answers": [
+            "You should go to bed early."
+          ]
+        },
+        {
+          "prompt": "He eats too much sugar. (eat so much sugar)",
+          "answers": [
+            "He shouldn't eat so much sugar."
+          ]
+        },
+        {
+          "prompt": "My English is weak. (practise every day)",
+          "answers": [
+            "You should practise every day."
+          ]
+        },
+        {
+          "prompt": "She is always late. (leave home earlier)",
+          "answers": [
+            "She should leave home earlier."
+          ]
+        },
+        {
+          "prompt": "They watch TV all night. (watch so much TV)",
+          "answers": [
+            "They shouldn't watch so much TV."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Should or shouldn’t?",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The boy ___ let his old father walk.",
+          "options": [
+            "shouldn't",
+            "should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You ___ ride the donkey. That’s what it is for!",
+          "options": [
+            "should",
+            "shouldn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We ___ carry the donkey. It’s a silly idea.",
+          "options": [
+            "shouldn't",
+            "should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Students ___ ask questions when they don’t understand.",
+          "options": [
+            "should",
+            "shouldn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You ___ believe everything you hear.",
+          "options": [
+            "shouldn't",
+            "should"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Should have",
+      "instructions": "Say what was the right thing to do.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "They listened to everyone. (listen to themselves)",
+          "answers": [
+            "They should have listened to themselves."
+          ]
+        },
+        {
+          "prompt": "I didn’t study. (study)",
+          "answers": [
+            "I should have studied."
+          ]
+        },
+        {
+          "prompt": "He tied the donkey’s feet. (not / tie)",
+          "answers": [
+            "He shouldn't have tied the donkey's feet.",
+            "He shouldn't have tied its feet."
+          ]
+        },
+        {
+          "prompt": "She missed the bus. (leave earlier)",
+          "answers": [
+            "She should have left earlier."
+          ]
+        },
+        {
+          "prompt": "We ate too much. (not / eat so much)",
+          "answers": [
+            "We shouldn't have eaten so much."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Had better",
+      "instructions": "Complete with ’d better or ’d better not.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "It’s going to rain. You ___ take an umbrella.",
+          "blanks": [
+            [
+              "'d better",
+              "had better"
+            ]
+          ]
+        },
+        {
+          "prompt": "The donkey is tired. We ___ ride it now.",
+          "blanks": [
+            [
+              "'d better not",
+              "had better not"
+            ]
+          ]
+        },
+        {
+          "prompt": "The exam is tomorrow. I ___ start studying.",
+          "blanks": [
+            [
+              "'d better",
+              "had better"
+            ]
+          ]
+        },
+        {
+          "prompt": "The bridge is old. You ___ cross it with a heavy load.",
+          "blanks": [
+            [
+              "'d better not",
+              "had better not"
+            ]
+          ]
+        },
+        {
+          "prompt": "It’s late. We ___ go home.",
+          "blanks": [
+            [
+              "'d better",
+              "had better"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "It’s time",
+      "instructions": "Write a sentence with It’s time + past simple.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "We should go home now. It’s very late.",
+          "answers": [
+            "It's time we went home."
+          ]
+        },
+        {
+          "prompt": "You should get a job. You are 30!",
+          "answers": [
+            "It's time you got a job."
+          ]
+        },
+        {
+          "prompt": "The children should go to bed.",
+          "answers": [
+            "It's time the children went to bed."
+          ]
+        },
+        {
+          "prompt": "He should stop listening to everyone.",
+          "answers": [
+            "It's time he stopped listening to everyone."
+          ]
+        },
+        {
+          "prompt": "I should buy a new phone.",
+          "answers": [
+            "It's time I bought a new phone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "You should to listen.",
+          "answers": [
+            "You should listen."
+          ]
+        },
+        {
+          "prompt": "You had better to go.",
+          "answers": [
+            "You'd better go.",
+            "You had better go."
+          ]
+        },
+        {
+          "prompt": "It’s time we go home.",
+          "answers": [
+            "It's time we went home.",
+            "It's time to go home."
+          ]
+        },
+        {
+          "prompt": "He should has asked.",
+          "answers": [
+            "He should have asked."
+          ]
+        },
+        {
+          "prompt": "You better not be late.",
+          "answers": [
+            "You'd better not be late.",
+            "You had better not be late."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Advice on the road",
+      "instructions": "Complete what the people said.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"You fools! You ___ ride the donkey!\"",
+          "blanks": [
+            [
+              "should"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"That lazy boy ___ let his father walk.\"",
+          "blanks": [
+            [
+              "shouldn't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Poor donkey! You ___ get off before it falls,\" said the men.",
+          "blanks": [
+            [
+              "'d better",
+              "had better"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"We ___ have listened to so many people,\" said the father.",
+          "blanks": [
+            [
+              "shouldn't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"It’s time you ___ (learn) to think for yourself,\" said the old man.",
+          "blanks": [
+            [
+              "learned"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Your advice",
+      "instructions": "Choose the best answer.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"I have a headache.\" \"You ___ take a break.\"",
+          "options": [
+            "should",
+            "had better not"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I lost my bag on the bus.\" \"You ___ call the bus company.\"",
+          "options": [
+            "'d better",
+            "shouldn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I spent all my money.\" \"You ___ have bought so many clothes.\"",
+          "options": [
+            "shouldn't",
+            "should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"It’s 11 pm and I’m still at work.\" \"It’s time you ___ home.\"",
+          "options": [
+            "went",
+            "go"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ I tell my parents?\" \"Yes, I think you should.\"",
+          "options": [
+            "Should",
+            "Had"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where were the Man and his son going?",
+      "options": [
+        "To market",
+        "To the river",
+        "To a wedding"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the first countryman say?",
+      "options": [
+        "The boy is lazy",
+        "The donkey is too small",
+        "A donkey is for riding"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the group of men say when the boy rode?",
+      "options": [
+        "He should run",
+        "He lets his father walk while he rides",
+        "He rides very well"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the two women say when the father rode?",
+      "options": [
+        "Shame on him for letting his little son trudge along",
+        "He is a good father",
+        "The donkey is happy"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did they do next?",
+      "options": [
+        "Both walked home",
+        "They sold the donkey",
+        "Both rode the donkey"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the people in town say then?",
+      "options": [
+        "They were late",
+        "They were overloading the poor donkey",
+        "They were very clever"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did they do with the pole?",
+      "options": [
+        "They tied the donkey’s feet to it and carried it",
+        "They used it to walk",
+        "They built a fence"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the donkey fall?",
+      "options": [
+        "Into a well",
+        "Down a mountain",
+        "Over Market Bridge"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened to the donkey?",
+      "options": [
+        "It was sold",
+        "It drowned",
+        "It ran away"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Please all, and you will please none",
+        "Always ride your donkey",
+        "Never go to market"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Man, the Boy and the Donkey. Then give advice to a friend who always tries to please everybody.",
+    "mustUse": [
+      "should and shouldn’t",
+      "had better",
+      "should have or It’s time"
+    ],
+    "modelAnswer": "A man and his son went to market with a donkey. Every time they met people, they changed what they did: the boy rode, then the father, then both, and at last they carried the donkey. It fell off a bridge and drowned. My friend, you should listen to advice, but you shouldn’t try to please everyone. You’d better decide what you think is right first. Last week you should have said no to the extra work. It’s time you thought about yourself too.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "33–35"
+}

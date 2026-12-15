@@ -1,0 +1,648 @@
+{
+  "id": "l4-2",
+  "course": "m04",
+  "number": 2,
+  "title": "Belling the Cat",
+  "summary": "An authentic Aesop fable. May and might for possibility; have to, must, mustn’t and needn’t.",
+  "moral": "It is easy to propose impossible remedies.",
+  "warmup": [
+    "Is it easy to give advice that is hard to follow? Give an example.",
+    "What rules do you have to follow at school or work?"
+  ],
+  "story": {
+    "title": "Belling the Cat",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Long ago, the mice had a general council to consider what measures they could take to outwit their common enemy, the Cat. Some said this, and some said that; but at last a young mouse got up and said he had a proposal to make, which he thought would meet the case. “You will all agree,” said he, “that our chief danger consists in the sly and treacherous manner in which the enemy approaches us. Now, if we could receive some signal of her approach, we could easily escape from her. I venture, therefore, to propose that a small bell be procured, and attached by a ribbon round the neck of the Cat. By this means we should always know when she was about, and could easily retire while she was in the neighbourhood.”",
+      "This proposal met with general applause, until an old mouse got up and said: “That is all very well, but who is to bell the Cat?” The mice looked at one another and nobody spoke. Then the old mouse said:"
+    ],
+    "moral": "It is easy to propose impossible remedies.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The mice have a meeting. \"The Cat might catch us at any time,\" says one. \"She may be hiding behind the door right now. We must do something!\"",
+      "A young mouse stands up. \"We have to know when she is coming. Let’s put a bell around her neck. Then we needn’t be afraid. We will hear her, and we mustn’t forget to run.\"",
+      "Everyone claps. Then an old mouse asks, \"Good idea. But who has to put the bell on the Cat?\" Nobody speaks. It is easy to give advice that is impossible to follow."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "council",
+      "type": "n",
+      "meaning": "a group of people who meet to decide things",
+      "example": "the mice had a general council"
+    },
+    {
+      "word": "measure",
+      "type": "n",
+      "meaning": "an action taken to solve a problem",
+      "example": "what measures they could take"
+    },
+    {
+      "word": "outwit",
+      "type": "v",
+      "meaning": "to defeat someone by being cleverer",
+      "example": "to outwit their common enemy"
+    },
+    {
+      "word": "proposal",
+      "type": "n",
+      "meaning": "a plan or idea that you suggest",
+      "example": "he had a proposal to make"
+    },
+    {
+      "word": "sly",
+      "type": "adj",
+      "meaning": "clever at tricking others secretly",
+      "example": "the sly and treacherous manner"
+    },
+    {
+      "word": "approach",
+      "type": "v",
+      "meaning": "to come near",
+      "example": "the enemy approaches us"
+    },
+    {
+      "word": "signal",
+      "type": "n",
+      "meaning": "a sound or sign that gives a message",
+      "example": "some signal of her approach"
+    },
+    {
+      "word": "escape",
+      "type": "v",
+      "meaning": "to get away from danger",
+      "example": "we could easily escape from her"
+    },
+    {
+      "word": "applause",
+      "type": "n",
+      "meaning": "clapping to show you like something",
+      "example": "met with general applause"
+    },
+    {
+      "word": "remedy",
+      "type": "n",
+      "meaning": "a way to solve a problem",
+      "example": "impossible remedies"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "May and might",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use may or might (not) when something is possible, but you are not sure. Might is a little less sure."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"The Cat might be behind the door.\"",
+            "\"I may go to the market later.\" \"It might not rain.\"",
+            "Past: \"The Cat may have / might have heard us.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Have to, must, mustn’t, needn’t",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Form",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "must / have to",
+              "it is necessary",
+              "We must act. We have to know when she comes."
+            ],
+            [
+              "mustn’t",
+              "don’t do it, it is not allowed",
+              "You mustn’t make a noise."
+            ],
+            [
+              "don’t have to / needn’t",
+              "it is not necessary",
+              "You don’t have to come. You needn’t worry."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Must has no past form: use had to. \"Yesterday we had to run.\""
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "May or might",
+      "instructions": "Rewrite with the word in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Perhaps the Cat is in the kitchen. (might)",
+          "answers": [
+            "The Cat might be in the kitchen."
+          ]
+        },
+        {
+          "prompt": "Perhaps I will go out tonight. (may)",
+          "answers": [
+            "I may go out tonight."
+          ]
+        },
+        {
+          "prompt": "Perhaps it won’t rain. (might not)",
+          "answers": [
+            "It might not rain."
+          ]
+        },
+        {
+          "prompt": "Perhaps she is asleep. (may)",
+          "answers": [
+            "She may be asleep."
+          ]
+        },
+        {
+          "prompt": "Perhaps they forgot. (might have)",
+          "answers": [
+            "They might have forgotten."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Must or have to?",
+      "instructions": "Complete with must or the correct form of have to.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Yesterday the mice ___ run very fast.",
+          "blanks": [
+            [
+              "had to"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I ___ remember to buy bread,\" I said to myself.",
+          "blanks": [
+            [
+              "must"
+            ]
+          ]
+        },
+        {
+          "prompt": "Does she ___ wear a uniform at work?",
+          "blanks": [
+            [
+              "have to"
+            ]
+          ]
+        },
+        {
+          "prompt": "My brother ___ get up at five every day.",
+          "blanks": [
+            [
+              "has to"
+            ]
+          ]
+        },
+        {
+          "prompt": "We will ___ leave early tomorrow.",
+          "blanks": [
+            [
+              "have to"
+            ]
+          ]
+        },
+        {
+          "prompt": "Last week I ___ work on Saturday.",
+          "blanks": [
+            [
+              "had to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Mustn’t or don’t have to?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "You ___ tell anyone. It’s a secret!",
+          "options": [
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Tomorrow is a holiday. We ___ go to school.",
+          "options": [
+            "don't have to",
+            "mustn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The mice ___ make a noise. The Cat will hear.",
+          "options": [
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You ___ pay. It’s free.",
+          "options": [
+            "don't have to",
+            "mustn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You ___ drive without a licence. It’s against the law.",
+          "options": [
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ cook tonight. We are eating out.",
+          "options": [
+            "doesn't have to",
+            "mustn't"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Needn’t",
+      "instructions": "Rewrite with needn’t.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "It is not necessary to bring food.",
+          "answers": [
+            "You needn't bring food."
+          ]
+        },
+        {
+          "prompt": "It is not necessary for us to hurry.",
+          "answers": [
+            "We needn't hurry."
+          ]
+        },
+        {
+          "prompt": "It is not necessary for you to worry.",
+          "answers": [
+            "You needn't worry."
+          ]
+        },
+        {
+          "prompt": "It is not necessary for him to come.",
+          "answers": [
+            "He needn't come."
+          ]
+        },
+        {
+          "prompt": "It is not necessary to buy a ticket.",
+          "answers": [
+            "You needn't buy a ticket."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Possible or necessary?",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Take an umbrella. It ___ rain later.",
+          "options": [
+            "might",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Your eyes are red. You ___ see a doctor.",
+          "options": [
+            "must",
+            "might"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I’m not sure where he is. He ___ be at home.",
+          "options": [
+            "may",
+            "has to"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Students ___ hand in their work by Friday. It’s the rule.",
+          "options": [
+            "have to",
+            "might"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I don’t know. I ___ go to the party, I ___ not.",
+          "options": [
+            "may / may",
+            "must / must"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "We must to find a plan.",
+          "answers": [
+            "We must find a plan."
+          ]
+        },
+        {
+          "prompt": "She have to work tomorrow.",
+          "answers": [
+            "She has to work tomorrow."
+          ]
+        },
+        {
+          "prompt": "Yesterday I must stay at home.",
+          "answers": [
+            "Yesterday I had to stay at home."
+          ]
+        },
+        {
+          "prompt": "He mights come later.",
+          "answers": [
+            "He might come later."
+          ]
+        },
+        {
+          "prompt": "You don’t must smoke here.",
+          "answers": [
+            "You mustn't smoke here.",
+            "You must not smoke here."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The mice’s meeting",
+      "instructions": "Complete with might, must, mustn’t or have to.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"The Cat ___ be listening right now. We are not sure.\"",
+          "blanks": [
+            [
+              "might"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"We ___ find a way to know where she is. It’s very important.\"",
+          "blanks": [
+            [
+              "must",
+              "have to"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"We ___ make a sound when she is near.\"",
+          "blanks": [
+            [
+              "mustn't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Somebody will ___ put the bell on her neck.\"",
+          "blanks": [
+            [
+              "have to"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Who ___ do it?\" asked the old mouse.",
+          "blanks": [
+            [
+              "has to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Rules at school",
+      "instructions": "Write a rule with must, mustn’t or don’t have to.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Phones in the exam: not allowed.",
+          "answers": [
+            "You mustn't use phones in the exam.",
+            "You mustn't use your phone in the exam."
+          ]
+        },
+        {
+          "prompt": "Homework every day: necessary.",
+          "answers": [
+            "You must do homework every day.",
+            "You have to do homework every day."
+          ]
+        },
+        {
+          "prompt": "A uniform on Friday: not necessary.",
+          "answers": [
+            "You don't have to wear a uniform on Friday."
+          ]
+        },
+        {
+          "prompt": "Late to class: not allowed.",
+          "answers": [
+            "You mustn't be late to class.",
+            "You mustn't be late for class."
+          ]
+        },
+        {
+          "prompt": "Bring a pen: necessary.",
+          "answers": [
+            "You must bring a pen.",
+            "You have to bring a pen."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Why did the mice have a council?",
+      "options": [
+        "To find a way to outwit the Cat",
+        "To share food",
+        "To choose a king"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who was their common enemy?",
+      "options": [
+        "The Dog",
+        "The farmer",
+        "The Cat"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who made the proposal?",
+      "options": [
+        "The Cat",
+        "A young mouse",
+        "An old mouse"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What was their chief danger, he said?",
+      "options": [
+        "The sly way the Cat approached them",
+        "The cold winter",
+        "The lack of food"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he propose?",
+      "options": [
+        "To fight the Cat",
+        "To leave the house",
+        "To tie a bell round the Cat’s neck"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why would the bell help?",
+      "options": [
+        "It would wake the farmer",
+        "They would always know when she was about",
+        "It would scare the Cat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the mice react to the plan?",
+      "options": [
+        "With general applause",
+        "They were angry",
+        "They laughed at him"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the old mouse ask?",
+      "options": [
+        "\"Where is the bell?\"",
+        "\"When will we eat?\"",
+        "\"Who is to bell the Cat?\""
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened after his question?",
+      "options": [
+        "The Cat came in",
+        "Nobody spoke",
+        "Everyone volunteered"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "It is easy to propose impossible remedies",
+        "Cats love bells",
+        "Young mice are wise"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of Belling the Cat. Then talk about a problem in your town or school. What must people do, and what might happen if nobody acts?",
+    "mustUse": [
+      "must or have to",
+      "mustn’t or don’t have to",
+      "may or might"
+    ],
+    "modelAnswer": "The mice wanted to stop the Cat catching them. A young mouse said they must put a bell on her neck. Everyone liked the idea, but an old mouse asked who would do it, and nobody answered. In my area there is a lot of rubbish near the market. People must stop throwing plastic on the ground, and the market has to have more bins. We don’t have to wait for the government. If nobody acts, people might get sick, and the river may become dirty.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "29–32"
+}

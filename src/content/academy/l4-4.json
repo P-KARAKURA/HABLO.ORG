@@ -1,0 +1,657 @@
+{
+  "id": "l4-4",
+  "course": "m04",
+  "number": 4,
+  "title": "The Fox and the Stork",
+  "summary": "An authentic Aesop fable. Would; requests, offers, permission and invitations (Can you ...? Would you like ...? May I ...?).",
+  "moral": "One bad turn deserves another.",
+  "warmup": [
+    "How do you invite a friend to dinner in English?",
+    "Has a friend ever played a joke on you? How did you answer?"
+  ],
+  "story": {
+    "title": "The Fox and the Stork",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "At one time the Fox and the Stork were on visiting terms and seemed very good friends. So the Fox invited the Stork to dinner, and for a joke put nothing before her but some soup in a very shallow dish. This the Fox could easily lap up, but the Stork could only wet the end of her long bill in it, and left the meal as hungry as when she began. “I am sorry,” said the Fox, “the soup is not to your liking.”",
+      "“Pray do not apologise,” said the Stork. “I hope you will return this visit, and come and dine with me soon.” So a day was appointed when the Fox should visit the Stork; but when they were seated at table all that was for their dinner was contained in a very long-necked jar with a narrow mouth, in which the Fox could not insert his snout, so all he could manage to do was to lick the outside of the jar.",
+      "“I will not apologise for the dinner,” said the Stork:"
+    ],
+    "moral": "One bad turn deserves another.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "\"Would you like to come to dinner?\" the Fox asks the Stork. \"Yes, I’d love to,\" she says. But the Fox serves soup in a flat dish. The Stork can’t drink it with her long beak.",
+      "\"Would you like some more?\" the Fox laughs. \"No, thank you,\" says the Stork politely. \"Could you come to my house next week? I’d like to cook for you.\"",
+      "At the Stork’s house the food is in a tall jar with a narrow neck. The Fox can’t reach it. \"Can I have a plate, please?\" he asks. \"I’m afraid not,\" says the Stork. One bad turn deserves another."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "on visiting terms",
+      "type": "phr",
+      "meaning": "friendly enough to visit each other",
+      "example": "were on visiting terms"
+    },
+    {
+      "word": "invite",
+      "type": "v",
+      "meaning": "to ask someone to come to an event",
+      "example": "the Fox invited the Stork to dinner"
+    },
+    {
+      "word": "joke",
+      "type": "n",
+      "meaning": "something said or done to make people laugh",
+      "example": "for a joke put nothing before her"
+    },
+    {
+      "word": "shallow",
+      "type": "adj",
+      "meaning": "not deep",
+      "example": "a very shallow dish"
+    },
+    {
+      "word": "lap up",
+      "type": "phr v",
+      "meaning": "to drink with the tongue, like a cat or dog",
+      "example": "This the Fox could easily lap up"
+    },
+    {
+      "word": "bill",
+      "type": "n",
+      "meaning": "the beak of a bird",
+      "example": "the end of her long bill"
+    },
+    {
+      "word": "apologise",
+      "type": "v",
+      "meaning": "to say sorry",
+      "example": "Pray do not apologise"
+    },
+    {
+      "word": "dine",
+      "type": "v",
+      "meaning": "to eat dinner",
+      "example": "come and dine with me soon"
+    },
+    {
+      "word": "narrow",
+      "type": "adj",
+      "meaning": "not wide",
+      "example": "a narrow mouth"
+    },
+    {
+      "word": "deserve",
+      "type": "v",
+      "meaning": "to earn something because of what you did",
+      "example": "One bad turn deserves another"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Asking and offering",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "To ...",
+            "Say"
+          ],
+          "rows": [
+            [
+              "ask someone to do something",
+              "Can you / Could you / Would you pass the salt?"
+            ],
+            [
+              "ask for something",
+              "Can I have / Could I have some water, please?"
+            ],
+            [
+              "ask permission",
+              "Can I / Could I / May I sit here?"
+            ],
+            [
+              "offer something",
+              "Would you like some soup? Can I help you?"
+            ],
+            [
+              "invite",
+              "Would you like to come to dinner?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Answer: I’d love to. / Yes, of course. / I’m afraid not. Could and may are more polite than can."
+        }
+      ]
+    },
+    {
+      "title": "Would",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Imagining: \"I would never trick a friend.\"",
+            "Past habit: \"When I was a child, my grandmother would tell me fables.\"",
+            "Wishes: I’d like = I want (politely). \"I’d like a glass of water.\""
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Polite requests",
+      "instructions": "Make a polite request with Could you ...?",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Open the window.",
+          "answers": [
+            "Could you open the window?",
+            "Could you open the window, please?"
+          ]
+        },
+        {
+          "prompt": "Help me with this bag.",
+          "answers": [
+            "Could you help me with this bag?",
+            "Could you help me with this bag, please?"
+          ]
+        },
+        {
+          "prompt": "Speak more slowly.",
+          "answers": [
+            "Could you speak more slowly?",
+            "Could you speak more slowly, please?"
+          ]
+        },
+        {
+          "prompt": "Tell me the time.",
+          "answers": [
+            "Could you tell me the time?",
+            "Could you tell me the time, please?"
+          ]
+        },
+        {
+          "prompt": "Lend me your pen.",
+          "answers": [
+            "Could you lend me your pen?",
+            "Could you lend me your pen, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Asking for things",
+      "instructions": "Ask for it with Can I have ...?",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "(a plate)",
+          "answers": [
+            "Can I have a plate?",
+            "Can I have a plate, please?"
+          ]
+        },
+        {
+          "prompt": "(some water)",
+          "answers": [
+            "Can I have some water?",
+            "Can I have some water, please?"
+          ]
+        },
+        {
+          "prompt": "(the bill)",
+          "answers": [
+            "Can I have the bill?",
+            "Can I have the bill, please?"
+          ]
+        },
+        {
+          "prompt": "(a spoon)",
+          "answers": [
+            "Can I have a spoon?",
+            "Can I have a spoon, please?"
+          ]
+        },
+        {
+          "prompt": "(two tickets)",
+          "answers": [
+            "Can I have two tickets?",
+            "Can I have two tickets, please?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Offers and invitations",
+      "instructions": "Make an offer or invitation with Would you like ...?",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "(some soup)",
+          "answers": [
+            "Would you like some soup?"
+          ]
+        },
+        {
+          "prompt": "(to come to dinner)",
+          "answers": [
+            "Would you like to come to dinner?"
+          ]
+        },
+        {
+          "prompt": "(a cup of tea)",
+          "answers": [
+            "Would you like a cup of tea?"
+          ]
+        },
+        {
+          "prompt": "(to dance)",
+          "answers": [
+            "Would you like to dance?"
+          ]
+        },
+        {
+          "prompt": "(to sit down)",
+          "answers": [
+            "Would you like to sit down?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "What do you say?",
+      "instructions": "Choose the best sentence.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "You want to use your friend’s phone. \"___\"",
+          "options": [
+            "Can I use your phone?",
+            "Would you like my phone?"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Your guest looks hungry. \"___\"",
+          "options": [
+            "Would you like something to eat?",
+            "Could I have something to eat?"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You want to leave class early. To the teacher: \"___\"",
+          "options": [
+            "May I leave early?",
+            "Would you leave early?"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You can’t reach the jar. To your friend: \"___\"",
+          "options": [
+            "Could you pass me the jar?",
+            "Would you like the jar?"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "A friend invites you to a party. You want to go. \"___\"",
+          "options": [
+            "I'd love to.",
+            "I'm afraid not."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Someone asks to borrow your book, but you need it. \"___\"",
+          "options": [
+            "I'm afraid not.",
+            "I'd love to."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Would for past habits and imagining",
+      "instructions": "Complete with would and the verb.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "When I was small, my grandfather ___ (tell) me stories every night.",
+          "blanks": [
+            [
+              "would tell",
+              "'d tell"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (never / play) such a trick on a friend.",
+          "blanks": [
+            [
+              "would never play",
+              "'d never play"
+            ]
+          ]
+        },
+        {
+          "prompt": "Every Sunday we ___ (visit) our cousins.",
+          "blanks": [
+            [
+              "would visit",
+              "'d visit"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ you ___ (like) some more soup?",
+          "blanks": [
+            [
+              "would"
+            ],
+            [
+              "like"
+            ]
+          ]
+        },
+        {
+          "prompt": "A good friend ___ (not / laugh) at you.",
+          "blanks": [
+            [
+              "wouldn't laugh",
+              "would not laugh"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Would you like come to dinner?",
+          "answers": [
+            "Would you like to come to dinner?"
+          ]
+        },
+        {
+          "prompt": "Can I to have some water?",
+          "answers": [
+            "Can I have some water?"
+          ]
+        },
+        {
+          "prompt": "Could you to help me?",
+          "answers": [
+            "Could you help me?"
+          ]
+        },
+        {
+          "prompt": "I would like a tea, please me.",
+          "answers": [
+            "I would like a tea, please.",
+            "I'd like a tea, please."
+          ]
+        },
+        {
+          "prompt": "Do you like some soup? (an offer)",
+          "answers": [
+            "Would you like some soup?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "At the Stork’s house",
+      "instructions": "Complete the dialogue.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Stork: \"___ you like to come to dinner next week?\"",
+          "blanks": [
+            [
+              "Would"
+            ]
+          ]
+        },
+        {
+          "prompt": "Fox: \"Yes, I’d ___ to.\"",
+          "blanks": [
+            [
+              "love"
+            ]
+          ]
+        },
+        {
+          "prompt": "Fox: \"___ I have a plate, please? I can’t reach the food.\"",
+          "blanks": [
+            [
+              "Can",
+              "Could",
+              "May"
+            ]
+          ]
+        },
+        {
+          "prompt": "Stork: \"I’m ___ not. I only have jars.\"",
+          "blanks": [
+            [
+              "afraid"
+            ]
+          ]
+        },
+        {
+          "prompt": "Fox: \"___ you pass me that dish, then?\"",
+          "blanks": [
+            [
+              "Could",
+              "Can",
+              "Would"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Polite or not?",
+      "instructions": "Choose the more polite way.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "In a restaurant: ___",
+          "options": [
+            "Could I have the menu, please?",
+            "Give me the menu."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "To your boss: ___",
+          "options": [
+            "May I go home early today?",
+            "I go home early today."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "To a guest: ___",
+          "options": [
+            "Would you like to sit down?",
+            "Sit down."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "To a stranger: ___",
+          "options": [
+            "Could you tell me where the bank is?",
+            "Where’s the bank?"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "To a teacher: ___",
+          "options": [
+            "Could you repeat that, please?",
+            "Repeat that."
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How did the Fox and the Stork seem at first?",
+      "options": [
+        "Very good friends",
+        "Enemies",
+        "Strangers"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did the Fox serve soup in a shallow dish?",
+      "options": [
+        "He had no other dish",
+        "The Stork asked for it",
+        "For a joke"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why couldn’t the Stork eat?",
+      "options": [
+        "She was not hungry",
+        "She could only wet the end of her long bill",
+        "She did not like soup"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the Stork leave the meal?",
+      "options": [
+        "As hungry as when she began",
+        "Very full",
+        "Angry and shouting"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Fox say?",
+      "options": [
+        "He wanted more soup",
+        "He would never invite her again",
+        "He was sorry the soup was not to her liking"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Stork reply?",
+      "options": [
+        "\"Give me some meat\"",
+        "\"Pray do not apologise\"",
+        "\"I am very angry\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Stork ask the Fox to do?",
+      "options": [
+        "Return the visit and dine with her",
+        "Bring a gift",
+        "Cook for her again"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where was the Stork’s food?",
+      "options": [
+        "On a flat plate",
+        "On the floor",
+        "In a long-necked jar with a narrow mouth"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What could the Fox do?",
+      "options": [
+        "Break the jar",
+        "Only lick the outside of the jar",
+        "Eat everything"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "One bad turn deserves another",
+        "Never eat soup",
+        "Storks are good cooks"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox and the Stork. Then act out a polite dinner invitation: invite a friend, offer food and ask for something politely.",
+    "mustUse": [
+      "Would you like ...?",
+      "Could you ...? or Can I have ...?",
+      "I’d love to or I’m afraid not"
+    ],
+    "modelAnswer": "The Fox invited the Stork to dinner and served soup in a flat dish. The Stork couldn’t eat with her long beak. Later the Stork invited the Fox and served food in a tall, narrow jar, so the Fox couldn’t eat. Now my invitation: Hi Eric, would you like to come to dinner on Saturday? Great, I’d love to see you. When you arrive: Would you like some juice? Could you pass me the salt, please? Can I have your phone number? I’m afraid I don’t have a car, so could you come by bus?",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "36–37"
+}

@@ -1,0 +1,636 @@
+{
+  "id": "l3-2",
+  "course": "m03",
+  "number": 2,
+  "title": "The Wind and the Sun",
+  "summary": "An authentic Aesop fable. Will and shall: decisions, offers, promises and predictions; will or going to?",
+  "moral": "Kindness effects more than severity.",
+  "warmup": [
+    "Which is stronger: being kind or being hard on people?",
+    "Do you think it will be hot or cold tomorrow?"
+  ],
+  "story": {
+    "title": "The Wind and the Sun",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "The Wind and the Sun were disputing which was the stronger. Suddenly they saw a traveller coming down the road, and the Sun said: “I see a way to decide our dispute. Whichever of us can cause that traveller to take off his cloak shall be regarded as the stronger. You begin.” So the Sun retired behind a cloud, and the Wind began to blow as hard as it could upon the traveller. But the harder he blew the more closely did the traveller wrap his cloak round him, till at last the Wind had to give up in despair. Then the Sun came out and shone in all his glory upon the traveller, who soon found it too hot to walk with his cloak on."
+    ],
+    "moral": "Kindness effects more than severity.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Wind and the Sun argue. \"I am stronger,\" says the Wind. \"No, I am,\" says the Sun. \"I know! We will have a test,\" the Sun says. \"Shall we see who can make that traveller take off his cloak?\"",
+      "\"I’ll win easily,\" says the Wind. \"I’ll blow it off!\" He blows and blows, but the man holds his cloak tighter. \"I won’t take it off,\" the man thinks. \"It’s too cold.\"",
+      "Then the Sun shines warmly. \"I think he’ll take it off soon,\" says the Sun. The man gets hot and takes off his cloak. Kindness does more than force."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "dispute",
+      "type": "v",
+      "meaning": "to argue about something",
+      "example": "were disputing which was the stronger"
+    },
+    {
+      "word": "traveller",
+      "type": "n",
+      "meaning": "a person on a journey",
+      "example": "a traveller coming down the road"
+    },
+    {
+      "word": "decide",
+      "type": "v",
+      "meaning": "to choose; to settle a question",
+      "example": "a way to decide our dispute"
+    },
+    {
+      "word": "cloak",
+      "type": "n",
+      "meaning": "a long coat with no sleeves",
+      "example": "to take off his cloak"
+    },
+    {
+      "word": "regard",
+      "type": "v",
+      "meaning": "to think of someone or something in a particular way",
+      "example": "shall be regarded as the stronger"
+    },
+    {
+      "word": "retire",
+      "type": "v",
+      "meaning": "to go back or away to a quiet place",
+      "example": "the Sun retired behind a cloud"
+    },
+    {
+      "word": "blow",
+      "type": "v",
+      "meaning": "(of wind) to move strongly",
+      "example": "the Wind began to blow as hard as it could"
+    },
+    {
+      "word": "wrap",
+      "type": "v",
+      "meaning": "to put something closely around",
+      "example": "wrap his cloak round him"
+    },
+    {
+      "word": "glory",
+      "type": "n",
+      "meaning": "great beauty and power",
+      "example": "shone in all his glory"
+    },
+    {
+      "word": "severity",
+      "type": "n",
+      "meaning": "being hard, strict or rough",
+      "example": "Kindness effects more than severity"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Will (’ll) / won’t",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "A decision made now: \"I’ll blow his cloak off!\"",
+            "An offer or promise: \"I’ll help you.\" \"I won’t tell anyone.\"",
+            "A prediction (often with I think / probably): \"I think he’ll take it off.\""
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Shall I / Shall we ...? asks for a suggestion or offers help: \"Shall we have a test?\" \"Shall I open the window?\""
+        }
+      ]
+    },
+    {
+      "title": "Will or going to?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "will",
+            "going to"
+          ],
+          "rows": [
+            [
+              "decided now, at the moment of speaking",
+              "decided before (a plan)"
+            ],
+            [
+              "\"The phone is ringing.\" \"I’ll answer it.\"",
+              "\"I’m going to call Ana tonight.\""
+            ],
+            [
+              "prediction from opinion: I think it’ll rain",
+              "prediction from evidence now: Look, it’s going to rain!"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Decisions now",
+      "instructions": "Respond with I’ll and the verb.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"I’m cold.\" \"___ (close) the window.\"",
+          "blanks": [
+            [
+              "I'll close"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I can’t carry this bag.\" \"___ (help) you.\"",
+          "blanks": [
+            [
+              "I'll help"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"There’s no milk.\" \"___ (buy) some.\"",
+          "blanks": [
+            [
+              "I'll buy"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Somebody is at the door.\" \"___ (open) it.\"",
+          "blanks": [
+            [
+              "I'll open"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I don’t understand.\" \"___ (explain) again.\"",
+          "blanks": [
+            [
+              "I'll explain"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Do you want tea or coffee?\" \"___ (have) tea, please.\"",
+          "blanks": [
+            [
+              "I'll have"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Shall I / Shall we?",
+      "instructions": "Make an offer or a suggestion.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "It’s hot in here. (open the window)",
+          "answers": [
+            "Shall I open the window?"
+          ]
+        },
+        {
+          "prompt": "We are bored. (go for a walk)",
+          "answers": [
+            "Shall we go for a walk?"
+          ]
+        },
+        {
+          "prompt": "You look tired. (make you some tea)",
+          "answers": [
+            "Shall I make you some tea?"
+          ]
+        },
+        {
+          "prompt": "Where can we eat? (try the new restaurant)",
+          "answers": [
+            "Shall we try the new restaurant?"
+          ]
+        },
+        {
+          "prompt": "This bag is heavy. (carry it for you)",
+          "answers": [
+            "Shall I carry it for you?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Promises",
+      "instructions": "Make a promise with will or won’t.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "(not / tell anyone)",
+          "answers": [
+            "I won't tell anyone.",
+            "I will not tell anyone."
+          ]
+        },
+        {
+          "prompt": "(call you tonight)",
+          "answers": [
+            "I'll call you tonight.",
+            "I will call you tonight."
+          ]
+        },
+        {
+          "prompt": "(not / be late again)",
+          "answers": [
+            "I won't be late again.",
+            "I will not be late again."
+          ]
+        },
+        {
+          "prompt": "(pay you back tomorrow)",
+          "answers": [
+            "I'll pay you back tomorrow.",
+            "I will pay you back tomorrow."
+          ]
+        },
+        {
+          "prompt": "(always help you)",
+          "answers": [
+            "I'll always help you.",
+            "I will always help you."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Will or going to?",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"We need bread.\" \"Oh, I forgot! I ___ some now.\"",
+          "options": [
+            "'ll buy",
+            "'m going to buy"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ my aunt on Saturday. I booked the bus last week.",
+          "options": [
+            "'m going to visit",
+            "'ll visit"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Look at the sky! It ___.",
+          "options": [
+            "'s going to rain",
+            "'ll rain"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I think the Sun ___ the test.",
+          "options": [
+            "will win",
+            "is winning"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Why are you taking your cloak off?\" \"I ___ for a swim.\"",
+          "options": [
+            "'m going to go",
+            "'ll go"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I can’t open this jar.\" \"Give it to me. I ___ it.\"",
+          "options": [
+            "'ll open",
+            "'m going to open"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Predictions",
+      "instructions": "Write a prediction with I think ... will / won’t.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "the traveller / take off his cloak",
+          "answers": [
+            "I think the traveller will take off his cloak."
+          ]
+        },
+        {
+          "prompt": "it / rain tomorrow",
+          "answers": [
+            "I think it will rain tomorrow."
+          ]
+        },
+        {
+          "prompt": "our team / win the match",
+          "answers": [
+            "I think our team will win the match."
+          ]
+        },
+        {
+          "prompt": "the exam / not be difficult",
+          "answers": [
+            "I think the exam won't be difficult.",
+            "I don’t think the exam will be difficult.",
+            "I don't think the exam will be difficult."
+          ]
+        },
+        {
+          "prompt": "she / pass the test",
+          "answers": [
+            "I think she will pass the test."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I will to help you.",
+          "answers": [
+            "I will help you.",
+            "I'll help you."
+          ]
+        },
+        {
+          "prompt": "Will I open the window?",
+          "answers": [
+            "Shall I open the window?"
+          ]
+        },
+        {
+          "prompt": "He wills win.",
+          "answers": [
+            "He will win."
+          ]
+        },
+        {
+          "prompt": "I think it rains tomorrow.",
+          "answers": [
+            "I think it will rain tomorrow."
+          ]
+        },
+        {
+          "prompt": "I don’t will tell anyone.",
+          "answers": [
+            "I won't tell anyone.",
+            "I will not tell anyone."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The contest",
+      "instructions": "Complete with will, won’t or shall.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"___ we have a test to see who is stronger?\" said the Sun.",
+          "blanks": [
+            [
+              "Shall"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Yes! I ___ win easily,\" said the Wind.",
+          "blanks": [
+            [
+              "will",
+              "'ll"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I ___ take my cloak off. It’s too cold!\" thought the traveller.",
+          "blanks": [
+            [
+              "won't",
+              "will not"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Now I ___ try,\" said the Sun.",
+          "blanks": [
+            [
+              "will",
+              "'ll"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I think he ___ feel hot very soon.\"",
+          "blanks": [
+            [
+              "will",
+              "'ll"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Make the question",
+      "instructions": "Ask a question with will.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "you / be at home tonight?",
+          "answers": [
+            "Will you be at home tonight?"
+          ]
+        },
+        {
+          "prompt": "the Sun / win?",
+          "answers": [
+            "Will the Sun win?"
+          ]
+        },
+        {
+          "prompt": "they / come to the party?",
+          "answers": [
+            "Will they come to the party?"
+          ]
+        },
+        {
+          "prompt": "it / be cold tomorrow?",
+          "answers": [
+            "Will it be cold tomorrow?"
+          ]
+        },
+        {
+          "prompt": "she / help us?",
+          "answers": [
+            "Will she help us?"
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What were the Wind and the Sun disputing?",
+      "options": [
+        "Which was the stronger",
+        "Which was older",
+        "Who was kinder"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who did they see?",
+      "options": [
+        "A shepherd boy",
+        "A farmer in a field",
+        "A traveller coming down the road"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was the test?",
+      "options": [
+        "To make it rain",
+        "To make the traveller take off his cloak",
+        "To make the traveller run"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who began first?",
+      "options": [
+        "The Wind",
+        "The Sun",
+        "The traveller"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the Sun go while the Wind blew?",
+      "options": [
+        "Behind a mountain",
+        "Into the sea",
+        "Behind a cloud"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the traveller do when the Wind blew?",
+      "options": [
+        "He ran home",
+        "He wrapped his cloak more closely round him",
+        "He took off his cloak"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the Wind feel at the end of his turn?",
+      "options": [
+        "He gave up in despair",
+        "He was very happy",
+        "He was angry with the Sun"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Sun do?",
+      "options": [
+        "He blew harder",
+        "He hid all day",
+        "He shone in all his glory"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why did the traveller take off his cloak?",
+      "options": [
+        "He gave it away",
+        "It was too hot to walk with it on",
+        "The Wind pulled it off"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Kindness effects more than severity",
+        "The Wind is the strongest",
+        "Never travel alone"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Wind and the Sun. Then make three promises or predictions about your English learning this year.",
+    "mustUse": [
+      "will or won’t for promises and predictions",
+      "one Shall I or Shall we question",
+      "one plan with going to"
+    ],
+    "modelAnswer": "The Wind and the Sun argued about who was stronger. The Wind blew hard, but the traveller held his cloak tighter. Then the Sun shone warmly, and the man took his cloak off. Kindness was stronger. This year I will speak English every day, and I won’t be shy in class. I think I will pass the next level. I’m going to join an English club in January. Shall we practise together after class?",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "21–23"
+}
