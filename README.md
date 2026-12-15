@@ -11,7 +11,7 @@
 - **Courses**:
   - **Starter: Foundations** (INT-01): Lesson 1 *The Lion, the Fox, and the Beasts*, Lesson 2 *The Ant and the Grasshopper*, then the course review and final test
   - **HABLO Academy**: the 16 modules and 45 lessons of the grammar map, shown as "coming soon"
-- **Lessons** in 7 steps: warm-up, story, words, grammar, practice, quiz, 45-second speaking test. A step opens when the one before is done. Practice and quiz need 75%. Speaking passes at 12 out of 20.
+- **Lessons** in 7 steps: warm-up, story, words, practice, grammar, quiz, 45-second speaking test. Practice comes before the grammar notes (learners are intermediate: they try first, with the notes one tap away). A step opens when the one before is done. Practice and quiz need 75%. Speaking passes at 12 out of 20.
 - **Final test**: review paragraph, 20-question written test (75%), 45-second speaking task
 - **Certificate** when the course is finished (print or save as PDF)
 - **My progress**: scores for every lesson

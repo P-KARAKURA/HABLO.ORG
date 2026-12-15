@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { PASS_PERCENT } from '../../content'
+import { GrammarNotes } from './Grammar'
 import { matches, percent, shuffledOrder } from '../../lib/answers'
 import { Button, Card, ScoreBanner, StepTitle } from '../ui'
 
@@ -98,7 +99,15 @@ export default function Practice({ lesson, done, complete, next }) {
 
   return (
     <div className="space-y-4">
-      <StepTitle hint={`Do all the exercises, then press Check. You need ${PASS_PERCENT}% to continue.`}>Practice</StepTitle>
+      <StepTitle hint={`Try the exercises first, then press Check. You need ${PASS_PERCENT}% to continue.`}>Practice</StepTitle>
+      {lesson.grammar && (
+        <details className="rounded-2xl bg-white p-4 shadow-sm">
+          <summary className="cursor-pointer font-semibold text-forest-900">Stuck? Open the grammar notes</summary>
+          <div className="mt-3 space-y-3">
+            <GrammarNotes lesson={lesson} />
+          </div>
+        </details>
+      )}
       {checked && <ScoreBanner correct={correct} total={all.length} pass={pass} />}
 
       {lesson.practice.map((ex) => (

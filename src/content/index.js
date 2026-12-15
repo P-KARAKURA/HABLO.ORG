@@ -6,12 +6,14 @@ import final from './int-01/final.json'
 import modules from './modules.json'
 
 // The 7 steps of every lesson, in order. A unit can set its own `steps` (the final test does).
+// Practice comes before the grammar notes: HABLO learners are intermediate, so they try first
+// (with the notes one tap away if they get stuck), then check the rules.
 export const STEPS = [
   { id: 'warmup', label: 'Warm-up' },
   { id: 'story', label: 'Story' },
   { id: 'vocabulary', label: 'Words' },
-  { id: 'grammar', label: 'Grammar' },
   { id: 'practice', label: 'Practice' },
+  { id: 'grammar', label: 'Grammar' },
   { id: 'quiz', label: 'Quiz' },
   { id: 'speaking', label: 'Speaking' },
 ]

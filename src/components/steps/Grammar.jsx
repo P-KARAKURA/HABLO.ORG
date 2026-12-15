@@ -1,7 +1,7 @@
 import { Card, StepTitle } from '../ui'
 import ContinueButton from './ContinueButton'
 
-function Block({ block }) {
+export function Block({ block }) {
   switch (block.type) {
     case 'p':
       return <p>{block.text}</p>
@@ -48,20 +48,24 @@ function Block({ block }) {
   }
 }
 
+export function GrammarNotes({ lesson }) {
+  return lesson.grammar.map((g, i) => (
+    <Card key={g.title} className="space-y-3">
+      <h3 className="text-lg font-bold text-forest-900">
+        {i + 1}. {g.title}
+      </h3>
+      {g.blocks.map((b, j) => (
+        <Block key={j} block={b} />
+      ))}
+    </Card>
+  ))
+}
+
 export default function Grammar({ lesson, complete, next }) {
   return (
     <div className="space-y-4">
-      <StepTitle hint="Three short grammar points, with examples from the story.">Grammar</StepTitle>
-      {lesson.grammar.map((g, i) => (
-        <Card key={g.title} className="space-y-3">
-          <h3 className="text-lg font-bold text-forest-900">
-            {i + 1}. {g.title}
-          </h3>
-          {g.blocks.map((b, j) => (
-            <Block key={j} block={b} />
-          ))}
-        </Card>
-      ))}
+      <StepTitle hint="Check the rules behind the exercises you just did, with examples from the story.">Grammar</StepTitle>
+      <GrammarNotes lesson={lesson} />
       <ContinueButton complete={complete} next={next} />
     </div>
   )
