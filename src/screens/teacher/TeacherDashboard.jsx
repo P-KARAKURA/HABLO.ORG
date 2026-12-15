@@ -1,5 +1,5 @@
 // Teacher dashboard (website only): classes of 25, attendance, roll numbers, ratings, best performers,
-// speaking recordings, and the teacher check after the 5-minute call that opens the next course.
+// speaking recordings, and the teacher check after the 5-minute call (records level and score).
 // Volunteers see only their own classes, read-only.
 // Open it at <website>/#/teacher. Data rules: supabase/teacher-dashboard.sql.
 import { useCallback, useEffect, useMemo, useState } from 'react'
@@ -281,7 +281,7 @@ function ReviewForm({ student, course, onSaved, direct = false }) {
       {error && <Alert>{error}</Alert>}
       <div className="flex flex-col gap-2 sm:flex-row">
         <Button className="flex-1" disabled={!canApprove || busy} onClick={() => save('approved')}>
-          {busy ? <Spinner /> : direct ? 'Save the result' : 'Approve and open the next course'}
+          {busy ? <Spinner /> : direct ? 'Save the result' : 'Passed: save the level'}
         </Button>
         <Button variant="gold" className="flex-1" disabled={busy} onClick={() => save('practice')}>
           Ask for more practice

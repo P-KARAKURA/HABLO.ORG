@@ -1,6 +1,6 @@
 // Teachers and volunteers: class groups of 25 with join codes, attendance, roll numbers,
 // speaking recordings, teacher ratings, and the teacher check (speaking level + 5-minute interview)
-// that opens the next course.
+// that records the learner's level and score.
 // Tables and rules: supabase/teacher-dashboard.sql. Only works with the HABLO server (not device mode).
 import { useCallback, useEffect, useState } from 'react'
 import { getClient, hasServer } from './backend'

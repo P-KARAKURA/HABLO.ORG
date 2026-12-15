@@ -7,7 +7,7 @@ import { sendRecording } from '../../lib/teacher'
 // The 45-second speaking test.
 // Record on the phone, listen back, compare with the model answer, score yourself.
 // With the HABLO server, the passing recording is sent to the teacher (lib/teacher.js), who listens,
-// holds a 5-minute interview, and then opens the next course.
+// holds a 5-minute interview (live call), and records the learner's level.
 
 function SelfCheck({ rubric, passMark, onSubmit }) {
   const [scores, setScores] = useState({})
@@ -144,7 +144,7 @@ export default function Speaking({ lesson, courseId, done, score, complete, next
               {lesson.kind === 'final' && hasServer && (
                 <p className="rounded-xl bg-white p-3 text-sm text-slate-700">
                   <span className="font-semibold text-forest-900">Next: the teacher check.</span> Your teacher listens to your recording and has a 5-minute
-                  interview with you. Then your teacher opens the next course.
+                  interview with you, then gives you your speaking level.
                 </p>
               )}
               <Button className="w-full" onClick={next}>{last ? 'Back to the course' : 'Continue'}</Button>

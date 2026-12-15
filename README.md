@@ -132,12 +132,12 @@ The Supabase library is only downloaded when the keys are set, so device mode st
 
 **No copy and paste** in the learner app's lessons and tests (copy, cut, paste, right-click and drag are blocked).
 
-**Teacher check after each course.** After a course, a teacher checks each learner before the next course opens:
+**Teacher check after each course.** After a course, a teacher checks each learner and records their level and score (no course is locked):
 
 1. The learner passes the final 45-second speaking test. The recording is sent to the teacher (private Supabase Storage bucket `speaking`).
 2. The teacher opens **<website>/#/teacher** in any browser (computer or phone), listens, and scores the speaking test with the course rubric.
 3. The teacher has a **5-minute interview** with the learner, ticks it, gives an interview score and a speaking level (A1 to C2), and writes a short message.
-4. **Approve and open the next course**, or **Ask for more practice** (the learner records the speaking test again and resends it).
+4. **Passed: save the level**, or **Ask for more practice** (the learner records the speaking test again and resends it).
 
 The dashboard is not in the Android or desktop apps. Without the server (device mode) there is no teacher check and finishing a course is enough.
 

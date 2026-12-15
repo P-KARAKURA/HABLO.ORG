@@ -18,16 +18,18 @@ export function isUnitDone(unit, unitProgress) {
   return percentDone(unit, unitProgress) === 100
 }
 
-// A unit opens when the unit before it is finished.
-export function isUnitOpen(course, index, unitProgress) {
-  return index === 0 || isUnitDone(course.units[index - 1], unitProgress(course.units[index - 1].id))
+// Every lesson is open to every learner (Patrick, Dec 15). Progress is still tracked and shown.
+// Inside a lesson, the steps still go in order (isStepOpen).
+export function isUnitOpen() {
+  return true
 }
 
 export function isCourseDone(course, unitProgress) {
   return course.units.every((u) => isUnitDone(u, unitProgress(u.id)))
 }
 
-// After each course, a teacher listens to the speaking test and holds a 5-minute interview.
+// After each course, a teacher listens to the speaking test and holds a 5-minute interview
+// (a live call), then records the learner's level and score. It does not lock anything.
 // 'learning' (course not finished) | 'waiting' (for the teacher) | 'practice' (teacher asked for more practice) | 'approved'.
 // Without the HABLO server there is no teacher, so finishing the course is enough.
 export function teacherCheck(course, unitProgress, reviews, needsTeacher) {
@@ -38,20 +40,18 @@ export function teacherCheck(course, unitProgress, reviews, needsTeacher) {
   return review.decision === 'approved' ? 'approved' : 'practice'
 }
 
-// The first course is always open. Each next course opens when the teacher approves the one before it.
-export function isCourseOpen(index, unitProgress, reviews, needsTeacher) {
-  return index === 0 || teacherCheck(courses[index - 1], unitProgress, reviews, needsTeacher) === 'approved'
+// Every course is open to every learner. The teacher check only records the level and score.
+export function isCourseOpen() {
+  return true
 }
 
-// The HABLO Academy opens after the teacher approves the last Starter course.
-export function isAcademyOpen(unitProgress, reviews, needsTeacher) {
-  return isCourseOpen(courses.length, unitProgress, reviews, needsTeacher)
+export function isAcademyOpen() {
+  return true
 }
 
 // The next thing the learner should do: first unfinished step of the first unfinished unit.
-export function nextUp(unitProgress, reviews, needsTeacher) {
-  for (const [index, course] of courses.entries()) {
-    if (!isCourseOpen(index, unitProgress, reviews, needsTeacher)) return null
+export function nextUp(unitProgress) {
+  for (const course of courses) {
     for (const unit of course.units) {
       const up = unitProgress(unit.id)
       const steps = stepsFor(unit)

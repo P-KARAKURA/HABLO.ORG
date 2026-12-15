@@ -14,8 +14,8 @@ function greeting() {
 
 export default function Home() {
   const { user, hasServer } = useAuth()
-  const { unitProgress, reviews, needsTeacher } = useProgress()
-  const next = nextUp(unitProgress, reviews, needsTeacher)
+  const { unitProgress } = useProgress()
+  const next = nextUp(unitProgress)
   const stats = learnerStats(unitProgress)
   const course = courses[0]
 

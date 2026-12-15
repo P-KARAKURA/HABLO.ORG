@@ -23,7 +23,7 @@ export function ProgressProvider({ children }) {
   const userId = user?.id
   const [progress, setProgress] = useState(() => (userId ? loadLocal(userId) : empty()))
   const [loadedFor, setLoadedFor] = useState(userId)
-  // The teacher's checks (speaking level + interview) that open the next course.
+  // The teacher's checks (speaking level + interview) (level and score).
   const reviews = useMyReviews(userId)
 
   // Switch records when a different learner signs in.
