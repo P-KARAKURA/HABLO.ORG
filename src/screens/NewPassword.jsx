@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useAuth } from '../lib/auth'
+import { MIN_PASSWORD, useAuth } from '../lib/auth'
 import { Alert, Button, Spinner, TextField } from '../components/ui'
 import AuthLayout from './AuthLayout'
 
@@ -11,7 +11,7 @@ export default function NewPassword() {
 
   const submit = async (e) => {
     e.preventDefault()
-    if (password.length < 8) return setState({ busy: false, error: 'Use at least 8 characters.' })
+    if (password.length < MIN_PASSWORD) return setState({ busy: false, error: `Use at least ${MIN_PASSWORD} letters or numbers.` })
     setState({ busy: true, error: null })
     try {
       await updatePassword(password)

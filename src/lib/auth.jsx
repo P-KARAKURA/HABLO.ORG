@@ -8,6 +8,23 @@ const AuthContext = createContext(null)
 
 class AuthError extends Error {}
 
+// Simple passwords are fine for HABLO learners: any 6 letters or numbers.
+// Keep Supabase's setting the same (Authentication > Sign In / Providers > Email: minimum 6, no character rules).
+export const MIN_PASSWORD = 6
+
+// Turn Supabase's messages into plain English for learners.
+function friendly(error) {
+  const code = error?.code ?? ''
+  const text = error?.message ?? 'Something went wrong. Please try again.'
+  if (code === 'weak_password' || /password/i.test(text) && /(at least|characters|weak|should contain)/i.test(text))
+    return new AuthError(`Please choose another password: at least ${MIN_PASSWORD} letters or numbers.`)
+  if (code === 'user_already_exists' || /already registered/i.test(text)) return new AuthError('An account with this email already exists. Log in instead.')
+  if (code === 'email_address_invalid' || /invalid.*email|email.*invalid/i.test(text)) return new AuthError('This email address does not look right. Please check it.')
+  if (/failed to fetch|network/i.test(text)) return new AuthError('No internet connection to HABLO. Please check your internet and try again.')
+  if (code === 'over_email_send_rate_limit' || /rate limit/i.test(text)) return new AuthError('Too many tries. Please wait a few minutes and try again.')
+  return new AuthError(text)
+}
+
 // ---------- device mode (no server yet) ----------
 
 const ACCOUNTS = 'hablo.accounts'
@@ -97,28 +114,28 @@ const serverAuth = {
   async signUp({ name, email, password }) {
     const supabase = await getClient()
     const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { full_name: name }, emailRedirectTo: homeUrl() } })
-    if (error) throw new AuthError(error.message)
+    if (error) throw friendly(error)
     // If email confirmation is on, there is no session until the learner clicks the link.
     return { user: fromSupabase(data.session?.user), needsConfirmation: !data.session }
   },
   async signIn({ email, password }) {
     const supabase = await getClient()
     const { data, error } = await supabase.auth.signInWithPassword({ email, password })
-    if (error) throw new AuthError(error.message === 'Invalid login credentials' ? 'Wrong email or password.' : error.message)
+    if (error) throw error.message === 'Invalid login credentials' ? new AuthError('Wrong email or password.') : friendly(error)
     return { user: fromSupabase(data.user) }
   },
   async signInWithGoogle() {
     const supabase = await getClient()
     if (platform === 'web') {
       const { error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo: homeUrl() } })
-      if (error) throw new AuthError(error.message)
+      if (error) throw friendly(error)
       return
     }
     // Google does not allow its sign-in page inside an app's own window, so the apps open it in the
     // phone's or computer's browser. Google then sends the learner back to the app with a code.
     const redirectTo = platform === 'desktop' ? DESKTOP_CALLBACK : ANDROID_CALLBACK
     const { data, error } = await supabase.auth.signInWithOAuth({ provider: 'google', options: { redirectTo, skipBrowserRedirect: true } })
-    if (error) throw new AuthError(error.message)
+    if (error) throw friendly(error)
     if (platform === 'desktop') {
       await window.habloDesktop.openExternal(data.url)
     } else {
@@ -155,12 +172,12 @@ const serverAuth = {
   async resetPassword(email) {
     const supabase = await getClient()
     const { error } = await supabase.auth.resetPasswordForEmail(email, { redirectTo: homeUrl() })
-    if (error) throw new AuthError(error.message)
+    if (error) throw friendly(error)
   },
   async updatePassword(password) {
     const supabase = await getClient()
     const { error } = await supabase.auth.updateUser({ password })
-    if (error) throw new AuthError(error.message)
+    if (error) throw friendly(error)
   },
   async updateProfile(user, changes) {
     const supabase = await getClient()
@@ -169,7 +186,7 @@ const serverAuth = {
     if ('goal' in changes) data.goal = changes.goal
     if ('onboarded' in changes) data.onboarded = changes.onboarded
     const res = await supabase.auth.updateUser({ data })
-    if (res.error) throw new AuthError(res.error.message)
+    if (res.error) throw friendly(res.error)
     return fromSupabase(res.data.user)
   },
   async signOut() {

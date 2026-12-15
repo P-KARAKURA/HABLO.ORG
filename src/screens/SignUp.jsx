@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { useAuth } from '../lib/auth'
+import { MIN_PASSWORD, useAuth } from '../lib/auth'
 import { Alert, Button, Spinner, TextField } from '../components/ui'
 import AuthLayout from './AuthLayout'
 import GoogleButton from './GoogleButton'
@@ -23,7 +23,7 @@ export default function SignUp() {
     const errs = {}
     if (form.name.trim().length < 2) errs.name = 'Write your name.'
     if (!EMAIL.test(email)) errs.email = 'Write a correct email address.'
-    if (form.password.length < 8) errs.password = 'Use at least 8 characters.'
+    if (form.password.length < MIN_PASSWORD) errs.password = `Use at least ${MIN_PASSWORD} letters or numbers.`
     setErrors(errs)
     if (Object.keys(errs).length) return
     setBusy(true)
