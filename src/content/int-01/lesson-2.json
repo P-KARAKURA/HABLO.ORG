@@ -140,10 +140,6 @@
         {
           "type": "p",
           "text": "Questions with be do not use do / does: “Is the Grasshopper hungry?” “Are you ready for winter?”"
-        },
-        {
-          "type": "p",
-          "text": "Frequency words go before the main verb but after be: “Winter always comes.” “The Grasshopper is often lazy.”"
         }
       ]
     },
@@ -534,6 +530,232 @@
               "yourselves"
             ]
           ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Short answers",
+      "instructions": "Complete the short answer.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Does the Ant work hard? Yes, he ___.",
+          "blanks": [
+            [
+              "does"
+            ]
+          ]
+        },
+        {
+          "prompt": "Does the Grasshopper work hard? No, he ___.",
+          "blanks": [
+            [
+              "doesn't",
+              "does not"
+            ]
+          ]
+        },
+        {
+          "prompt": "Do the ants share their food? Yes, they ___.",
+          "blanks": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "prompt": "Is the Grasshopper hungry in winter? Yes, he ___.",
+          "blanks": [
+            [
+              "is"
+            ]
+          ]
+        },
+        {
+          "prompt": "Do you like summer? Yes, I ___.",
+          "blanks": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "prompt": "Does winter come every year? Yes, it ___.",
+          "blanks": [
+            [
+              "does"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Wh- questions",
+      "instructions": "Write a question with the word in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Ant carries corn. (What)",
+          "answers": [
+            "What does the Ant carry?"
+          ]
+        },
+        {
+          "prompt": "The Grasshopper sings in the field. (Where)",
+          "answers": [
+            "Where does the Grasshopper sing?"
+          ]
+        },
+        {
+          "prompt": "The ants work in the summer. (When)",
+          "answers": [
+            "When do the ants work?"
+          ]
+        },
+        {
+          "prompt": "The Ant works hard because he wants food for the winter. (Why)",
+          "answers": [
+            "Why does the Ant work hard?"
+          ]
+        },
+        {
+          "prompt": "The Grasshopper sings all day. (What ... do)",
+          "answers": [
+            "What does the Grasshopper do all day?",
+            "What does the Grasshopper do?"
+          ]
+        },
+        {
+          "prompt": "The ants share their food every day. (How often)",
+          "answers": [
+            "How often do the ants share their food?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "How sure are you?",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "I’m 100% sure. The sun ___ rise tomorrow.",
+          "options": [
+            "will",
+            "might",
+            "would"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Maybe I ___ go to the market later. I don’t know yet.",
+          "options": [
+            "might",
+            "will",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "“___ you open the door, please?”",
+          "options": [
+            "Would",
+            "Will not",
+            "Might"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Look at the blue sky. It ___ rain today.",
+          "options": [
+            "won't",
+            "will",
+            "would"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "“___ I sit here?” “Yes, of course.”",
+          "options": [
+            "Could",
+            "Would",
+            "Will"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We ___ have a test tomorrow. The teacher isn’t sure.",
+          "options": [
+            "may",
+            "will",
+            "won't"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Possessive or reflexive?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "This pen is not ___. It’s yours.",
+          "options": [
+            "mine",
+            "myself",
+            "my"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The children dress ___ every morning.",
+          "options": [
+            "themselves",
+            "theirs",
+            "their"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Is this bag ___, Mary?",
+          "options": [
+            "yours",
+            "yourself",
+            "your"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The cat cleans ___ after it eats.",
+          "options": [
+            "itself",
+            "its",
+            "it's"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We built the house ___. Nobody helped us.",
+          "options": [
+            "ourselves",
+            "ours",
+            "our"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "That book is ___, not mine. Give it to her.",
+          "options": [
+            "hers",
+            "herself",
+            "her"
+          ],
+          "answer": 0
         }
       ]
     }

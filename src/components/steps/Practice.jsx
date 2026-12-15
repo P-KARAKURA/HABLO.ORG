@@ -98,7 +98,7 @@ export default function Practice({ lesson, done, complete, next }) {
 
   return (
     <div className="space-y-4">
-      <StepTitle hint={`Do all four exercises, then press Check. You need ${PASS_PERCENT}% to continue.`}>Practice</StepTitle>
+      <StepTitle hint={`Do all the exercises, then press Check. You need ${PASS_PERCENT}% to continue.`}>Practice</StepTitle>
       {checked && <ScoreBanner correct={correct} total={all.length} pass={pass} />}
 
       {lesson.practice.map((ex) => (

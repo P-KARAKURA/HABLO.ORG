@@ -141,10 +141,6 @@
         {
           "type": "note",
           "text": "After does or doesn’t, the verb has no -s: “The Fox does not go in” (not goes)."
-        },
-        {
-          "type": "p",
-          "text": "Time words that go with the simple present: always, usually, often, sometimes, never, every morning, every day."
         }
       ]
     },
@@ -539,6 +535,234 @@
           "prompt": "The Lion is angry with he.",
           "answers": [
             "The Lion is angry with him."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "From the fable to today",
+      "instructions": "Rewrite the sentence from the fable in the simple present.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Goat came to the Lion’s cave.",
+          "answers": [
+            "The Goat comes to the Lion’s cave.",
+            "The Goat comes to the Lion's cave."
+          ]
+        },
+        {
+          "prompt": "The Lion saw the Fox.",
+          "answers": [
+            "The Lion sees the Fox."
+          ]
+        },
+        {
+          "prompt": "The Fox waited outside.",
+          "answers": [
+            "The Fox waits outside."
+          ]
+        },
+        {
+          "prompt": "The animals went into the cave.",
+          "answers": [
+            "The animals go into the cave."
+          ]
+        },
+        {
+          "prompt": "The Lion seemed to recover.",
+          "answers": [
+            "The Lion seems to recover."
+          ]
+        },
+        {
+          "prompt": "The Fox noticed the tracks.",
+          "answers": [
+            "The Fox notices the tracks."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Negatives and questions",
+      "instructions": "Change the sentence as shown in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Fox goes into the cave. (negative)",
+          "answers": [
+            "The Fox does not go into the cave.",
+            "The Fox doesn't go into the cave."
+          ]
+        },
+        {
+          "prompt": "The animals come out. (negative)",
+          "answers": [
+            "The animals do not come out.",
+            "The animals don't come out."
+          ]
+        },
+        {
+          "prompt": "The Lion is sick. (question)",
+          "answers": [
+            "Is the Lion sick?"
+          ]
+        },
+        {
+          "prompt": "The Fox sees the tracks. (question)",
+          "answers": [
+            "Does the Fox see the tracks?"
+          ]
+        },
+        {
+          "prompt": "The animals trust the Lion. (question)",
+          "answers": [
+            "Do the animals trust the Lion?"
+          ]
+        },
+        {
+          "prompt": "The Sheep listens for a long time. (negative)",
+          "answers": [
+            "The Sheep does not listen for a long time.",
+            "The Sheep doesn't listen for a long time."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Modals in everyday life",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "“___ I borrow your pen?” “Yes, here you are.”",
+          "options": [
+            "May",
+            "Must",
+            "Should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You ___ smoke in the hospital. It is not allowed.",
+          "options": [
+            "must not",
+            "should",
+            "can"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It’s very late. You ___ go home now.",
+          "options": [
+            "should",
+            "can't",
+            "may not"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "My little brother ___ swim. He is only two.",
+          "options": [
+            "can't",
+            "must",
+            "should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "“___ you help me with this bag, please?”",
+          "options": [
+            "Could",
+            "Must",
+            "May"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Drivers ___ stop at a red light.",
+          "options": [
+            "must",
+            "may",
+            "could"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ speak three languages: Kinyarwanda, French and English.",
+          "options": [
+            "can",
+            "must",
+            "should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You have an exam tomorrow. You ___ study tonight.",
+          "options": [
+            "should",
+            "may",
+            "can't"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Use a pronoun",
+      "instructions": "Complete the second sentence with one pronoun or possessive adjective.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox talks to the Lion. → The Fox talks to ___.",
+          "blanks": [
+            [
+              "him"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Goat and the Sheep go in. → ___ go in.",
+          "blanks": [
+            [
+              "they"
+            ]
+          ]
+        },
+        {
+          "prompt": "Give the corn to my sister and me. → Give the corn to ___.",
+          "blanks": [
+            [
+              "us"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lion’s cave is dark. → ___ cave is dark.",
+          "blanks": [
+            [
+              "his"
+            ]
+          ]
+        },
+        {
+          "prompt": "Mary and I are friends. → ___ are friends.",
+          "blanks": [
+            [
+              "we"
+            ]
+          ]
+        },
+        {
+          "prompt": "Where is the Calf? I can’t see the Calf. → I can’t see ___.",
+          "blanks": [
+            [
+              "it"
+            ]
           ]
         }
       ]
