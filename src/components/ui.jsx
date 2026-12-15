@@ -64,13 +64,24 @@ export function Alert({ tone = 'warn', children }) {
   return <div className={`rounded-xl p-3 text-sm ${styles[tone]}`} role={tone === 'warn' ? 'alert' : 'status'}>{children}</div>
 }
 
-export function Logo({ className = 'text-3xl' }) {
+// Short HABLOCLASS logo: the speaking learner + the name. Use dark={false} on light backgrounds.
+export function Logo({ className = 'text-3xl', dark = true, mark = true }) {
   return (
-    <span className={`font-black tracking-wide ${className}`}>
-      HAB<span className="text-gold-500">LO</span>
+    <span className={`inline-flex items-center gap-[0.3em] font-black tracking-tight ${className}`}>
+      {mark && <img src={dark ? './brand/logo-mark-white.svg' : './brand/logo-mark.svg'} alt="" className="h-[1.4em] w-auto" />}
+      <span className={dark ? 'text-white' : 'text-forest-900'}>
+        HABLO<span className={dark ? 'text-leaf-300' : 'text-leaf-500'}>CLASS</span>
+      </span>
     </span>
   )
 }
+
+// Full HABLOCLASS logo (book, three learners, name and tagline).
+export function FullLogo({ className = 'w-72', dark = true }) {
+  return <img src={dark ? './brand/logo-full-dark.svg' : './brand/logo-full.svg'} alt="HABLOCLASS: Speak, Connect and Grow." className={className} />
+}
+
+export const TAGLINE = 'Speak, Connect and Grow.'
 
 export function Spinner() {
   return <span className="inline-block size-5 animate-spin rounded-full border-2 border-current border-t-transparent align-middle" aria-hidden="true" />

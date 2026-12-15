@@ -62,7 +62,7 @@ export default function Profile() {
       </Card>
 
       <Button variant="ghost" className="w-full" onClick={signOut}>Log out</Button>
-      <p className="text-center text-xs text-slate-500">HABLO · Learn. Progress. Succeed.</p>
+      <p className="text-center text-xs text-slate-500">HABLOCLASS · Speak, Connect and Grow.</p>
     </div>
   )
 }

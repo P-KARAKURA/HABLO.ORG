@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Alert, Logo } from '../components/ui'
+import { Alert, FullLogo } from '../components/ui'
 import GoogleButton from './GoogleButton'
 
 export default function Welcome() {
@@ -7,8 +7,7 @@ export default function Welcome() {
   return (
     <div className="flex min-h-dvh flex-col bg-forest-900 text-white">
       <div className="flex flex-1 flex-col justify-center px-6 pt-12">
-        <Logo className="text-5xl" />
-        <p className="mt-2 text-lg text-gold-500">Learn. Progress. Succeed.</p>
+        <FullLogo className="mx-auto w-72 max-w-full" />
         <h1 className="mt-10 text-3xl leading-tight font-bold">Speak English with confidence.</h1>
         <ul className="mt-6 space-y-3 text-forest-100">
           <li className="flex gap-3"><span className="text-gold-500">●</span> Learn grammar through short HABLO fables</li>

@@ -15,8 +15,8 @@ export default function AppShell({ page, children }) {
   return (
     <div className="mx-auto flex min-h-dvh max-w-md flex-col bg-forest-50">
       <header className="print:hidden sticky top-0 z-10 flex items-center justify-between bg-forest-900 px-4 py-3 text-white">
-        <a href="#/"><Logo className="text-2xl" /></a>
-        <span className="text-xs text-forest-100">Learn. Progress. Succeed.</span>
+        <a href="#/"><Logo className="text-xl" /></a>
+        <span className="text-xs text-forest-100">Speak, Connect and Grow.</span>
       </header>
       <main className="flex-1 p-4 pb-24">{children}</main>
       <nav className="print:hidden fixed inset-x-0 bottom-0 z-10 mx-auto flex max-w-md border-t border-forest-100 bg-white pb-[env(safe-area-inset-bottom)]" aria-label="Main">

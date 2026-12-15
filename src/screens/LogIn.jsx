@@ -35,7 +35,7 @@ export default function LogIn() {
       </form>
       <div className="my-5 flex items-center gap-3 text-xs text-slate-500"><span className="h-px flex-1 bg-slate-300" />or<span className="h-px flex-1 bg-slate-300" /></div>
       <GoogleButton onError={setError} />
-      <p className="mt-6 text-center text-sm">New to HABLO? <a href="#/signup" className="font-semibold text-forest-700">Create an account</a></p>
+      <p className="mt-6 text-center text-sm">New to HABLOCLASS? <a href="#/signup" className="font-semibold text-forest-700">Create an account</a></p>
     </AuthLayout>
   )
 }
