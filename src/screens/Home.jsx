@@ -5,6 +5,7 @@ import { isCourseDone, learnerStats, nextUp, percentDone } from '../lib/progress
 import { Card, ProgressBar } from '../components/ui'
 import TeacherCheck from '../components/TeacherCheck'
 import MyClass from '../components/MyClass'
+import { DirectCards } from './Direct'
 
 function greeting() {
   const h = new Date().getHours()
@@ -12,7 +13,7 @@ function greeting() {
 }
 
 export default function Home() {
-  const { user } = useAuth()
+  const { user, hasServer } = useAuth()
   const { unitProgress, reviews, needsTeacher } = useProgress()
   const next = nextUp(unitProgress, reviews, needsTeacher)
   const stats = learnerStats(unitProgress)
@@ -46,6 +47,7 @@ export default function Home() {
         </Card>
       )}
       {!next && courses.map((c) => <TeacherCheck key={c.id} course={c} />)}
+      {user.goal === 'job' && hasServer && <DirectCards />}
       <MyClass />
 
       <section className="grid grid-cols-3 gap-3">

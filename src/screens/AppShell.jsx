@@ -9,7 +9,9 @@ const TABS = [
 ]
 
 // Which tab is lit for each page.
-const TAB_FOR = { home: 'home', courses: 'courses', course: 'courses', lesson: 'courses', certificate: 'courses', progress: 'progress', profile: 'profile' }
+const TAB_FOR = { home: 'home', courses: 'courses', course: 'courses', lesson: 'courses', certificate: 'courses', direct: 'courses', progress: 'progress', profile: 'profile' }
+
+const block = (e) => e.preventDefault()
 
 export default function AppShell({ page, children }) {
   const active = TAB_FOR[page] ?? 'home'
@@ -21,7 +23,10 @@ export default function AppShell({ page, children }) {
         <a href="#/"><Logo className="text-xl" /></a>
         <span className="text-xs text-forest-100">Speak, Connect and Grow.</span>
       </header>
-      <main className="flex-1 p-4 pb-24">{children}</main>
+      {/* No copy and paste in lessons and tests: learners type and speak their own answers. */}
+      <main className="flex-1 p-4 pb-24 select-none" onCopy={block} onCut={block} onPaste={block} onContextMenu={block} onDragStart={block} onDrop={block}>
+        {children}
+      </main>
       <nav className="print:hidden fixed inset-x-0 bottom-0 z-10 mx-auto flex max-w-md border-t border-forest-100 bg-white pb-[env(safe-area-inset-bottom)]" aria-label="Main">
         {TABS.map((t) => (
           <a

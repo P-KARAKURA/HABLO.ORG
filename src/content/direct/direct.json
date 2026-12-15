@@ -1,0 +1,55 @@
+{
+  "note": "First draft by Claude for Patrick to check and replace. Direct sessions for learners who want a job: no course needed.",
+  "rubric": [
+    { "area": "Grammar", "levels": { "5": "Few mistakes; tenses and verb forms are correct", "3": "Some mistakes, but the meaning is clear", "1": "Many mistakes; the meaning is often unclear" } },
+    { "area": "Vocabulary", "levels": { "5": "Uses clear, precise words for work and for the topic", "3": "Uses simple words; repeats some", "1": "Uses very basic words only" } },
+    { "area": "Fluency", "levels": { "5": "Speaks smoothly for most of the time with few pauses", "3": "Pauses often but keeps going", "1": "Stops often or says very little" } },
+    { "area": "Content", "levels": { "5": "Answers the question fully with an example", "3": "Answers part of the question", "1": "Does not answer the question" } }
+  ],
+  "passMark": 12,
+  "interview": {
+    "id": "direct-interview",
+    "title": "Job interview practice",
+    "summary": "Answer 6 real interview questions out loud. Your teacher listens, then calls you for a 5-minute practice interview.",
+    "seconds": 60,
+    "questions": [
+      { "id": "q1", "q": "Tell me about yourself.", "tip": "Say your name, where you live, what you studied or did, and what you want to do next." },
+      { "id": "q2", "q": "Why do you want this job?", "tip": "Talk about the company, the work, and what you can learn or bring." },
+      { "id": "q3", "q": "What are your strengths?", "tip": "Choose two strengths and give one short example for each." },
+      { "id": "q4", "q": "Tell me about a problem you solved.", "tip": "Say what the problem was, what you did, and what happened in the end." },
+      { "id": "q5", "q": "Where do you see yourself in five years?", "tip": "Use 'I would like to…', 'I hope to…', 'I will…'." },
+      { "id": "q6", "q": "Do you have any questions for us?", "tip": "Ask one or two polite questions about the work or the team." }
+    ]
+  },
+  "exam": {
+    "id": "direct-exam",
+    "title": "English level exam",
+    "summary": "20 written questions, then 2 speaking questions. Your teacher listens and calls you for a 5-minute exam interview, then gives your level.",
+    "written": [
+      { "q": "She ___ from Rwanda.", "options": ["is", "are", "am"], "answer": 0 },
+      { "q": "I ___ breakfast every morning at seven.", "options": ["eats", "eat", "eating"], "answer": 1 },
+      { "q": "___ you speak French?", "options": ["Do", "Does", "Are"], "answer": 0 },
+      { "q": "There ___ many people at the market yesterday.", "options": ["was", "were", "is"], "answer": 1 },
+      { "q": "He ___ to Kigali last week.", "options": ["go", "goes", "went"], "answer": 2 },
+      { "q": "Look! It ___ outside.", "options": ["rains", "is raining", "rained"], "answer": 1 },
+      { "q": "You ___ wear a seat belt in the car. It is the law.", "options": ["must", "might", "would"], "answer": 0 },
+      { "q": "This bag is ___ than that one.", "options": ["heavy", "heavier", "heaviest"], "answer": 1 },
+      { "q": "I have lived here ___ 2019.", "options": ["for", "since", "from"], "answer": 1 },
+      { "q": "If it rains tomorrow, we ___ at home.", "options": ["stay", "will stay", "stayed"], "answer": 1 },
+      { "q": "She ___ already finished her report.", "options": ["has", "have", "is"], "answer": 0 },
+      { "q": "I was cooking when the phone ___.", "options": ["rang", "was ringing", "rings"], "answer": 0 },
+      { "q": "The office ___ every evening by a cleaner.", "options": ["cleans", "is cleaned", "cleaned"], "answer": 1 },
+      { "q": "He asked me where I ___.", "options": ["work", "worked", "am working"], "answer": 1 },
+      { "q": "I'm looking forward ___ you next week.", "options": ["to see", "seeing", "to seeing"], "answer": 2 },
+      { "q": "If I ___ more money, I would buy a car.", "options": ["have", "had", "will have"], "answer": 1 },
+      { "q": "The man ___ helped me was very kind.", "options": ["who", "which", "where"], "answer": 0 },
+      { "q": "By the time we arrived, the meeting ___.", "options": ["started", "has started", "had started"], "answer": 2 },
+      { "q": "She suggested ___ a short break.", "options": ["to take", "taking", "take"], "answer": 1 },
+      { "q": "Hardly ___ the meeting started when the power went off.", "options": ["had", "has", "did"], "answer": 0 }
+    ],
+    "speaking": [
+      { "id": "s1", "q": "Describe your town or village to a visitor. What can they see and do there?", "seconds": 60 },
+      { "id": "s2", "q": "Some people say young people should start working early instead of studying longer. What do you think? Give reasons.", "seconds": 60 }
+    ]
+  }
+}

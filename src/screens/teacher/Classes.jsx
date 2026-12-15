@@ -56,7 +56,7 @@ export function ClassList({ data, role, reload }) {
               </div>
               <p className="text-sm">Class code: <span className="font-mono text-lg font-bold tracking-widest text-forest-900">{g.join_code}</span></p>
               <p className="text-xs text-slate-500">
-                {members.filter((m) => m.rollNumber).length} registered · Volunteers: {data.volunteers.filter((v) => v.group_id === g.id).map((v) => v.email).join(', ') || (role === 'teacher' ? 'none yet' : 'you')}
+                {members.filter((m) => m.rollNumber).length} registered · Facilitators: {data.volunteers.filter((v) => v.group_id === g.id).map((v) => v.email).join(', ') || (role === 'teacher' ? 'none yet' : 'you')}
               </p>
             </a>
           )
@@ -113,8 +113,8 @@ function Volunteers({ group, data, reload }) {
   return (
     <Card className="space-y-3">
       <div>
-        <p className="font-bold text-forest-900">Volunteers for this class</p>
-        <p className="text-sm text-slate-600">A volunteer signs up on the website like a learner. Add their email here: they then see this class in the dashboard and follow up the learners by roll number.</p>
+        <p className="font-bold text-forest-900">Facilitators (volunteers) for this class</p>
+        <p className="text-sm text-slate-600">A facilitator signs up on the website like a learner. Add their email here: they then see this class in the dashboard, follow up the learners by roll number, and rate their writing and speaking.</p>
       </div>
       {error && <Alert>{error}</Alert>}
       {list.length > 0 && (
@@ -128,8 +128,8 @@ function Volunteers({ group, data, reload }) {
         </ul>
       )}
       <form className="flex flex-col gap-2 sm:flex-row" onSubmit={(e) => { e.preventDefault(); if (email.trim()) run(() => addVolunteer(email, group.id)) }}>
-        <input type="email" placeholder="volunteer@email.com" value={email} onChange={(e) => setEmail(e.target.value)} className="min-h-11 flex-1 rounded-xl border border-slate-300 bg-white px-3" />
-        <Button type="submit" variant="ghost" disabled={busy}>Add volunteer</Button>
+        <input type="email" placeholder="facilitator@email.com" value={email} onChange={(e) => setEmail(e.target.value)} className="min-h-11 flex-1 rounded-xl border border-slate-300 bg-white px-3" />
+        <Button type="submit" variant="ghost" disabled={busy}>Add facilitator</Button>
       </form>
     </Card>
   )

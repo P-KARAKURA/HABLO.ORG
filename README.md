@@ -126,7 +126,11 @@ The Supabase library is only downloaded when the keys are set, so device mode st
 
 **Ratings and best performers.** Teachers rate writing and speaking (out of 20). Each class page shows the top 3 in speaking, writing and overall, and a table of all learners by roll number.
 
-**Volunteers.** A volunteer signs up on the website like a learner. A teacher adds the volunteer's email to a class; the volunteer then sees that class only (read-only) to follow up its learners by roll number.
+**Facilitators (volunteers).** A facilitator signs up on the website like a learner. A teacher adds the facilitator's email to a class; the facilitator then sees that class only, follows up its learners by roll number, and rates their writing and speaking. The owner/teacher prepares the courses, gives the interviews and opens the next course.
+
+**Direct sessions (for jobs).** Without taking a course, a learner can do **Job interview practice** (record answers to interview questions) or the **English level exam** (20 written + 2 speaking questions), then ask for a 5-minute phone call. Teachers see the requests under "Direct sessions", listen, call, and give a level. Questions are in `src/content/direct/direct.json` (first draft, to be checked by Patrick). Learners whose goal is "Find a job" see these first.
+
+**No copy and paste** in the learner app's lessons and tests (copy, cut, paste, right-click and drag are blocked).
 
 **Teacher check after each course.** After a course, a teacher checks each learner before the next course opens:
 

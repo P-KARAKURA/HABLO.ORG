@@ -3,7 +3,7 @@
 // Volunteers see only their own classes, read-only.
 // Open it at <website>/#/teacher. Data rules: supabase/teacher-dashboard.sql.
 import { useCallback, useEffect, useMemo, useState } from 'react'
-import { courses, stepsFor } from '../../content'
+import { courses, directQuestion, directSessions, stepsFor } from '../../content'
 import { useAuth } from '../../lib/auth'
 import { isUnitDone, percentDone, teacherCheck } from '../../lib/progressRules'
 import { addRating, CLASSES_FOR_REGISTRATION, deleteRating, LEVELS, loadClassroom, recordingUrl, registerStudent, saveReview, staffRole } from '../../lib/teacher'
@@ -21,7 +21,7 @@ const STATE_LABEL = {
 const unitLabel = (unit) => (unit.kind === 'final' ? 'Final test' : `Lesson ${unit.number}`)
 const findUnitTitle = (unitId) => {
   for (const c of courses) for (const u of c.units) if (u.id === unitId) return `${unitLabel(u)}: ${u.title}`
-  return unitId
+  return directQuestion(unitId) ?? unitId
 }
 
 function unitProgressFor(student) {
@@ -128,7 +128,7 @@ function Recording({ submission }) {
         <span className="font-semibold">{findUnitTitle(submission.unit_id)}</span>
         <span className="text-slate-500">{when(submission.created_at)}</span>
       </div>
-      <p className="text-xs text-slate-500">Learner's own score: {submission.self_score ?? '–'} / 20</p>
+      {submission.self_score != null && <p className="text-xs text-slate-500">Learner's own score: {submission.self_score} / 20</p>}
       {error && <Alert>{error}</Alert>}
       {url ? <audio controls autoPlay src={url} className="w-full" /> : <Button variant="ghost" className="w-full" onClick={load}>▶ Listen</Button>}
     </div>
@@ -175,7 +175,7 @@ function ScoreButtons({ value, onChange, max = 5, label }) {
   )
 }
 
-function ReviewForm({ student, course, onSaved }) {
+function ReviewForm({ student, course, onSaved, direct = false }) {
   const { user } = useAuth()
   const existing = student.reviews[course.id]
   const final = course.units.find((u) => u.kind === 'final') ?? course.units.at(-1)
@@ -281,7 +281,7 @@ function ReviewForm({ student, course, onSaved }) {
       {error && <Alert>{error}</Alert>}
       <div className="flex flex-col gap-2 sm:flex-row">
         <Button className="flex-1" disabled={!canApprove || busy} onClick={() => save('approved')}>
-          {busy ? <Spinner /> : 'Approve and open the next course'}
+          {busy ? <Spinner /> : direct ? 'Save the result' : 'Approve and open the next course'}
         </Button>
         <Button variant="gold" className="flex-1" disabled={busy} onClick={() => save('practice')}>
           Ask for more practice
@@ -413,7 +413,7 @@ function Ratings({ student, role, reload }) {
               </span>
               <span className="flex items-center gap-2 text-xs text-slate-500">
                 {when(r.created_at)}{r.teacher_name && ` · ${r.teacher_name}`}
-                {role === 'teacher' && (
+                {(role === 'teacher' || r.teacher_id === user.id) && (
                   <button className="text-gold-700 underline" onClick={() => deleteRating(r.id).then(reload, (e) => setError(e.message))}>Delete</button>
                 )}
               </span>
@@ -421,8 +421,7 @@ function Ratings({ student, role, reload }) {
           ))}
         </ul>
       )}
-      {role === 'teacher' && (
-        <form onSubmit={save} className="space-y-2 rounded-xl bg-forest-50 p-3">
+      <form onSubmit={save} className="space-y-2 rounded-xl bg-forest-50 p-3">
           {error && <Alert>{error}</Alert>}
           <div className="flex flex-wrap gap-2">
             {['speaking', 'writing'].map((k) => (
@@ -444,7 +443,6 @@ function Ratings({ student, role, reload }) {
           <input value={note} onChange={(e) => setNote(e.target.value)} placeholder="Short note (optional, the learner can read it)" className="min-h-11 w-full rounded-xl border border-slate-300 bg-white px-3 text-sm" />
           <Button type="submit" className="w-full sm:w-auto" disabled={busy}>{busy ? <Spinner /> : 'Save rating'}</Button>
         </form>
-      )}
     </Card>
   )
 }
@@ -533,6 +531,98 @@ function LearnerPage({ student, data, role, reload }) {
           </Card>
         )
       })}
+
+      <DirectSessions
+        student={student}
+        role={role}
+        onSaved={() => {
+          setSaved(true)
+          window.scrollTo(0, 0)
+          reload()
+        }}
+      />
+    </div>
+  )
+}
+
+// ---------- direct sessions (job interview practice, level exam) ----------
+
+const KIND_FOR = { 'direct-interview': 'interview', 'direct-exam': 'exam' }
+
+function DirectSessions({ student, role, onSaved }) {
+  const shown = directSessions.filter((d) => student.submissions.some((s) => s.course_id === d.id) || student.requests.some((r) => r.kind === KIND_FOR[d.id]) || student.reviews[d.id])
+  if (!shown.length) return null
+  return shown.map((d) => {
+    const recordings = student.submissions.filter((s) => s.course_id === d.id)
+    const request = student.requests.find((r) => r.kind === KIND_FOR[d.id])
+    return (
+      <Card key={d.id} className="space-y-5 border-2 border-gold-500">
+        <h3 className="text-lg font-bold text-forest-900">Direct session · {d.title}</h3>
+        <div className="grid gap-5 lg:grid-cols-2">
+          <div className="space-y-4">
+            {request ? (
+              <Alert tone="info">
+                Call requested {when(request.created_at)} · phone <b>{request.phone || '–'}</b>
+                {request.written_total ? ` · written part ${request.written_correct}/${request.written_total}` : ''}
+              </Alert>
+            ) : (
+              <p className="text-sm text-slate-500">No call requested yet.</p>
+            )}
+            <h4 className="font-bold text-forest-900">Recorded answers ({recordings.length})</h4>
+            {recordings.length === 0 ? <p className="text-sm text-slate-500">No answer sent yet.</p> : recordings.map((s) => <Recording key={s.id} submission={s} />)}
+          </div>
+          <section className="rounded-xl bg-forest-50 p-4">
+            <h4 className="mb-3 text-lg font-bold text-forest-900">Result after the 5-minute call</h4>
+            {role === 'teacher' ? (
+              <ReviewForm key={student.reviews[d.id]?.reviewed_at ?? 'new'} student={student} course={d} onSaved={onSaved} direct />
+            ) : (
+              <ReviewSummary review={student.reviews[d.id]} />
+            )}
+          </section>
+        </div>
+      </Card>
+    )
+  })
+}
+
+// Learners waiting for a direct-session call (newest first).
+function DirectList({ students }) {
+  const rows = students
+    .flatMap((s) => s.requests.map((r) => {
+      const id = r.kind === 'exam' ? 'direct-exam' : 'direct-interview'
+      const review = s.reviews[id]
+      return { student: s, request: r, done: Boolean(review && review.reviewed_at >= r.created_at) }
+    }))
+    .sort((a, b) => Number(a.done) - Number(b.done) || b.request.created_at.localeCompare(a.request.created_at))
+  return (
+    <div className="space-y-3">
+      <div>
+        <h2 className="text-2xl font-bold text-forest-900">Direct sessions</h2>
+        <p className="text-sm text-slate-600">Learners who want a job interview practice or the level exam without the course. Call them, then give the result.</p>
+      </div>
+      {rows.length === 0 ? (
+        <Card className="text-slate-600">No request yet.</Card>
+      ) : (
+        <ul className="space-y-2">
+          {rows.map(({ student, request, done }) => (
+            <li key={request.id}>
+              <a href={`#/teacher/learner/${student.id}`} className="block rounded-2xl bg-white p-4 shadow-sm active:bg-forest-50 sm:hover:bg-forest-50">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <p className="font-semibold text-forest-900">{student.name || student.email}</p>
+                    <p className="text-sm text-slate-600">
+                      {request.kind === 'exam' ? '📝 Level exam' : '💼 Interview practice'} · 📞 {request.phone || '–'}
+                      {request.written_total ? ` · written ${request.written_correct}/${request.written_total}` : ''}
+                    </p>
+                  </div>
+                  <span className={`rounded-full px-3 py-1 text-xs font-semibold ${done ? 'bg-leaf-100 text-leaf-500' : 'bg-gold-100 text-gold-700'}`}>{done ? 'Done' : 'To call'}</span>
+                </div>
+                <p className="mt-1 text-xs text-slate-500">Asked {when(request.created_at)}</p>
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
     </div>
   )
 }
@@ -564,7 +654,7 @@ export default function TeacherDashboard({ params = [] }) {
 
   const [section, id] = params
   // Old links (#/teacher/<learner id>) still work.
-  const view = section === 'classes' ? 'classes' : section === 'class' ? 'class' : section === 'learner' || (section && !id) ? 'learner' : role === 'volunteer' ? 'classes' : 'checks'
+  const view = section === 'classes' ? 'classes' : section === 'direct' ? 'direct' : section === 'class' ? 'class' : section === 'learner' || (section && !id) ? 'learner' : role === 'volunteer' ? 'classes' : 'checks'
   const learnerId = section === 'learner' ? id : section
 
   let body
@@ -572,7 +662,7 @@ export default function TeacherDashboard({ params = [] }) {
   else if (!role)
     body = (
       <Card className="space-y-2">
-        <p className="font-bold text-forest-900">This account is not a teacher or volunteer account.</p>
+        <p className="font-bold text-forest-900">This account is not a teacher or facilitator account.</p>
         <p className="text-sm text-slate-600">
           You are logged in as {user.email}. Ask the HABLO teacher to give this account access, then reload this page.
         </p>
@@ -584,10 +674,18 @@ export default function TeacherDashboard({ params = [] }) {
   else if (view === 'classes') body = <ClassList data={data} role={role} reload={reload} />
   else if (view === 'class') body = <ClassPage groupId={id} data={data} role={role} reload={reload} />
   else if (view === 'learner') body = <LearnerPage student={data.students.find((s) => s.id === learnerId)} data={data} role={role} reload={reload} />
+  else if (view === 'direct') body = <DirectList students={data.students} />
   else body = <LearnerList students={data.students} />
 
-  const tabs = role === 'teacher' ? [{ id: 'checks', href: '#/teacher', label: 'Teacher checks' }, { id: 'classes', href: '#/teacher/classes', label: 'Classes' }] : []
-  const activeTab = view === 'checks' ? 'checks' : 'classes'
+  const tabs =
+    role === 'teacher'
+      ? [
+          { id: 'checks', href: '#/teacher', label: 'Course checks' },
+          { id: 'direct', href: '#/teacher/direct', label: 'Direct sessions' },
+          { id: 'classes', href: '#/teacher/classes', label: 'Classes' },
+        ]
+      : []
+  const activeTab = view === 'checks' || view === 'direct' ? view : 'classes'
 
   return (
     <div className="min-h-dvh bg-forest-50">
@@ -595,7 +693,7 @@ export default function TeacherDashboard({ params = [] }) {
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3">
           <a href="#/teacher" className="flex items-center gap-3">
             <Logo className="text-xl" />
-            <span className="text-sm text-gold-500">{role === 'volunteer' ? 'Volunteer dashboard' : 'Teacher dashboard'}</span>
+            <span className="text-sm text-gold-500">{role === 'volunteer' ? 'Facilitator dashboard' : 'Teacher dashboard'}</span>
           </a>
           <div className="flex items-center gap-3 text-sm">
             <span className="hidden text-forest-100 sm:inline">{user.name}</span>

@@ -87,6 +87,19 @@ create table if not exists public.ratings (
 );
 create index if not exists ratings_student_idx on public.ratings (student_id);
 
+-- Direct sessions (for jobs, without the course): the learner asks the owner for a live
+-- interview practice or the exam interview, by phone call.
+create table if not exists public.session_requests (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
+  kind text not null check (kind in ('interview', 'exam')),
+  phone text check (char_length(phone) <= 30),
+  written_correct integer,
+  written_total integer,
+  created_at timestamptz not null default now()
+);
+create index if not exists session_requests_user_idx on public.session_requests (user_id, created_at desc);
+
 -- Teacher check after each course: speaking level + 5-minute interview (live call), then the next course opens.
 create table if not exists public.course_reviews (
   student_id uuid not null references auth.users (id) on delete cascade,
@@ -159,6 +172,7 @@ alter table public.activity enable row level security;
 alter table public.speaking_submissions enable row level security;
 alter table public.ratings enable row level security;
 alter table public.course_reviews enable row level security;
+alter table public.session_requests enable row level security;
 
 drop policy if exists "Learners and teachers read learners" on public.students;
 drop policy if exists "Learners add themselves" on public.students;
@@ -189,12 +203,18 @@ create policy "Learners and teachers read recordings" on public.speaking_submiss
 create policy "Learners send their own recordings" on public.speaking_submissions for insert to authenticated
   with check (user_id = auth.uid() and audio_path like auth.uid()::text || '/%');
 
+-- Teachers rate anyone; facilitators (volunteers) rate the learners of their classes.
 drop policy if exists "See ratings" on public.ratings;
 drop policy if exists "Teachers rate" on public.ratings;
 drop policy if exists "Teachers delete ratings" on public.ratings;
 create policy "See ratings" on public.ratings for select to authenticated using (student_id = auth.uid() or public.can_follow(student_id));
-create policy "Teachers rate" on public.ratings for insert to authenticated with check (public.is_teacher());
-create policy "Teachers delete ratings" on public.ratings for delete to authenticated using (public.is_teacher());
+create policy "Teachers rate" on public.ratings for insert to authenticated with check (public.can_follow(student_id) and teacher_id = auth.uid());
+create policy "Teachers delete ratings" on public.ratings for delete to authenticated using (public.is_teacher() or teacher_id = auth.uid());
+
+drop policy if exists "See direct session requests" on public.session_requests;
+drop policy if exists "Learners ask for a direct session" on public.session_requests;
+create policy "See direct session requests" on public.session_requests for select to authenticated using (user_id = auth.uid() or public.can_follow(user_id));
+create policy "Learners ask for a direct session" on public.session_requests for insert to authenticated with check (user_id = auth.uid());
 
 drop policy if exists "Learners and teachers read checks" on public.course_reviews;
 drop policy if exists "Teachers add checks" on public.course_reviews;

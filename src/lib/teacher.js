@@ -131,6 +131,32 @@ export function useAttendance(active) {
   }, [active])
 }
 
+// ---------- direct sessions (for jobs, without the course) ----------
+
+// The learner asks the owner for the live interview practice or the exam interview (a phone call).
+export async function requestSession({ userId, kind, phone, writtenCorrect = null, writtenTotal = null }) {
+  const supabase = await client()
+  check(
+    await supabase.from('session_requests').insert({ user_id: userId, kind, phone: phone?.trim().slice(0, 30) || null, written_correct: writtenCorrect, written_total: writtenTotal }),
+    'send your request',
+  )
+}
+
+export function useMyRequests(userId) {
+  const [requests, setRequests] = useState([])
+  const reload = useCallback(async () => {
+    if (!hasServer || !userId) return
+    const supabase = await client()
+    const { data, error } = await supabase.from('session_requests').select('*').eq('user_id', userId).order('created_at', { ascending: false })
+    if (error) return console.warn('HABLO: could not load requests', error.message)
+    setRequests(data)
+  }, [userId])
+  useEffect(() => {
+    reload()
+  }, [reload])
+  return { requests, reload }
+}
+
 // ---------- teachers and volunteers ----------
 
 // 'teacher', 'volunteer' or null.
@@ -150,7 +176,7 @@ const daysAgo = (n) => new Date(Date.now() - n * 86_400_000).toISOString().slice
 // Everything the dashboard needs, in one go. Volunteers only get the learners of their groups.
 export async function loadClassroom(role) {
   const supabase = await client()
-  const [students, progress, submissions, reviews, groups, members, activity, ratings, volunteers] = await Promise.all([
+  const [students, progress, submissions, reviews, groups, members, activity, ratings, volunteers, requests] = await Promise.all([
     supabase.from('students').select('*').then((r) => check(r, 'load the learners')),
     supabase.from('progress').select('user_id, data, updated_at').then((r) => check(r, 'load progress')),
     supabase.from('speaking_submissions').select('*').order('created_at', { ascending: false }).then((r) => check(r, 'load recordings')),
@@ -160,11 +186,12 @@ export async function loadClassroom(role) {
     supabase.from('activity').select('*').gte('day', daysAgo(60)).then((r) => check(r, 'load attendance')),
     supabase.from('ratings').select('*').order('created_at', { ascending: false }).then((r) => check(r, 'load ratings')),
     role === 'teacher' ? supabase.rpc('list_volunteers').then((r) => check(r, 'load volunteers')) : Promise.resolve([]),
+    supabase.from('session_requests').select('*').order('created_at', { ascending: false }).then((r) => check(r, 'load direct sessions')),
   ])
   const byUser = new Map()
   const entry = (id) => {
     if (!byUser.has(id))
-      byUser.set(id, { id, name: null, email: null, progress: null, submissions: [], reviews: {}, lastActive: null, groupId: null, rollNumber: null, registeredAt: null, activity: [], ratings: [] })
+      byUser.set(id, { id, name: null, email: null, progress: null, submissions: [], reviews: {}, lastActive: null, groupId: null, rollNumber: null, registeredAt: null, activity: [], ratings: [], requests: [] })
     return byUser.get(id)
   }
   const later = (a, b) => (!a || (b && b > a) ? b : a)
@@ -187,6 +214,7 @@ export async function loadClassroom(role) {
     e.lastActive = later(e.lastActive, a.last_seen)
   }
   for (const r of ratings) entry(r.student_id).ratings.push(r)
+  for (const r of requests) entry(r.user_id).requests.push(r)
   // Volunteers only see learners of their own groups (the server already filters; this hides empty entries).
   let list = [...byUser.values()]
   if (role !== 'teacher') list = list.filter((s) => s.groupId)
@@ -207,7 +235,7 @@ export async function registerStudent(studentId) {
 export async function addVolunteer(email, groupId) {
   const supabase = await client()
   const found = check(await supabase.rpc('add_volunteer', { volunteer_email: email.trim(), g: groupId }), 'add the volunteer')
-  if (!found) throw new Error(`No HABLOCLASS account with ${email.trim()}. Ask the volunteer to sign up on the website first.`)
+  if (!found) throw new Error(`No HABLOCLASS account with ${email.trim()}. Ask the facilitator to sign up on the website first.`)
 }
 
 export async function removeVolunteer(userId, groupId) {

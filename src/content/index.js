@@ -67,3 +67,21 @@ export function findUnit(unitId) {
 export function findCourse(courseId) {
   return courses.find((c) => c.id === courseId) ?? null
 }
+
+// Direct sessions for learners who want a job: interview practice and the level exam, without the course.
+import direct from './direct/direct.json'
+export { direct }
+
+// Shaped like a course so the teacher dashboard can check them the same way (speaking rubric + live interview).
+export const directSessions = [direct.interview, direct.exam].map((s) => ({
+  id: s.id,
+  code: s.id === 'direct-exam' ? 'EXAM' : 'JOB',
+  title: s.title,
+  units: [{ id: s.id, kind: 'final', title: s.title, speaking: { rubric: direct.rubric, passMark: direct.passMark } }],
+}))
+
+// The question a direct-session recording answers, from its unit id (like "direct-interview-q2").
+export function directQuestion(unitId) {
+  const q = direct.interview.questions.find((x) => `${direct.interview.id}-${x.id}` === unitId) ?? direct.exam.speaking.find((x) => `${direct.exam.id}-${x.id}` === unitId)
+  return q?.q ?? null
+}

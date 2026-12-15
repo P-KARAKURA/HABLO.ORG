@@ -3,9 +3,13 @@ import { courses, upcomingModules } from '../content'
 import { useProgress } from '../lib/progress'
 import { isAcademyOpen, isCourseOpen, percentDone, teacherCheck } from '../lib/progressRules'
 import { Card, ProgressBar } from '../components/ui'
+import { useAuth } from '../lib/auth'
+import { DirectCards } from './Direct'
 
 export default function Courses() {
   const { unitProgress, reviews, needsTeacher } = useProgress()
+  const { user, hasServer } = useAuth()
+  const jobFirst = hasServer && user.goal === 'job'
   const academyOpen = isAcademyOpen(unitProgress, reviews, needsTeacher)
   const [open, setOpen] = useState(null)
 
@@ -15,6 +19,8 @@ export default function Courses() {
         <h1 className="text-2xl font-bold text-forest-900">Courses</h1>
         <p className="text-slate-600">Start with the Starter course. The HABLO Academy modules come next.</p>
       </section>
+
+      {jobFirst && <DirectCards />}
 
       {courses.map((course, index) => {
         const open = isCourseOpen(index, unitProgress, reviews, needsTeacher)
@@ -45,6 +51,8 @@ export default function Courses() {
           </a>
         )
       })}
+
+      {hasServer && !jobFirst && <DirectCards />}
 
       {upcomingModules.length > 0 && <section className="space-y-3">
         <div>
