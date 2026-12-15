@@ -21,7 +21,7 @@
   ],
   "review": {
     "instructions": "Read this short paragraph. Find 5 simple present verbs, 5 modal verbs and 5 pronouns. Then check your answers.",
-    "text": "Every evening, Kalisa visits the tall tree. She likes Mutesi, and Mutesi likes her. \"Can you teach me to weave?\" Kalisa asks. \"I might try it myself.\" Mutesi laughs. \"You don't have a beak! But you could help me. You may carry the grass, and I will weave it.\" Kalisa says, \"We should work together more often. Your nest is yours, but this friendship is ours.\"",
+    "text": "Every evening, the Fox visits the Ant. He likes the Ant, and the Ant likes him. “Can you teach me to save food?” the Fox asks. “I might try it myself.” The Ant laughs. “You don’t have six legs! But you could help me. You may carry the corn, and I will store it.” The Fox says, “We should work together more often. Your nest is yours, but this friendship is ours.”",
     "answers": [
       {
         "label": "Simple present (any 5)",
@@ -33,7 +33,7 @@
       },
       {
         "label": "Pronouns (any 5)",
-        "text": "she, her, me, I, myself, you, it, we, yours, ours (your is a possessive adjective)"
+        "text": "he, him, me, I, myself, you, it, we, yours, ours (your is a possessive adjective)"
       }
     ]
   },
@@ -49,16 +49,16 @@
       "answer": 1
     },
     {
-      "q": "Kalisa ___ alone in the forest.",
+      "q": "The Fox ___ into the Lion’s cave.",
       "options": [
-        "doesn't walk",
-        "don't walk",
-        "doesn't walks"
+        "doesn't go",
+        "don't go",
+        "doesn't goes"
       ],
       "answer": 0
     },
     {
-      "q": "___ the weaverbird build her nest herself?",
+      "q": "___ the Ant work hard in the summer?",
       "options": [
         "Do",
         "Is",
@@ -175,11 +175,11 @@
       "answer": 2
     },
     {
-      "q": "The deer and ___ mother walk to the river.",
+      "q": "The Lion sits at the door of ___ cave.",
       "options": [
-        "her",
-        "she",
-        "hers"
+        "his",
+        "he",
+        "him"
       ],
       "answer": 0
     },
@@ -222,13 +222,13 @@
   ],
   "speaking": {
     "seconds": 45,
-    "prompt": "Choose one of the two fables, Kalisa the deer or Mutesi the weaverbird. Which one teaches the most important lesson for young people in Rwanda today? Say why, and give one example from your own life.",
+    "prompt": "Choose one of the two fables: the Lion and the Fox, or the Ant and the Grasshopper. Which one teaches the most important lesson for young people in Rwanda today? Say why, and give one example from your own life.",
     "mustUse": [
       "the simple present",
       "at least three different modals",
       "at least four pronouns of two or more kinds"
     ],
-    "modelAnswer": "I choose the story of Mutesi. She works every day in the dry season, and she builds her nest herself. Bisi laughs at her, but when the rain comes, he has no home. I think this lesson is very important for young people. We must prepare for our future now, not later. For example, I want to get a good job, so I study English every day. Some days I feel tired and I might want to stop, but I know I will be proud of myself one day. My future is mine, so I should work for it.",
+    "modelAnswer": "I choose the Ant and the Grasshopper. The Ant works every day in the summer, and he saves food for the winter. The Grasshopper sings and says there is plenty of food, but when winter comes, he has nothing. I think this lesson is very important for young people. We must prepare for our future now, not later. For example, I want to get a good job, so I study English every day. Some days I feel tired and I might want to stop, but I know I will be proud of myself one day. My future is mine, so I should work for it.",
     "passMark": 12,
     "rubric": [
       {

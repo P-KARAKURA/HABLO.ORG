@@ -2,90 +2,90 @@
   "id": "int-01-l2",
   "course": "int-01",
   "number": 2,
-  "title": "The Weaverbird and the Monkey",
-  "summary": "Questions in the simple present, might, may, will, would and could, and possessive and reflexive pronouns.",
-  "moral": "Prepare today for tomorrow.",
+  "title": "The Ant and the Grasshopper",
+  "summary": "An authentic Aesop fable. Questions in the simple present, the modals of possibility, prediction and politeness (might, may, will, would, could), and possessive and reflexive pronouns.",
+  "moral": "It is best to prepare for the days of necessity.",
   "warmup": [
-    "What do you do every day to prepare for your future?",
-    "Do you usually finish your work early or at the last minute?"
+    "What do you do today to be ready for tomorrow?",
+    "Do you prefer to enjoy today or to save for the future? Why?"
   ],
   "story": {
-    "title": "The Weaverbird and the Monkey",
+    "title": "The Ant and the Grasshopper",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
     "paragraphs": [
-      "Mutesi is a small weaverbird. She lives in a tall tree near a village. Every day in the dry season, she flies to the field, picks long pieces of grass and weaves them into a nest. Nobody helps her. She does everything herself. Her nest is small, but it is strong.",
-      "A monkey called Bisi lives in the same tree. He doesn't work much. He plays, he eats bananas and he sleeps in the sun. Every afternoon, he watches Mutesi and laughs.",
-      "\"Why do you work so hard?\" he asks. \"The sky is blue. It might not rain for many weeks.\"",
-      "\"It may rain soon,\" says Mutesi. \"The rainy season always comes. I want a dry home, so I build it myself.\"",
-      "\"I don't need a nest,\" says Bisi. \"I will build mine later. Maybe I won't need one at all.\"",
-      "One afternoon, dark clouds cover the sky. The wind blows hard and the rain begins. Mutesi flies into her nest. It is warm and dry inside.",
-      "Bisi sits on a branch. He is wet and cold, and he shakes. \"Mutesi,\" he calls, \"would you let me come into your nest? Could I stay with you tonight?\"",
-      "\"I'm sorry, Bisi,\" she says. \"This nest is mine, and it is very small. You are too big for it. But I will help you tomorrow. I can show you how to make a shelter of big leaves.\"",
-      "The next morning, the sun shines. Mutesi and Bisi work together, and Bisi learns quickly. By evening, he has a shelter of his own.",
-      "\"Is that shelter yours now?\" Mutesi asks.",
-      "\"Yes, it's mine!\" says Bisi. \"I am proud of myself. Next dry season, I will start early.\""
+      "In a field one summer’s day a Grasshopper was hopping about, chirping and singing to its heart’s content. An Ant passed by, bearing along with great toil an ear of corn he was taking to the nest.",
+      "“Why not come and chat with me,” said the Grasshopper, “instead of toiling and moiling in that way?”",
+      "“I am helping to lay up food for the winter,” said the Ant, “and recommend you to do the same.”",
+      "“Why bother about winter?” said the Grasshopper; “we have got plenty of food at present.” But the Ant went on its way and continued its toil. When the winter came the Grasshopper had no food and found itself dying of hunger, while it saw the ants distributing every day corn and grain from the stores they had collected in the summer. Then the Grasshopper knew:"
     ],
-    "moral": "Prepare yourself today for tomorrow. Do your work before you need it."
+    "moral": "It is best to prepare for the days of necessity.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "It is summer. The Grasshopper hops and sings all day in the field. An Ant walks past. He carries a heavy piece of corn to his nest.",
+      "“Why do you work so hard?” asks the Grasshopper. “Come and talk with me!” “I am collecting food for the winter,” says the Ant. “You should do the same.” “Why worry about winter?” says the Grasshopper. “We have plenty of food now.”",
+      "The Ant goes on with his work. Then winter comes. The Grasshopper has no food, and he is very hungry. Every day he watches the ants. They share the corn and grain from their stores. Now the Grasshopper understands: it is best to prepare for hard days."
+    ]
   },
   "vocabulary": [
     {
-      "word": "weave",
+      "word": "hop",
       "type": "v",
-      "meaning": "to make something by crossing long pieces over and under each other",
-      "example": "...weaves them into a nest."
+      "meaning": "to jump on short legs, like a grasshopper",
+      "example": "A Grasshopper was hopping about."
     },
     {
-      "word": "nest",
-      "type": "n",
-      "meaning": "a home that a bird builds",
-      "example": "Her nest is small, but it is strong."
-    },
-    {
-      "word": "dry season",
-      "type": "n",
-      "meaning": "the months with little or no rain",
-      "example": "Every day in the dry season..."
-    },
-    {
-      "word": "rainy season",
-      "type": "n",
-      "meaning": "the months with a lot of rain",
-      "example": "The rainy season always comes."
-    },
-    {
-      "word": "field",
-      "type": "n",
-      "meaning": "an open area of land with grass or crops",
-      "example": "...she flies to the field."
-    },
-    {
-      "word": "branch",
-      "type": "n",
-      "meaning": "the arm of a tree",
-      "example": "Bisi sits on a branch."
-    },
-    {
-      "word": "shake",
+      "word": "chirp",
       "type": "v",
-      "meaning": "to move quickly from side to side, for example because you are cold",
-      "example": "He is wet and cold, and he shakes."
+      "meaning": "to make short, high sounds, like a bird or an insect",
+      "example": "...chirping and singing to its heart’s content."
     },
     {
-      "word": "shelter",
+      "word": "to your heart’s content",
+      "type": "phrase",
+      "meaning": "as much as you want",
+      "example": "...singing to its heart’s content."
+    },
+    {
+      "word": "toil",
+      "type": "n / v",
+      "meaning": "hard work; to work very hard",
+      "example": "...bearing along with great toil an ear of corn."
+    },
+    {
+      "word": "ear of corn",
       "type": "n",
-      "meaning": "a place that protects you from rain, wind or danger",
-      "example": "...a shelter of big leaves."
+      "meaning": "the top part of a corn or grain plant, where the seeds are",
+      "example": "...an ear of corn he was taking to the nest."
     },
     {
-      "word": "prepare",
+      "word": "lay up",
       "type": "v",
-      "meaning": "to get ready for something",
-      "example": "Prepare yourself today for tomorrow."
+      "meaning": "to save something to use later",
+      "example": "I am helping to lay up food for the winter."
     },
     {
-      "word": "proud",
-      "type": "adj",
-      "meaning": "happy about something good you did",
-      "example": "I am proud of myself."
+      "word": "recommend",
+      "type": "v",
+      "meaning": "to say that something is a good idea",
+      "example": "...and recommend you to do the same."
+    },
+    {
+      "word": "plenty",
+      "type": "n",
+      "meaning": "a lot; more than enough",
+      "example": "We have got plenty of food at present."
+    },
+    {
+      "word": "store",
+      "type": "n",
+      "meaning": "things saved to use later",
+      "example": "...corn and grain from the stores they had collected."
+    },
+    {
+      "word": "necessity",
+      "type": "n",
+      "meaning": "a time when you really need something",
+      "example": "It is best to prepare for the days of necessity."
     }
   ],
   "grammar": [
@@ -95,6 +95,10 @@
         {
           "type": "p",
           "text": "Lesson 1 showed habits and facts. Lesson 2 adds questions, the main way we talk with other people about routines."
+        },
+        {
+          "type": "p",
+          "text": "In the fable, the Grasshopper asks short questions with no subject: “Why not come and chat with me?” “Why bother about winter?” In everyday English we usually make full questions with do / does."
         },
         {
           "type": "p",
@@ -108,15 +112,15 @@
           ],
           "rows": [
             [
-              "Does Mutesi work hard?",
-              "Yes, she does."
+              "Does the Ant work hard?",
+              "Yes, he does."
             ],
             [
-              "Does Bisi work hard?",
-              "No, he doesn't."
+              "Does the Grasshopper work hard?",
+              "No, he doesn’t."
             ],
             [
-              "Do the animals live in the same tree?",
+              "Do the ants share their food?",
               "Yes, they do."
             ]
           ]
@@ -128,18 +132,18 @@
         {
           "type": "list",
           "items": [
-            "\"Why do you work so hard?\"",
-            "\"Where does Mutesi live?\" (She lives in a tall tree.)",
-            "\"What does Bisi eat?\" (He eats bananas.)"
+            "“Why do you work so hard?”",
+            "“What does the Ant carry?” (He carries an ear of corn.)",
+            "“Where does he take it?” (He takes it to the nest.)"
           ]
         },
         {
           "type": "p",
-          "text": "Questions with be do not use do / does: \"Is that shelter yours now?\" \"Are you cold?\""
+          "text": "Questions with be do not use do / does: “Is the Grasshopper hungry?” “Are you ready for winter?”"
         },
         {
           "type": "p",
-          "text": "Frequency words go before the main verb but after be: \"The rainy season always comes.\" \"Bisi is often lazy.\""
+          "text": "Frequency words go before the main verb but after be: “Winter always comes.” “The Grasshopper is often lazy.”"
         }
       ]
     },
@@ -148,56 +152,52 @@
       "blocks": [
         {
           "type": "p",
-          "text": "These modals help us talk about the future, about how sure we are, and about asking politely."
+          "text": "These modals help us talk about the future, about how sure we are, and about asking politely. The examples are HABLO sentences about the fable."
         },
         {
           "type": "table",
           "head": [
             "Modal",
             "Meaning",
-            "From the story"
+            "About the story"
           ],
           "rows": [
             [
               "might / may",
               "possibility (maybe yes, maybe no)",
-              "\"It might not rain for many weeks.\" · \"It may rain soon.\""
+              "“Winter might be long this year.” · “We may not find food in winter.”"
             ],
             [
               "will",
-              "prediction or decision about the future",
-              "\"Next dry season, I will start early.\""
+              "prediction about the future",
+              "“Winter will come.”"
             ],
             [
               "will",
               "a promise or an offer",
-              "\"I will help you tomorrow.\""
+              "“I will share my corn with you.”"
             ],
             [
-              "won't (will not)",
+              "won’t (will not)",
               "negative prediction",
-              "\"Maybe I won't need one at all.\""
+              "“I won’t need food until winter,” thinks the Grasshopper."
             ],
             [
               "would",
               "a very polite request",
-              "\"Would you let me come into your nest?\""
+              "“Would you give me some food, please?”"
             ],
             [
               "could",
               "a polite request for permission",
-              "\"Could I stay with you tonight?\""
+              "“Could I stay with you this winter?”"
             ],
             [
               "can",
               "ability (from Lesson 1)",
-              "\"I can show you how to make a shelter.\""
+              "“The Ant can carry a heavy ear of corn.”"
             ]
           ]
-        },
-        {
-          "type": "p",
-          "text": "How sure are you?"
         },
         {
           "type": "table",
@@ -226,7 +226,7 @@
         },
         {
           "type": "p",
-          "text": "The three rules from Lesson 1 still apply: modal + base verb, no to, and no -s (\"She will help\", not will helps)."
+          "text": "The three rules from Lesson 1 still apply: modal + base verb, no to, and no -s (“She will help”, not will helps)."
         }
       ]
     },
@@ -293,14 +293,15 @@
         {
           "type": "list",
           "items": [
-            "Possessive pronoun: \"This nest is mine.\" (= my nest) \"Is that shelter yours?\" (= your shelter) \"I will build mine later.\" (= my nest)",
-            "Reflexive, action to yourself: \"I am proud of myself.\" \"Prepare yourself today.\"",
-            "Reflexive, with no help: \"She does everything herself.\" \"I build it myself.\""
+            "Reflexive, from the fable: “the Grasshopper ... found itself dying of hunger.” (the Grasshopper found the Grasshopper)",
+            "Possessive adjective, from the fable: “to its heart’s content”, “the Ant went on its way”.",
+            "Possessive pronoun: “This corn is ours,” say the ants. “Is that food yours?” (= your food)",
+            "Reflexive, with no help: “The Ant carries the corn himself.” “Prepare yourself for winter.”"
           ]
         },
         {
           "type": "note",
-          "text": "Possessive pronouns never take an apostrophe: yours, hers, ours, theirs (not your's, her's). Say himself and themselves, not hisself or theirselves."
+          "text": "Possessive pronouns never take an apostrophe: yours, hers, ours, theirs (not your’s, her’s). Say himself and themselves, not hisself or theirselves."
         }
       ]
     }
@@ -313,39 +314,39 @@
       "kind": "rewrite",
       "items": [
         {
-          "prompt": "Mutesi / live / in a tall tree?",
+          "prompt": "the Grasshopper / sing / all day?",
           "answers": [
-            "Does Mutesi live in a tall tree?"
+            "Does the Grasshopper sing all day?"
           ]
         },
         {
-          "prompt": "Bisi / work / hard?",
+          "prompt": "the Ant / work / hard?",
           "answers": [
-            "Does Bisi work hard?"
+            "Does the Ant work hard?"
           ]
         },
         {
-          "prompt": "What / Bisi / eat?",
+          "prompt": "What / the Ant / carry?",
           "answers": [
-            "What does Bisi eat?"
+            "What does the Ant carry?"
           ]
         },
         {
-          "prompt": "Where / Mutesi / get / the grass?",
+          "prompt": "Where / the Ant / take / the corn?",
           "answers": [
-            "Where does Mutesi get the grass?"
+            "Where does the Ant take the corn?"
           ]
         },
         {
-          "prompt": "you / finish / your homework early?",
+          "prompt": "you / save / money for the future?",
           "answers": [
-            "Do you finish your homework early?"
+            "Do you save money for the future?"
           ]
         },
         {
-          "prompt": "Why / the monkey / laugh?",
+          "prompt": "Why / the Grasshopper / feel / hungry?",
           "answers": [
-            "Why does the monkey laugh?"
+            "Why does the Grasshopper feel hungry?"
           ]
         }
       ]
@@ -357,7 +358,7 @@
       "kind": "choose",
       "items": [
         {
-          "prompt": "Look at those dark clouds. It ___ rain soon, I'm sure.",
+          "prompt": "Look at those dark clouds. It ___ rain soon, I’m sure.",
           "options": [
             "will",
             "would"
@@ -365,7 +366,7 @@
           "answer": 0
         },
         {
-          "prompt": "I'm not sure, but I ___ visit my uncle on Sunday.",
+          "prompt": "I’m not sure, but I ___ visit my uncle on Sunday.",
           "options": [
             "might",
             "must"
@@ -373,7 +374,7 @@
           "answer": 0
         },
         {
-          "prompt": "\"___ you like some tea?\" \"Yes, please.\"",
+          "prompt": "“___ you like some tea?” “Yes, please.”",
           "options": [
             "Would",
             "Will"
@@ -381,7 +382,7 @@
           "answer": 0
         },
         {
-          "prompt": "\"___ I use your phone, please?\"",
+          "prompt": "“___ I use your phone, please?”",
           "options": [
             "Could",
             "Might"
@@ -389,7 +390,7 @@
           "answer": 0
         },
         {
-          "prompt": "Don't worry. I ___ help you with your project. I promise.",
+          "prompt": "Don’t worry. I ___ help you with your project. I promise.",
           "options": [
             "will",
             "may not"
@@ -397,7 +398,7 @@
           "answer": 0
         },
         {
-          "prompt": "Bisi ___ need a nest, he thinks.",
+          "prompt": "The Grasshopper thinks he ___ need food until winter.",
           "options": [
             "won't",
             "can't"
@@ -413,7 +414,7 @@
           "answer": 0
         },
         {
-          "prompt": "\"___ you speak more slowly, please?\"",
+          "prompt": "“___ you speak more slowly, please?”",
           "options": [
             "Could",
             "Must"
@@ -425,11 +426,11 @@
     {
       "id": "C",
       "title": "Possessive pronouns",
-      "instructions": "Replace the words in brackets with one word.",
+      "instructions": "Complete the second sentence with one word.",
       "kind": "fill",
       "items": [
         {
-          "prompt": "This book is ___. (my book)",
+          "prompt": "This book is my book. → This book is ___.",
           "blanks": [
             [
               "mine"
@@ -437,7 +438,7 @@
           ]
         },
         {
-          "prompt": "Is this bag ___? (your bag)",
+          "prompt": "Is this bag your bag? → Is this bag ___?",
           "blanks": [
             [
               "yours"
@@ -445,15 +446,7 @@
           ]
         },
         {
-          "prompt": "The nest is ___. (Mutesi's nest)",
-          "blanks": [
-            [
-              "hers"
-            ]
-          ]
-        },
-        {
-          "prompt": "The shelter is ___. (Bisi's shelter)",
+          "prompt": "The corn is the Ant’s corn. → The corn is ___.",
           "blanks": [
             [
               "his"
@@ -461,7 +454,15 @@
           ]
         },
         {
-          "prompt": "That house is ___. (our house)",
+          "prompt": "The bag is Mary’s bag. → The bag is ___.",
+          "blanks": [
+            [
+              "hers"
+            ]
+          ]
+        },
+        {
+          "prompt": "That house is our house. → That house is ___.",
           "blanks": [
             [
               "ours"
@@ -469,7 +470,7 @@
           ]
         },
         {
-          "prompt": "Those bananas are ___. (the monkeys' bananas)",
+          "prompt": "The stores are the ants’ stores. → The stores are ___.",
           "blanks": [
             [
               "theirs"
@@ -485,15 +486,16 @@
       "kind": "fill",
       "items": [
         {
-          "prompt": "Mutesi builds her nest ___.",
+          "prompt": "In winter, the Grasshopper finds ___ without food.",
           "blanks": [
             [
-              "herself"
+              "himself",
+              "itself"
             ]
           ]
         },
         {
-          "prompt": "Bisi is proud of ___.",
+          "prompt": "The Ant carries the corn ___.",
           "blanks": [
             [
               "himself"
@@ -501,7 +503,7 @@
           ]
         },
         {
-          "prompt": "\"Children, please help ___ to some water.\"",
+          "prompt": "“Children, please help ___ to some water.”",
           "blanks": [
             [
               "yourselves"
@@ -517,7 +519,7 @@
           ]
         },
         {
-          "prompt": "The animals prepare ___ for the rainy season.",
+          "prompt": "The ants prepare ___ for the winter.",
           "blanks": [
             [
               "themselves"
@@ -525,7 +527,7 @@
           ]
         },
         {
-          "prompt": "\"Be careful! You might hurt ___.\"",
+          "prompt": "“Be careful! You might hurt ___.”",
           "blanks": [
             [
               "yourself",
@@ -538,105 +540,105 @@
   ],
   "quiz": [
     {
-      "q": "What kind of animal is Mutesi?",
+      "q": "What season is it at the start of the story?",
       "options": [
-        "A monkey",
-        "A weaverbird",
-        "A deer"
+        "Winter",
+        "Summer",
+        "The rainy season"
       ],
       "answer": 1
     },
     {
-      "q": "What does Mutesi make her nest from?",
+      "q": "What is the Grasshopper doing?",
       "options": [
-        "Long pieces of grass",
-        "Big leaves",
-        "Small stones"
+        "Working hard",
+        "Hopping and singing",
+        "Sleeping"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the Ant carry?",
+      "options": [
+        "A leaf",
+        "An ear of corn",
+        "A stone"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the Grasshopper want the Ant to do?",
+      "options": [
+        "Come and chat with him",
+        "Sing a song",
+        "Give him food"
       ],
       "answer": 0
     },
     {
-      "q": "Who helps Mutesi build her nest?",
+      "q": "Why does the Ant work so hard?",
       "options": [
-        "Bisi",
-        "Her family",
-        "Nobody, she does it herself"
+        "To build a house",
+        "To sell the corn",
+        "To lay up food for the winter"
       ],
       "answer": 2
     },
     {
-      "q": "What does Bisi do every afternoon?",
+      "q": "What does the Grasshopper say about food?",
       "options": [
-        "He builds a shelter",
-        "He watches Mutesi and laughs",
-        "He flies to the field"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "What does Bisi say about the rain?",
-      "options": [
-        "It might not rain for many weeks",
-        "It will rain today",
-        "He loves the rain"
+        "There is plenty now",
+        "There is no food",
+        "He has a big store"
       ],
       "answer": 0
     },
     {
-      "q": "When does Bisi want to build a home?",
+      "q": "What does the Ant do after the conversation?",
       "options": [
-        "Today",
-        "Later",
-        "Never"
+        "He stops and sings",
+        "He goes on with his work",
+        "He gives away his corn"
       ],
       "answer": 1
     },
     {
-      "q": "What happens one afternoon?",
+      "q": "What happens to the Grasshopper in winter?",
       "options": [
-        "The sun shines",
-        "Dark clouds come and the rain begins",
-        "Mutesi leaves the tree"
+        "He finds a new home",
+        "He sleeps all winter",
+        "He has no food and is dying of hunger"
       ],
-      "answer": 1
+      "answer": 2
     },
     {
-      "q": "Why can't Bisi stay in the nest?",
+      "q": "What does he see the ants doing?",
       "options": [
-        "Mutesi is angry",
-        "The nest is too small for him",
-        "The nest is wet"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "What does Mutesi offer to do?",
-      "options": [
-        "Give him her nest",
-        "Show him how to make a shelter",
-        "Find him bananas"
-      ],
-      "answer": 1
-    },
-    {
-      "q": "What does Bisi promise at the end?",
-      "options": [
-        "To start early next dry season",
-        "To leave the tree",
-        "To build a nest for Mutesi"
+        "Sharing corn and grain from their stores",
+        "Singing in the field",
+        "Looking for food"
       ],
       "answer": 0
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Never sing in summer",
+        "It is best to prepare for the days of necessity",
+        "Ants are not friendly"
+      ],
+      "answer": 1
     }
   ],
   "speaking": {
     "seconds": 45,
-    "prompt": "Tell the story of Mutesi and Bisi in your own words. Then say: what will you do this week to prepare for your future?",
+    "prompt": "Tell the fable of the Ant and the Grasshopper in your own words. Then say: what will you do this week to prepare for your future?",
     "mustUse": [
       "at least one simple present question or short answer",
       "at least three different modals (one of might / may, one of will / won't, one of would / could)",
       "at least one possessive pronoun and one reflexive pronoun"
     ],
-    "modelAnswer": "Mutesi is a weaverbird. Every day in the dry season, she builds her nest herself. Bisi the monkey doesn't work. He laughs and says it might not rain, so he will build his home later. Then the rain comes. Bisi asks, could I stay in your nest? But the nest is hers and it is too small. The next day, she helps him, and he builds a shelter of his own. What do I learn from this story? I learn that I should prepare early. This week, I will study English every evening, and I might join a speaking club. I want to be proud of myself.",
+    "modelAnswer": "In summer, the Grasshopper sings and hops all day. The Ant works hard. He carries corn to his nest, because he wants food for the winter. The Grasshopper asks, why do you work so hard? He thinks winter won’t come soon. But winter comes, and the Grasshopper has no food. The ants have their own food, and the food is theirs. What do I learn from this story? I learn that I should prepare early. This week, I will study English every evening, and I might join a speaking club. I want to be proud of myself one day.",
     "passMark": 12,
     "rubric": [
       {

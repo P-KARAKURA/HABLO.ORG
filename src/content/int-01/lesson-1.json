@@ -2,91 +2,278 @@
   "id": "int-01-l1",
   "course": "int-01",
   "number": 1,
-  "title": "The Deer and the Tiger",
-  "summary": "Simple present for habits and facts, five modal verbs (can, could, must, should, may), and subject pronouns, object pronouns and possessive adjectives.",
-  "moral": "Be kind, but be wise.",
+  "title": "The Lion, the Fox, and the Beasts",
+  "summary": "An authentic Aesop fable. Simple present for habits and facts, five modal verbs (can, could, must, should, may), and subject pronouns, object pronouns and possessive adjectives.",
+  "moral": "It is easier to get into the enemy’s toils than out again.",
   "warmup": [
-    "Who gives you good advice? Do you always listen to it?",
-    "Is it always good to help a stranger? Why or why not?"
+    "Do you always trust people who say kind words? Why or why not?",
+    "How do you know when something is dangerous?"
   ],
   "story": {
-    "title": "The Deer and the Tiger",
+    "title": "The Lion, the Fox, and the Beasts",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
     "paragraphs": [
-      "Kalisa is a young deer. She lives near a big forest with her mother and the other deer of the herd. Every morning, they walk to the river together. They drink the cool water and they eat the green grass by the river.",
-      "Kalisa's mother always says, \"You must stay with the herd. You should never walk alone in the forest. A tiger lives there.\"",
-      "Kalisa loves her mother, but she does not always listen to her. She can run very fast, and she thinks, \"No animal can catch me.\"",
-      "One morning, Kalisa hears a sad voice in the trees. \"Help me, please! Can you help me?\" She looks, and she sees a tiger. He lies on the ground. His eyes are tired and his voice is weak.",
-      "\"I am old and sick,\" the tiger says. \"I cannot hunt anymore. Could you bring me some water? Then you may drink from my part of the river.\"",
-      "Kalisa feels sorry for him. She wants to help. But she remembers her mother's words. \"I can bring you water,\" she says, \"but I must not come close to you. My mother says I should stay far from tigers.\"",
-      "\"Your mother is wrong,\" says the tiger. \"Look at me. I am weak. I can't hurt you. Come closer. We can be friends.\"",
-      "Kalisa takes one step. Then she sees his claws. They are long and sharp, and they move slowly in the grass. Suddenly the tiger jumps! But Kalisa is fast. She runs and runs, and the tiger cannot catch her.",
-      "That evening, Kalisa tells her mother everything. Her mother holds her close. \"You have a kind heart,\" she says. \"Kindness is good. But you must also be wise. We should help others, but we should always use our eyes and our heads.\"",
-      "Now Kalisa still runs fast. But she listens, too."
+      "The Lion once gave out that he was sick unto death and summoned the animals to come and hear his last Will and Testament. So the Goat came to the Lion’s cave, and stopped there listening for a long time. Then a Sheep went in, and before she came out a Calf came up to receive the last wishes of the Lord of the Beasts. But soon the Lion seemed to recover, and came to the mouth of his cave, and saw the Fox, who had been waiting outside for some time. “Why do you not come to pay your respects to me?” said the Lion to the Fox.",
+      "“I beg your Majesty’s pardon,” said the Fox, “but I noticed the track of the animals that have already come to you; and while I see many hoof-marks going in, I see none coming out. Till the animals that have entered your cave come out again I prefer to remain in the open air.”"
     ],
-    "moral": "Be kind, but be wise. Good advice can save your life."
+    "moral": "It is easier to get into the enemy’s toils than out again.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Lion says he is very sick. He asks all the animals to come to his cave, because he wants to tell them his last wishes. The Goat goes in. Then the Sheep goes in, and then the Calf. None of them comes out.",
+      "Soon the Lion feels better, and he comes to the door of his cave. He sees the Fox outside. “Why don’t you come in and visit me?” he asks.",
+      "“I am sorry, Your Majesty,” says the Fox. “I see many footprints. They all go into your cave, but no footprints come out. I prefer to wait here, outside.” The Fox uses his eyes, and he stays safe."
+    ]
   },
   "vocabulary": [
-    { "word": "herd", "type": "n", "meaning": "a big group of animals that live together", "example": "...the other deer of the herd." },
-    { "word": "forest", "type": "n", "meaning": "a large area with many trees", "example": "You should never walk alone in the forest." },
-    { "word": "hunt", "type": "v", "meaning": "to chase and catch animals for food", "example": "I cannot hunt anymore." },
-    { "word": "weak", "type": "adj", "meaning": "not strong", "example": "His voice is weak." },
-    { "word": "stranger", "type": "n", "meaning": "a person or animal you do not know", "example": "Is it always good to help a stranger?" },
-    { "word": "feel sorry for", "type": "v", "meaning": "to feel sad for someone who has a problem", "example": "Kalisa feels sorry for him." },
-    { "word": "claws", "type": "n", "meaning": "the sharp nails of an animal", "example": "Then she sees his claws." },
-    { "word": "sharp", "type": "adj", "meaning": "able to cut easily", "example": "They are long and sharp." },
-    { "word": "suddenly", "type": "adv", "meaning": "quickly and without warning", "example": "Suddenly the tiger jumps!" },
-    { "word": "wise", "type": "adj", "meaning": "able to make good decisions", "example": "You must also be wise." }
+    {
+      "word": "summon",
+      "type": "v",
+      "meaning": "to order someone to come to you",
+      "example": "...summoned the animals to come and hear his last Will and Testament."
+    },
+    {
+      "word": "cave",
+      "type": "n",
+      "meaning": "a big hole in the side of a hill or rock",
+      "example": "So the Goat came to the Lion’s cave."
+    },
+    {
+      "word": "Will (and Testament)",
+      "type": "n",
+      "meaning": "a paper that says who gets your things when you die",
+      "example": "...hear his last Will and Testament."
+    },
+    {
+      "word": "recover",
+      "type": "v",
+      "meaning": "to become well again after being sick",
+      "example": "But soon the Lion seemed to recover."
+    },
+    {
+      "word": "pay your respects",
+      "type": "phrase",
+      "meaning": "to visit someone to show you respect them",
+      "example": "“Why do you not come to pay your respects to me?”"
+    },
+    {
+      "word": "beg your pardon",
+      "type": "phrase",
+      "meaning": "a very polite way to say sorry",
+      "example": "I beg your Majesty’s pardon."
+    },
+    {
+      "word": "track",
+      "type": "n",
+      "meaning": "marks on the ground where people or animals walked",
+      "example": "I noticed the track of the animals."
+    },
+    {
+      "word": "hoof-marks",
+      "type": "n",
+      "meaning": "footprints of animals like goats, sheep and cows",
+      "example": "I see many hoof-marks going in."
+    },
+    {
+      "word": "prefer",
+      "type": "v",
+      "meaning": "to like one thing more than another",
+      "example": "I prefer to remain in the open air."
+    },
+    {
+      "word": "enemy",
+      "type": "n",
+      "meaning": "someone who wants to hurt you",
+      "example": "It is easier to get into the enemy’s toils than out again."
+    }
   ],
   "grammar": [
     {
       "title": "Simple present",
       "blocks": [
-        { "type": "p", "text": "We use the simple present for habits (things we do again and again) and facts (things that are always true)." },
-        { "type": "list", "items": ["Habit: \"Every morning, they walk to the river together.\"", "Fact: \"A tiger lives there.\""] },
-        { "type": "p", "text": "Form. With I / you / we / they, use the base verb. With he / she / it, add -s or -es." },
-        { "type": "table", "head": ["Subject", "Positive", "Negative", "Question"], "rows": [
-          ["I / you / we / they", "They drink the water.", "They do not (don't) drink the water.", "Do they drink the water?"],
-          ["he / she / it", "She runs fast.", "She does not (doesn't) listen.", "Does she listen?"]
-        ] },
-        { "type": "p", "text": "Spelling of -s. Most verbs add -s (lives, loves). Verbs ending in -s, -sh, -ch, -x, -o add -es (watches, goes). Consonant + y becomes -ies (cry, cries). Have becomes has." },
-        { "type": "note", "text": "After does or doesn't, the verb has no -s: \"She does not always listen\" (not listens)." },
-        { "type": "p", "text": "Time words that go with the simple present: always, usually, often, sometimes, never, every morning, every day." }
+        {
+          "type": "p",
+          "text": "We use the simple present for habits (things we do again and again) and facts (things that are always true)."
+        },
+        {
+          "type": "p",
+          "text": "Aesop tells the story in the past (said, came, went). But the characters speak in the simple present, and the moral is in the simple present because it is always true:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "“I see many hoof-marks going in.”",
+            "“I prefer to remain in the open air.”",
+            "“Why do you not come to pay your respects to me?”",
+            "Moral: “It is easier to get into the enemy’s toils than out again.”"
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Form. With I / you / we / they, use the base verb. With he / she / it, add -s or -es."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Subject",
+            "Positive",
+            "Negative",
+            "Question"
+          ],
+          "rows": [
+            [
+              "I / you / we / they",
+              "I see the tracks.",
+              "I do not (don’t) go in.",
+              "Do you see the tracks?"
+            ],
+            [
+              "he / she / it",
+              "The Fox waits outside.",
+              "He does not (doesn’t) go in.",
+              "Does the Lion tell the truth?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Spelling of -s. Most verbs add -s (sees, waits). Verbs ending in -s, -sh, -ch, -x, -o add -es (watches, goes). Consonant + y becomes -ies (try, tries). Have becomes has."
+        },
+        {
+          "type": "note",
+          "text": "After does or doesn’t, the verb has no -s: “The Fox does not go in” (not goes)."
+        },
+        {
+          "type": "p",
+          "text": "Time words that go with the simple present: always, usually, often, sometimes, never, every morning, every day."
+        }
       ]
     },
     {
       "title": "Modal verbs: can, could, must, should, may",
       "blocks": [
-        { "type": "p", "text": "Modal verbs add meaning to the main verb: ability, permission, obligation or advice." },
-        { "type": "table", "head": ["Modal", "Meaning", "From the story"], "rows": [
-          ["can", "ability", "\"She can run very fast.\""],
-          ["can / could", "request (could is more polite)", "\"Can you help me?\" · \"Could you bring me some water?\""],
-          ["cannot (can't)", "no ability", "\"I cannot hunt anymore.\""],
-          ["may", "permission (formal)", "\"Then you may drink from my part of the river.\""],
-          ["must", "strong obligation, a rule", "\"You must stay with the herd.\""],
-          ["must not", "it is not allowed", "\"I must not come close to you.\""],
-          ["should", "advice, the right thing to do", "\"We should help others.\""]
-        ] },
-        { "type": "p", "text": "Three rules for every modal:" },
-        { "type": "list", "items": [
-          "Modal + base verb, with no to: \"She can run\" (not can to run).",
-          "No -s with he / she / it: \"She can run\" (not cans), \"He must stay\" (not musts).",
-          "Make the negative with not and the question by moving the modal first: \"You should not go.\" \"Should I go?\""
-        ] }
+        {
+          "type": "p",
+          "text": "Modal verbs add meaning to the main verb: ability, permission, obligation or advice. The examples below are HABLO sentences about the fable."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Modal",
+            "Meaning",
+            "About the story"
+          ],
+          "rows": [
+            [
+              "can",
+              "ability",
+              "“The Fox can see the tracks.”"
+            ],
+            [
+              "can / could",
+              "request (could is more polite)",
+              "“Can you come in?” · “Could you come closer, please?”"
+            ],
+            [
+              "cannot (can’t)",
+              "no ability",
+              "“The animals inside cannot come out.”"
+            ],
+            [
+              "may",
+              "permission (formal)",
+              "“May I wait outside, Your Majesty?”"
+            ],
+            [
+              "must",
+              "strong obligation, a rule",
+              "“You must look before you go in.”"
+            ],
+            [
+              "must not",
+              "it is not allowed",
+              "“You must not trust every kind word.”"
+            ],
+            [
+              "should",
+              "advice, the right thing to do",
+              "“The Goat should look at the tracks.”"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Three rules for every modal:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Modal + base verb, with no to: \"She can run\" (not can to run).",
+            "No -s with he / she / it: \"She can run\" (not cans), \"He must stay\" (not musts).",
+            "Make the negative with not and the question by moving the modal first: \"You should not go.\" \"Should I go?\""
+          ]
+        }
       ]
     },
     {
       "title": "Personal pronouns",
       "blocks": [
-        { "type": "table", "head": ["Subject", "Object", "Possessive adjective"], "rows": [
-          ["I", "me", "my"], ["you", "you", "your"], ["he", "him", "his"], ["she", "her", "her"],
-          ["it", "it", "its"], ["we", "us", "our"], ["they", "them", "their"]
-        ] },
-        { "type": "list", "items": [
-          "A subject pronoun does the action and comes before the verb: \"She looks, and she sees a tiger.\"",
-          "An object pronoun comes after a verb or a preposition: \"Kalisa feels sorry for him.\" \"Her mother holds her close.\"",
-          "A possessive adjective comes before a noun: \"His eyes are tired.\" \"Your mother is wrong.\""
-        ] },
-        { "type": "note", "text": "Its (no apostrophe) shows possession: \"The deer drinks with its herd.\" It's means it is." }
+        {
+          "type": "table",
+          "head": [
+            "Subject",
+            "Object",
+            "Possessive adjective"
+          ],
+          "rows": [
+            [
+              "I",
+              "me",
+              "my"
+            ],
+            [
+              "you",
+              "you",
+              "your"
+            ],
+            [
+              "he",
+              "him",
+              "his"
+            ],
+            [
+              "she",
+              "her",
+              "her"
+            ],
+            [
+              "it",
+              "it",
+              "its"
+            ],
+            [
+              "we",
+              "us",
+              "our"
+            ],
+            [
+              "they",
+              "them",
+              "their"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "A subject pronoun does the action and comes before the verb: “I see many hoof-marks.” “Before she came out...”",
+            "An object pronoun comes after a verb or a preposition: “pay your respects to me”, “the animals that have already come to you”.",
+            "A possessive adjective comes before a noun: “his last Will”, “his cave”, “your cave”."
+          ]
+        },
+        {
+          "type": "note",
+          "text": "Its (no apostrophe) shows possession: “The cave has its secrets.” It’s means it is."
+        }
       ]
     }
   ],
@@ -97,14 +284,74 @@
       "instructions": "Write the correct form of the verb.",
       "kind": "fill",
       "items": [
-        { "prompt": "Kalisa ___ (live) near a big forest.", "blanks": [["lives"]] },
-        { "prompt": "The deer ___ (drink) at the river every morning.", "blanks": [["drink"]] },
-        { "prompt": "The tiger ___ (watch) the deer from the trees.", "blanks": [["watches"]] },
-        { "prompt": "Kalisa ___ (not / listen) to her mother at first.", "blanks": [["does not listen", "doesn't listen"]] },
-        { "prompt": "___ the tiger ___ (tell) the truth?", "blanks": [["does"], ["tell"]] },
-        { "prompt": "Her mother ___ (have) a lot of experience.", "blanks": [["has"]] },
-        { "prompt": "We ___ (not / walk) alone at night.", "blanks": [["do not walk", "don't walk"]] },
-        { "prompt": "A baby deer ___ (cry) when it is hungry.", "blanks": [["cries"]] }
+        {
+          "prompt": "The Lion ___ (live) in a cave.",
+          "blanks": [
+            [
+              "lives"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox ___ (watch) the cave from outside.",
+          "blanks": [
+            [
+              "watches"
+            ]
+          ]
+        },
+        {
+          "prompt": "Many animals ___ (go) into the cave.",
+          "blanks": [
+            [
+              "go"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox ___ (not / go) in.",
+          "blanks": [
+            [
+              "does not go",
+              "doesn't go"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ the Lion ___ (tell) the truth?",
+          "blanks": [
+            [
+              "does"
+            ],
+            [
+              "tell"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox ___ (see) many hoof-marks.",
+          "blanks": [
+            [
+              "sees"
+            ]
+          ]
+        },
+        {
+          "prompt": "“I ___ (prefer) to stay in the open air.”",
+          "blanks": [
+            [
+              "prefer"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lion ___ (try) to catch the Fox.",
+          "blanks": [
+            [
+              "tries"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -113,14 +360,70 @@
       "instructions": "Choose the best word.",
       "kind": "choose",
       "items": [
-        { "prompt": "Kalisa ___ run faster than many animals.", "options": ["can", "must"], "answer": 0 },
-        { "prompt": "\"___ you open the window, please?\"", "options": ["Could", "Must"], "answer": 0 },
-        { "prompt": "Children ___ listen to good advice.", "options": ["should", "can't"], "answer": 0 },
-        { "prompt": "You ___ cross the road when the light is red.", "options": ["must not", "can"], "answer": 0 },
-        { "prompt": "\"___ I sit here?\" \"Yes, of course.\"", "options": ["May", "Should"], "answer": 0 },
-        { "prompt": "The old tiger ___ hunt anymore.", "options": ["can't", "must"], "answer": 0 },
-        { "prompt": "You look tired. You ___ go to bed early.", "options": ["should", "may not"], "answer": 0 },
-        { "prompt": "Students ___ bring their ID card to the exam. It is the rule.", "options": ["must", "could"], "answer": 0 }
+        {
+          "prompt": "The Fox ___ see the tracks clearly.",
+          "options": [
+            "can",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "“___ you come closer, please?” says the Lion.",
+          "options": [
+            "Could",
+            "Must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We ___ look carefully before we trust someone.",
+          "options": [
+            "should",
+            "can't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "“You ___ go into the cave! It is dangerous.”",
+          "options": [
+            "must not",
+            "can"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "“___ I wait here, Your Majesty?” “Yes, you may.”",
+          "options": [
+            "May",
+            "Should"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The animals inside the cave ___ come out.",
+          "options": [
+            "can't",
+            "must"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You look tired. You ___ go to bed early.",
+          "options": [
+            "should",
+            "may not"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Students ___ bring their ID card to the exam. It is the rule.",
+          "options": [
+            "must",
+            "could"
+          ],
+          "answer": 0
+        }
       ]
     },
     {
@@ -129,14 +432,71 @@
       "instructions": "Complete with a pronoun or possessive adjective.",
       "kind": "fill",
       "items": [
-        { "prompt": "Kalisa loves ___ mother.", "blanks": [["her"]] },
-        { "prompt": "The tiger asks Kalisa to help ___.", "blanks": [["him"]] },
-        { "prompt": "Kalisa says, \"___ can bring you water.\"", "blanks": [["I"]] },
-        { "prompt": "The deer go to the river with ___ babies.", "blanks": [["their"]] },
-        { "prompt": "\"Mother, can you help ___?\" asks Kalisa.", "blanks": [["me"]] },
-        { "prompt": "The tiger shows ___ claws.", "blanks": [["his"]] },
-        { "prompt": "Kalisa and her mother walk home. ___ are happy.", "blanks": [["they"]] },
-        { "prompt": "\"Our teacher is kind. We like ___ very much.\"", "blanks": [["him", "her"]] }
+        {
+          "prompt": "The Lion lives in ___ cave.",
+          "blanks": [
+            [
+              "his"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lion asks the Fox to visit ___.",
+          "blanks": [
+            [
+              "him"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox says, “___ prefer to stay outside.”",
+          "blanks": [
+            [
+              "I"
+            ]
+          ]
+        },
+        {
+          "prompt": "The animals leave ___ homes to see the Lion.",
+          "blanks": [
+            [
+              "their"
+            ]
+          ]
+        },
+        {
+          "prompt": "“Why don’t you come to ___?” asks the Lion.",
+          "blanks": [
+            [
+              "me"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Sheep goes in, but ___ does not come out.",
+          "blanks": [
+            [
+              "she"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Fox and his friends are safe. ___ stay outside.",
+          "blanks": [
+            [
+              "they"
+            ]
+          ]
+        },
+        {
+          "prompt": "“Our teacher is kind. We like ___ very much.”",
+          "blanks": [
+            [
+              "him",
+              "her"
+            ]
+          ]
+        }
       ]
     },
     {
@@ -145,42 +505,180 @@
       "instructions": "Write the correct sentence.",
       "kind": "correct",
       "items": [
-        { "prompt": "She run very fast.", "answers": ["She runs very fast."] },
-        { "prompt": "The tiger can hunts.", "answers": ["The tiger can hunt."] },
-        { "prompt": "You should to listen to your mother.", "answers": ["You should listen to your mother."] },
-        { "prompt": "Does Kalisa listens to her mother?", "answers": ["Does Kalisa listen to her mother?"] },
-        { "prompt": "Him is old and sick.", "answers": ["He is old and sick."] },
-        { "prompt": "Kalisa feels sorry for he.", "answers": ["Kalisa feels sorry for him."] }
+        {
+          "prompt": "The Fox see the tracks.",
+          "answers": [
+            "The Fox sees the tracks."
+          ]
+        },
+        {
+          "prompt": "The Lion can catches the Fox.",
+          "answers": [
+            "The Lion can catch the Fox."
+          ]
+        },
+        {
+          "prompt": "You should to look at the tracks.",
+          "answers": [
+            "You should look at the tracks."
+          ]
+        },
+        {
+          "prompt": "Does the Fox goes into the cave?",
+          "answers": [
+            "Does the Fox go into the cave?"
+          ]
+        },
+        {
+          "prompt": "Him is very clever.",
+          "answers": [
+            "He is very clever."
+          ]
+        },
+        {
+          "prompt": "The Lion is angry with he.",
+          "answers": [
+            "The Lion is angry with him."
+          ]
+        }
       ]
     }
   ],
   "quiz": [
-    { "q": "Where does Kalisa live?", "options": ["In a village", "Near a big forest", "In the mountains"], "answer": 1 },
-    { "q": "What does the herd do every morning?", "options": ["They walk to the river", "They sleep", "They hunt"], "answer": 0 },
-    { "q": "What is the mother's rule?", "options": ["Run fast", "Stay with the herd", "Talk to tigers"], "answer": 1 },
-    { "q": "Why does Kalisa think she is safe?", "options": ["She is big", "She can run very fast", "The tiger is her friend"], "answer": 1 },
-    { "q": "What does the tiger ask for?", "options": ["Food", "Water", "A place to sleep"], "answer": 1 },
-    { "q": "Why does the tiger say he cannot hunt?", "options": ["He is old and sick", "He is busy", "He is a friend of deer"], "answer": 0 },
-    { "q": "What does Kalisa see that makes her stop?", "options": ["His tired eyes", "His long, sharp claws", "Her mother"], "answer": 1 },
-    { "q": "What happens when the tiger jumps?", "options": ["He catches Kalisa", "Kalisa runs away", "Kalisa fights him"], "answer": 1 },
-    { "q": "How does her mother react?", "options": ["She is angry", "She holds Kalisa close", "She laughs"], "answer": 1 },
-    { "q": "What is the moral?", "options": ["Never help anyone", "Be kind, but be wise", "Run fast every day"], "answer": 1 }
+    {
+      "q": "What does the Lion say about himself?",
+      "options": [
+        "He is hungry",
+        "He is sick and dying",
+        "He is going away"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why does he call the animals?",
+      "options": [
+        "To hear his last wishes",
+        "To have a party",
+        "To play a game"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Which animal goes into the cave first?",
+      "options": [
+        "The Sheep",
+        "The Goat",
+        "The Calf"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where does the Fox wait?",
+      "options": [
+        "Inside the cave",
+        "Outside the cave",
+        "At home"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What happens to the Lion after the animals go in?",
+      "options": [
+        "He dies",
+        "He seems to get better",
+        "He leaves the cave"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the Lion ask the Fox?",
+      "options": [
+        "Why he does not come in",
+        "Where the Goat is",
+        "For some food"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the Fox notice?",
+      "options": [
+        "The Lion’s sharp teeth",
+        "Tracks going in, but none coming out",
+        "A hunter near the cave"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the Fox decide to do?",
+      "options": [
+        "Go into the cave",
+        "Stay in the open air",
+        "Call the Goat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What probably happened to the Goat, the Sheep and the Calf?",
+      "options": [
+        "They went home",
+        "The Lion ate them",
+        "They are sleeping"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Always visit sick friends",
+        "It is easier to get into a trap than out of it",
+        "Foxes are lazy"
+      ],
+      "answer": 1
+    }
   ],
   "speaking": {
     "seconds": 45,
-    "prompt": "Tell the story of Kalisa in your own words. Then say: what should we do when a stranger asks us for help?",
+    "prompt": "Tell the fable of the Lion and the Fox in your own words, in the simple present. Then say: how can we know when a kind invitation is really a trap?",
     "mustUse": [
       "at least three simple present verbs with he / she (-s)",
       "at least two different modals",
       "at least three pronouns"
     ],
-    "modelAnswer": "Kalisa is a young deer. She lives with her mother near a forest, and her mother always tells her: you must stay with the herd. One day, a tiger asks her for water. He says he is old and weak, and he can't hunt. Kalisa wants to help him, but she remembers her mother's advice. Then she sees his sharp claws, and he jumps. She can run fast, so she escapes. I think we should help strangers, but we must be careful. We can help them in a safe way, for example, we can call an adult or help them from a distance.",
+    "modelAnswer": "The Lion says he is very sick, and he asks all the animals to visit him in his cave. The Goat goes in, then the Sheep and the Calf, but they never come out. The Fox waits outside. When the Lion asks him to come in, the Fox says no, because he sees many tracks going in and none coming out. I think we should be careful with kind words. We must look at what people do, not only what they say. If someone asks us to go to a strange place, we can ask a friend first, and we should never go alone.",
     "passMark": 12,
     "rubric": [
-      { "area": "Grammar", "levels": { "5": "Correct -s, modals and pronouns, few mistakes", "3": "Some mistakes but the meaning is clear", "1": "Many mistakes; meaning is often unclear" } },
-      { "area": "Vocabulary", "levels": { "5": "Uses 3 or more story words correctly", "3": "Uses 1 to 2 story words", "1": "Uses very basic words only" } },
-      { "area": "Fluency", "levels": { "5": "Speaks for 40 to 45 seconds with few pauses", "3": "Speaks for 25 to 40 seconds or pauses often", "1": "Speaks for less than 25 seconds" } },
-      { "area": "Content", "levels": { "5": "Retells the story clearly and gives a reason for the opinion", "3": "Retells part of the story or gives an opinion with no reason", "1": "Does not answer the prompt" } }
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
     ]
   }
 }

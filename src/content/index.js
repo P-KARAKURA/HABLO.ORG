@@ -24,7 +24,7 @@ export const courses = [
     code: 'INT-01',
     title: 'Starter: Foundations',
     level: 'Start here',
-    description: 'Two HABLO fables that teach the simple present, modal verbs and pronouns. Everyone starts here.',
+    description: 'Two authentic Aesop fables that teach the simple present, modal verbs and pronouns. Everyone starts here.',
     units: [l1, l2, final],
   },
 ]

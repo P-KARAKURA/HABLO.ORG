@@ -33,7 +33,7 @@ export default function Onboarding() {
         ))}
       </div>
       <div className="mt-6 rounded-xl bg-white p-4 text-sm text-slate-700">
-        You will start with <span className="font-semibold text-forest-900">Starter: Foundations</span>: two HABLO fables, then a short final test. Each lesson takes about 90 minutes, and you can stop and come back any time.
+        You will start with <span className="font-semibold text-forest-900">Starter: Foundations</span>: two Aesop fables, then a short final test. Each lesson takes about 90 minutes, and you can stop and come back any time.
       </div>
       <Button className="mt-6 w-full" disabled={!goal || busy} onClick={finish}>{busy ? <Spinner /> : 'Start learning'}</Button>
     </AuthLayout>

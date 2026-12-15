@@ -33,7 +33,7 @@ export default function Courses() {
       <section className="space-y-3">
         <div>
           <h2 className="text-lg font-bold text-forest-900">HABLO Academy</h2>
-          <p className="text-sm text-slate-600">16 modules, 45 lessons, each with a new HABLO fable. Coming soon.</p>
+          <p className="text-sm text-slate-600">16 modules, 45 lessons, each built on an authentic Aesop fable. Coming soon.</p>
         </div>
         {upcomingModules.map((m) => (
           <Card key={m.number} className="p-0">

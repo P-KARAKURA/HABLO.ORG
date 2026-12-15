@@ -1,6 +1,6 @@
 # HABLO
 
-**Learn. Progress. Succeed.** HABLO teaches English through HABLO's own fables, with a 45-second speaking test and progress tracking. It is built to work well on low-cost Android phones.
+**Learn. Progress. Succeed.** HABLO teaches English through authentic Aesop fables (public-domain Joseph Jacobs translation, 1894), with a 45-second speaking test and progress tracking. It is built to work well on low-cost Android phones.
 
 ## What is in the app
 
@@ -9,7 +9,7 @@
 - **First-time setup**: the learner picks a goal
 - **Home**: "continue where you stopped", lessons done, quiz average, speaking tests
 - **Courses**:
-  - **Starter: Foundations** (INT-01): Lesson 1 *The Deer and the Tiger*, Lesson 2 *The Weaverbird and the Monkey*, then the course review and final test
+  - **Starter: Foundations** (INT-01): Lesson 1 *The Lion, the Fox, and the Beasts*, Lesson 2 *The Ant and the Grasshopper*, then the course review and final test
   - **HABLO Academy**: the 16 modules and 45 lessons of the grammar map, shown as "coming soon"
 - **Lessons** in 7 steps: warm-up, story, words, grammar, practice, quiz, 45-second speaking test. A step opens when the one before is done. Practice and quiz need 75%. Speaking passes at 12 out of 20.
 - **Final test**: review paragraph, 20-question written test (75%), 45-second speaking task
@@ -123,8 +123,8 @@ src/
   App.jsx                 opening screen, sign-in check, and which screen to show
   content/                everything learners read (written by Patrick)
     index.js              courses, the 7 lesson steps, pass mark
-    int-01/lesson-1.json  The Deer and the Tiger
-    int-01/lesson-2.json  The Weaverbird and the Monkey
+    int-01/lesson-1.json  The Lion, the Fox, and the Beasts
+    int-01/lesson-2.json  The Ant and the Grasshopper
     int-01/final.json     course review and final test
     modules.json          the 16 HABLO Academy modules (coming soon)
     goals.js              learning goals

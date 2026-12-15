@@ -10,7 +10,7 @@ export default function Welcome() {
         <FullLogo className="mx-auto w-72 max-w-full" />
         <h1 className="mt-10 text-3xl leading-tight font-bold">Speak English with confidence.</h1>
         <ul className="mt-6 space-y-3 text-forest-100">
-          <li className="flex gap-3"><span className="text-gold-500">●</span> Learn grammar through short HABLO fables</li>
+          <li className="flex gap-3"><span className="text-gold-500">●</span> Learn grammar through Aesop's fables</li>
           <li className="flex gap-3"><span className="text-gold-500">●</span> Practise and take a quiz after every story</li>
           <li className="flex gap-3"><span className="text-gold-500">●</span> Record a 45-second speaking test</li>
           <li className="flex gap-3"><span className="text-gold-500">●</span> Watch your progress grow</li>
