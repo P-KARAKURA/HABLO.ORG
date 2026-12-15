@@ -1,0 +1,617 @@
+{
+  "id": "l12-2",
+  "course": "m12",
+  "number": 2,
+  "title": "Androcles",
+  "summary": "An authentic Aesop fable. Extra-information clauses (with commas); -ing and -ed clauses (the man sitting there, the slave captured ...).",
+  "moral": "Gratitude is the sign of noble souls.",
+  "warmup": [
+    "Have you ever helped someone who later helped you?",
+    "What does gratitude mean to you?"
+  ],
+  "story": {
+    "title": "Androcles",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A slave named Androcles once escaped from his master and fled to the forest. As he was wandering about there he came upon a Lion lying down moaning and groaning. At first he turned to flee, but finding that the Lion did not pursue him, he turned back and went up to him. As he came near, the Lion put out his paw, which was all swollen and bleeding, and Androcles found that a huge thorn had got into it, and was causing all the pain. He pulled out the thorn and bound up the paw of the Lion, who was soon able to rise and lick the hand of Androcles like a dog. Then the Lion took Androcles to his cave, and every day used to bring him meat from which to live. But shortly afterwards both Androcles and the Lion were captured, and the slave was sentenced to be thrown to the Lion, after the latter had been kept without food for several days. The Emperor and all his Court came to see the spectacle, and Androcles was led out into the middle of the arena. Soon the Lion was let loose from his den, and rushed bounding and roaring towards his victim. But as soon as he came near to Androcles he recognised his friend, and fawned upon him, and licked his hands like a friendly dog. The Emperor, surprised at this, summoned Androcles to him, who told him the whole story. Whereupon the slave was pardoned and freed, and the Lion let loose to his native forest."
+    ],
+    "moral": "Gratitude is the sign of noble souls.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "Androcles, who is a slave, runs away into the forest. There he finds a lion lying on the ground, crying in pain. A big thorn, stuck in its paw, is hurting it.",
+      "Androcles, feeling brave, pulls out the thorn. The lion, which is now free of pain, becomes his friend and brings him meat every day.",
+      "Later, both are caught. Androcles, sentenced to death, is thrown to a hungry lion in the arena. But the lion, recognising its old friend, licks his hands. The Emperor, surprised by this, sets them both free. Gratitude is the sign of noble souls."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "slave",
+      "type": "n",
+      "meaning": "a person owned by another and forced to work",
+      "example": "A slave named Androcles"
+    },
+    {
+      "word": "wander",
+      "type": "v",
+      "meaning": "to walk around with no clear direction",
+      "example": "As he was wandering about there"
+    },
+    {
+      "word": "moan",
+      "type": "v",
+      "meaning": "to make a long, low sound of pain",
+      "example": "lying down moaning and groaning"
+    },
+    {
+      "word": "paw",
+      "type": "n",
+      "meaning": "the foot of an animal",
+      "example": "the Lion put out his paw"
+    },
+    {
+      "word": "swollen",
+      "type": "adj",
+      "meaning": "bigger than usual because of injury",
+      "example": "all swollen and bleeding"
+    },
+    {
+      "word": "thorn",
+      "type": "n",
+      "meaning": "a sharp point on a plant",
+      "example": "a huge thorn had got into it"
+    },
+    {
+      "word": "capture",
+      "type": "v",
+      "meaning": "to catch and take as a prisoner",
+      "example": "both Androcles and the Lion were captured"
+    },
+    {
+      "word": "sentence",
+      "type": "v",
+      "meaning": "to give a punishment in court",
+      "example": "the slave was sentenced"
+    },
+    {
+      "word": "arena",
+      "type": "n",
+      "meaning": "a large place where people watch shows or fights",
+      "example": "into the middle of the arena"
+    },
+    {
+      "word": "gratitude",
+      "type": "n",
+      "meaning": "the feeling of being thankful",
+      "example": "Gratitude is the sign of noble souls"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Extra-information clauses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some relative clauses only add extra information. Put them between commas. Use who or which, not that."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Androcles, who was a slave, ran away. (We already know who he is.)",
+            "The lion, which was in pain, didn’t attack him.",
+            "Compare: The lion that he helped saved his life. (tells us which lion, no commas)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "-ing and -ed clauses",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Clause",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "noun + -ing",
+              "active (= who / which is doing)",
+              "a lion lying on the ground (= which was lying)"
+            ],
+            [
+              "noun + -ed / past participle",
+              "passive (= who / which was done)",
+              "a thorn stuck in its paw; the slave sentenced to death"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Add extra information",
+      "instructions": "Join with who or which and commas.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Androcles ran away. He was a slave.",
+          "answers": [
+            "Androcles, who was a slave, ran away."
+          ]
+        },
+        {
+          "prompt": "The lion licked his hands. It was very hungry.",
+          "answers": [
+            "The lion, which was very hungry, licked his hands."
+          ]
+        },
+        {
+          "prompt": "Kigali is clean. It is the capital of Rwanda.",
+          "answers": [
+            "Kigali, which is the capital of Rwanda, is clean."
+          ]
+        },
+        {
+          "prompt": "My mother is a nurse. She works at the hospital.",
+          "answers": [
+            "My mother, who works at the hospital, is a nurse.",
+            "My mother, who is a nurse, works at the hospital."
+          ]
+        },
+        {
+          "prompt": "The Emperor set them free. He was surprised.",
+          "answers": [
+            "The Emperor, who was surprised, set them free."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Commas or no commas?",
+      "instructions": "Choose the correct sentence.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Which sentence is correct? ___",
+          "options": [
+            "My father, who is 60, still works.",
+            "My father who is 60 still works."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which sentence is correct? ___",
+          "options": [
+            "The lion that Androcles helped saved him.",
+            "The lion, that Androcles helped, saved him."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which sentence is correct? ___",
+          "options": [
+            "Lake Kivu, which is very deep, is beautiful.",
+            "Lake Kivu that is very deep is beautiful."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which sentence is correct? ___",
+          "options": [
+            "The students who passed got a prize.",
+            "The students, that passed, got a prize."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Which sentence is correct? ___",
+          "options": [
+            "Rwanda, which has a thousand hills, is green.",
+            "Rwanda, that has a thousand hills, is green."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "-ing clauses",
+      "instructions": "Make an -ing clause.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "the lion which was lying on the ground",
+          "answers": [
+            "the lion lying on the ground"
+          ]
+        },
+        {
+          "prompt": "the man who is sitting by the door",
+          "answers": [
+            "the man sitting by the door"
+          ]
+        },
+        {
+          "prompt": "people who live in the city",
+          "answers": [
+            "people living in the city"
+          ]
+        },
+        {
+          "prompt": "a road which leads to the forest",
+          "answers": [
+            "a road leading to the forest"
+          ]
+        },
+        {
+          "prompt": "the girl who is talking to Eric",
+          "answers": [
+            "the girl talking to Eric"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "-ed clauses",
+      "instructions": "Make an -ed / past participle clause.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "the thorn which was stuck in its paw",
+          "answers": [
+            "the thorn stuck in its paw"
+          ]
+        },
+        {
+          "prompt": "the slave who was sentenced to death",
+          "answers": [
+            "the slave sentenced to death"
+          ]
+        },
+        {
+          "prompt": "a fable which was written long ago",
+          "answers": [
+            "a fable written long ago"
+          ]
+        },
+        {
+          "prompt": "the people who were invited to the party",
+          "answers": [
+            "the people invited to the party"
+          ]
+        },
+        {
+          "prompt": "the coffee which is grown in Rwanda",
+          "answers": [
+            "the coffee grown in Rwanda"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "-ing or -ed?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Androcles found a lion ___ in pain.",
+          "options": [
+            "crying",
+            "cried"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The paw, ___ and bleeding, was very sore.",
+          "options": [
+            "swollen",
+            "swelling up"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The slave, ___ by soldiers, was taken to Rome.",
+          "options": [
+            "captured",
+            "capturing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The people ___ in the arena were shocked.",
+          "options": [
+            "sitting",
+            "sat"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Most of the goods ___ at the market are local.",
+          "options": [
+            "sold",
+            "selling"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Who is the woman ___ to the Emperor?",
+          "options": [
+            "talking",
+            "talked"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Androcles, that was a slave, ran away.",
+          "answers": [
+            "Androcles, who was a slave, ran away."
+          ]
+        },
+        {
+          "prompt": "The lion lied on the ground was in pain.",
+          "answers": [
+            "The lion lying on the ground was in pain."
+          ]
+        },
+        {
+          "prompt": "The fable writing by Aesop is very old.",
+          "answers": [
+            "The fable written by Aesop is very old."
+          ]
+        },
+        {
+          "prompt": "My brother who lives in Kigali, is a driver.",
+          "answers": [
+            "My brother, who lives in Kigali, is a driver."
+          ]
+        },
+        {
+          "prompt": "Kigali, which it is a big city, is clean.",
+          "answers": [
+            "Kigali, which is a big city, is clean."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "In the arena",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Androcles, ___ had run away, lived in the forest.",
+          "blanks": [
+            [
+              "who"
+            ]
+          ]
+        },
+        {
+          "prompt": "He found a lion ___ (lie) on the ground.",
+          "blanks": [
+            [
+              "lying"
+            ]
+          ]
+        },
+        {
+          "prompt": "There was a thorn ___ (stick) in its paw.",
+          "blanks": [
+            [
+              "stuck"
+            ]
+          ]
+        },
+        {
+          "prompt": "Later, Androcles, ___ (sentence) to death, was led into the arena.",
+          "blanks": [
+            [
+              "sentenced"
+            ]
+          ]
+        },
+        {
+          "prompt": "The lion, ___ remembered him, licked his hands.",
+          "blanks": [
+            [
+              "which"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Who is the person sitting next to you? (my friend Grace)",
+          "answers": [
+            "The person sitting next to me is my friend Grace.",
+            "It is my friend Grace."
+          ]
+        },
+        {
+          "prompt": "Tell us about your town. (Huye / which is in the south)",
+          "answers": [
+            "Huye, which is in the south, is my town.",
+            "My town is Huye, which is in the south."
+          ]
+        },
+        {
+          "prompt": "Which food do you like? (food cooked by my mother)",
+          "answers": [
+            "I like food cooked by my mother."
+          ]
+        },
+        {
+          "prompt": "Who is your teacher? (Mr Eric / who teaches English)",
+          "answers": [
+            "My teacher is Mr Eric, who teaches English."
+          ]
+        },
+        {
+          "prompt": "What do you see out of your window? (children playing football)",
+          "answers": [
+            "I see children playing football."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who was Androcles?",
+      "options": [
+        "A slave",
+        "An emperor",
+        "A hunter"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did he flee?",
+      "options": [
+        "To the sea",
+        "To the city",
+        "To the forest"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he find there?",
+      "options": [
+        "A lost dog",
+        "A Lion moaning and groaning",
+        "A sleeping bear"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What was wrong with the Lion?",
+      "options": [
+        "A huge thorn was in its paw",
+        "It was hungry",
+        "It was old"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did Androcles do?",
+      "options": [
+        "He ran away",
+        "He called for help",
+        "He pulled out the thorn and bound up the paw"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Lion do every day after that?",
+      "options": [
+        "He slept",
+        "He brought Androcles meat",
+        "He hunted Androcles"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What happened to them later?",
+      "options": [
+        "They were both captured",
+        "They lived happily in the forest",
+        "The Lion died"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What was Androcles sentenced to?",
+      "options": [
+        "To work in the fields",
+        "To leave the country",
+        "To be thrown to the Lion"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Lion do in the arena?",
+      "options": [
+        "He ran away",
+        "He recognised his friend and licked his hands",
+        "He attacked him"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Gratitude is the sign of noble souls",
+        "Lions are dangerous",
+        "Slaves should not run away"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the story of Androcles. Then talk about a time someone helped you, and how you showed your gratitude.",
+    "mustUse": [
+      "one extra-information clause with commas",
+      "one -ing clause",
+      "one -ed clause"
+    ],
+    "modelAnswer": "Androcles, who was a slave, ran away to the forest. He found a lion lying on the ground with a thorn stuck in its paw. He pulled it out, and the lion became his friend. Later, Androcles, sentenced to death, was thrown to the same lion, but it licked his hands. The Emperor freed them both. When I was new at school, Claudine, who is now my best friend, was the girl sitting next to me. She helped me with maths. I gave her a bracelet made by my mother to say thank you.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "95–97"
+}

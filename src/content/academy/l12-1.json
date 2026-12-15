@@ -1,0 +1,647 @@
+{
+  "id": "l12-1",
+  "course": "m12",
+  "number": 1,
+  "title": "The Bat, the Birds, and the Beasts",
+  "summary": "An authentic Aesop fable. Relative clauses: who, that, which; whose, whom, where; leaving out the relative pronoun.",
+  "moral": "He that is neither one thing nor the other has no friends.",
+  "warmup": [
+    "Is it wise to stay on both sides in an argument?",
+    "Describe a person who is always loyal to you."
+  ],
+  "story": {
+    "title": "The Bat, the Birds, and the Beasts",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A great conflict was about to come off between the Birds and the Beasts. When the two armies were collected together the Bat hesitated which to join. The Birds that passed his perch said: “Come with us”; but he said: “I am a Beast.” Later on, some Beasts who were passing underneath him looked up and said: “Come with us”; but he said: “I am a Bird.” Luckily at the last moment peace was made, and no battle took place, so the Bat came to the Birds and wished to join in the rejoicings, but they all turned against him and he had to fly away. He then went to the Beasts, but soon had to beat a retreat, or else they would have torn him to pieces. “Ah,” said the Bat, “I see now,"
+    ],
+    "moral": "He that is neither one thing nor the other has no friends.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "There is going to be a war between the Birds and the Beasts. The Bat, which has wings like a bird and fur like a beast, doesn’t know whose side to join.",
+      "The Birds who fly past say, \"Come with us.\" \"I am a Beast,\" says the Bat. The Beasts that walk below say, \"Come with us.\" \"I am a Bird,\" he answers.",
+      "Then peace is made. The Bat goes to the place where the Birds are celebrating, but they chase him away. The Beasts, whose party he tries to join, chase him too. A person who is neither one thing nor the other has no friends."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "conflict",
+      "type": "n",
+      "meaning": "a fight or war",
+      "example": "A great conflict was about to come off"
+    },
+    {
+      "word": "beast",
+      "type": "n",
+      "meaning": "an animal, especially a large wild one",
+      "example": "between the Birds and the Beasts"
+    },
+    {
+      "word": "army",
+      "type": "n",
+      "meaning": "a large group of soldiers",
+      "example": "the two armies were collected together"
+    },
+    {
+      "word": "hesitate",
+      "type": "v",
+      "meaning": "to wait before deciding because you are not sure",
+      "example": "the Bat hesitated which to join"
+    },
+    {
+      "word": "perch",
+      "type": "n",
+      "meaning": "a place where a bird sits",
+      "example": "passed his perch"
+    },
+    {
+      "word": "underneath",
+      "type": "prep",
+      "meaning": "under",
+      "example": "who were passing underneath him"
+    },
+    {
+      "word": "peace",
+      "type": "n",
+      "meaning": "a time with no war or fighting",
+      "example": "peace was made"
+    },
+    {
+      "word": "rejoicing",
+      "type": "n",
+      "meaning": "great happiness and celebration",
+      "example": "join in the rejoicings"
+    },
+    {
+      "word": "beat a retreat",
+      "type": "phr",
+      "meaning": "to leave quickly to escape",
+      "example": "had to beat a retreat"
+    },
+    {
+      "word": "tear",
+      "type": "v",
+      "meaning": "to pull into pieces (past participle: torn)",
+      "example": "torn him to pieces"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Who, that, which",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "For",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "people",
+              "who / that",
+              "The Birds who flew past invited him."
+            ],
+            [
+              "things and animals",
+              "which / that",
+              "The Bat has wings which look like a bird’s."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "When who / that / which is the object of the clause, you can leave it out: \"The side (that) he chose\" — but not when it is the subject: \"The Birds who flew past\" (who is needed)."
+        }
+      ]
+    },
+    {
+      "title": "Whose, whom, where",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "whose = possession: \"The Beasts, whose party he tried to join, chased him.\"",
+            "whom = who as an object (formal), often after a preposition: \"the friend to whom I wrote\"",
+            "where = a place: \"the field where the Birds were celebrating\""
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Who or which?",
+      "instructions": "Choose who or which.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Bat is an animal ___ can fly.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The man ___ lives next door is a doctor.",
+          "options": [
+            "who",
+            "which"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This is the book ___ I told you about.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Birds ___ flew past invited the Bat.",
+          "options": [
+            "who",
+            "which"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I lost the phone ___ my mother gave me.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She is the teacher ___ helped me most.",
+          "options": [
+            "who",
+            "which"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Join the sentences",
+      "instructions": "Join with who, which or that.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Bat has wings. They look like a bird’s.",
+          "answers": [
+            "The Bat has wings which look like a bird's.",
+            "The Bat has wings that look like a bird's."
+          ]
+        },
+        {
+          "prompt": "I met a woman. She speaks six languages.",
+          "answers": [
+            "I met a woman who speaks six languages.",
+            "I met a woman that speaks six languages."
+          ]
+        },
+        {
+          "prompt": "The bus was late. It goes to Huye.",
+          "answers": [
+            "The bus which goes to Huye was late.",
+            "The bus that goes to Huye was late."
+          ]
+        },
+        {
+          "prompt": "A boy helped me. He was very kind.",
+          "answers": [
+            "A boy who helped me was very kind.",
+            "The boy who helped me was very kind."
+          ]
+        },
+        {
+          "prompt": "The Beasts walked below. They called to him.",
+          "answers": [
+            "The Beasts which walked below called to him.",
+            "The Beasts that walked below called to him.",
+            "The Beasts who walked below called to him."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Whose, where or whom?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "That’s the man ___ car was stolen.",
+          "options": [
+            "whose",
+            "who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This is the village ___ I was born.",
+          "options": [
+            "where",
+            "which"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Bat went to the field ___ the Birds were celebrating.",
+          "options": [
+            "where",
+            "whose"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The person to ___ I spoke was very helpful.",
+          "options": [
+            "whom",
+            "who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I know a girl ___ father is a pilot.",
+          "options": [
+            "whose",
+            "who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Is there a shop ___ I can buy stamps?",
+          "options": [
+            "where",
+            "which"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Leave out the pronoun?",
+      "instructions": "Can you leave out the pronoun? Choose.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The book (that) I read was good. Is \"that\" needed? ___",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The man (who) lives here is kind. Is \"who\" needed? ___",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The side (which) the Bat chose changed. Is \"which\" needed? ___",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The girl (who) I met was friendly. Is \"who\" needed? ___",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The bird (that) sat on the perch flew away. Is \"that\" needed? ___",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Make one sentence",
+      "instructions": "Use whose or where.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "That is the Bat. His friends left him.",
+          "answers": [
+            "That is the Bat whose friends left him."
+          ]
+        },
+        {
+          "prompt": "This is the house. I grew up there.",
+          "answers": [
+            "This is the house where I grew up."
+          ]
+        },
+        {
+          "prompt": "I have a friend. Her brother plays for APR.",
+          "answers": [
+            "I have a friend whose brother plays for APR."
+          ]
+        },
+        {
+          "prompt": "We went to a restaurant. The food was great there.",
+          "answers": [
+            "We went to a restaurant where the food was great."
+          ]
+        },
+        {
+          "prompt": "She is the singer. Her songs are famous.",
+          "answers": [
+            "She is the singer whose songs are famous."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The man which lives here is my uncle.",
+          "answers": [
+            "The man who lives here is my uncle.",
+            "The man that lives here is my uncle."
+          ]
+        },
+        {
+          "prompt": "This is the town which I was born.",
+          "answers": [
+            "This is the town where I was born.",
+            "This is the town in which I was born."
+          ]
+        },
+        {
+          "prompt": "The girl who her father is a pilot is my friend.",
+          "answers": [
+            "The girl whose father is a pilot is my friend."
+          ]
+        },
+        {
+          "prompt": "The book what I bought is good.",
+          "answers": [
+            "The book which I bought is good.",
+            "The book that I bought is good.",
+            "The book I bought is good."
+          ]
+        },
+        {
+          "prompt": "The Birds who they flew past invited him.",
+          "answers": [
+            "The Birds who flew past invited him."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Bat’s story",
+      "instructions": "Complete with who, which, whose or where.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Bat is an animal ___ has wings and fur.",
+          "blanks": [
+            [
+              "which",
+              "that"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Birds, ___ were his neighbours, asked him to join them.",
+          "blanks": [
+            [
+              "who"
+            ]
+          ]
+        },
+        {
+          "prompt": "He didn’t go to the field ___ the armies met.",
+          "blanks": [
+            [
+              "where"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Beasts, ___ party he wanted to join, chased him away.",
+          "blanks": [
+            [
+              "whose"
+            ]
+          ]
+        },
+        {
+          "prompt": "A person ___ is neither one thing nor the other has no friends.",
+          "blanks": [
+            [
+              "who",
+              "that"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Complete the sentence about you.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "My best friend is a person ... (always tells the truth)",
+          "answers": [
+            "My best friend is a person who always tells the truth.",
+            "My best friend is a person that always tells the truth."
+          ]
+        },
+        {
+          "prompt": "My town is a place ... (people are friendly)",
+          "answers": [
+            "My town is a place where people are friendly."
+          ]
+        },
+        {
+          "prompt": "I like films ... (make me laugh)",
+          "answers": [
+            "I like films which make me laugh.",
+            "I like films that make me laugh."
+          ]
+        },
+        {
+          "prompt": "I admire people ... (work hard)",
+          "answers": [
+            "I admire people who work hard.",
+            "I admire people that work hard."
+          ]
+        },
+        {
+          "prompt": "I have a neighbour ... (her dog barks all night)",
+          "answers": [
+            "I have a neighbour whose dog barks all night."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Who was going to fight?",
+      "options": [
+        "The Birds and the Beasts",
+        "The Bats and the Birds",
+        "The Lions and the Wolves"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Bat do when the armies collected?",
+      "options": [
+        "He joined the Birds",
+        "He joined the Beasts",
+        "He hesitated which to join"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Birds say?",
+      "options": [
+        "\"You are a Beast\"",
+        "\"Come with us\"",
+        "\"Go away\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Bat tell the Birds?",
+      "options": [
+        "\"I am a Beast\"",
+        "\"I am a Bird\"",
+        "\"I am your friend\""
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the Bat tell the Beasts?",
+      "options": [
+        "\"I am a Beast\"",
+        "\"I will fight\"",
+        "\"I am a Bird\""
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened at the last moment?",
+      "options": [
+        "The Bat ran away",
+        "Peace was made",
+        "The battle began"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Bat want to join?",
+      "options": [
+        "The rejoicings",
+        "The war",
+        "The Beasts’ army"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How did the Birds treat him?",
+      "options": [
+        "They welcomed him",
+        "They gave him food",
+        "They all turned against him"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What would the Beasts have done?",
+      "options": [
+        "Ignored him",
+        "Torn him to pieces",
+        "Made him king"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "He that is neither one thing nor the other has no friends",
+        "Bats are birds",
+        "War is good"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Bat, the Birds and the Beasts. Then describe a loyal person you know and a place where you feel at home.",
+    "mustUse": [
+      "who or that for people",
+      "which or that for things",
+      "whose or where"
+    ],
+    "modelAnswer": "The Birds and the Beasts were going to fight. The Bat, which has wings and fur, told the Birds he was a Beast and the Beasts he was a Bird. When peace came, both sides chased him away. My aunt is a person who is always loyal. She is the woman whose door is always open to me. She lives in a village where everybody knows each other, and that is the place where I feel at home. The food which she cooks is the best I know.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "92–94"
+}
