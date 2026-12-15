@@ -1,0 +1,658 @@
+{
+  "id": "l11-1",
+  "course": "m11",
+  "number": 1,
+  "title": "The Fox Without a Tail",
+  "summary": "An authentic Aesop fable. Myself, yourself (reflexive pronouns); each other; a friend of mine, on my own; there and it.",
+  "moral": "Distrust interested advice.",
+  "warmup": [
+    "Why do people sometimes give advice that only helps themselves?",
+    "Do you prefer to study by yourself or with others?"
+  ],
+  "story": {
+    "title": "The Fox Without a Tail",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "It happened that a Fox caught its tail in a trap, and in struggling to release himself lost all of it but the stump. At first he was ashamed to show himself among his fellow foxes. But at last he determined to put a bolder face upon his misfortune, and summoned all the foxes to a general meeting to consider a proposal which he had to place before them. When they had assembled together the Fox proposed that they should all do away with their tails. He pointed out how inconvenient a tail was when they were pursued by their enemies, the dogs; how much it was in the way when they desired to sit down and hold a friendly conversation with one another. He failed to see any advantage in carrying about such a useless encumbrance. “That is all very well,” said one of the older foxes; “but I do not think you would have recommended us to dispense with our chief ornament if you had not happened to lose it yourself.”"
+    ],
+    "moral": "Distrust interested advice.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Fox catches his tail in a trap. He pulls himself free, but he loses his tail. He is ashamed of himself. \"There is no fox without a tail. It looks so strange,\" he thinks.",
+      "So he calls a meeting. \"Friends,\" he says, \"there is a problem with tails. They are heavy, and dogs can catch us by them. Cut them off yourselves! I did it myself, and I feel free.\"",
+      "An old fox, a friend of his, laughs. \"You only say this because you lost your own tail. You can keep that idea for yourself.\" The foxes look at each other and keep their tails. Distrust advice that helps the speaker."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "trap",
+      "type": "n",
+      "meaning": "a device for catching animals",
+      "example": "caught its tail in a trap"
+    },
+    {
+      "word": "struggle",
+      "type": "v",
+      "meaning": "to move hard to get free",
+      "example": "in struggling to release himself"
+    },
+    {
+      "word": "release",
+      "type": "v",
+      "meaning": "to set free",
+      "example": "to release himself"
+    },
+    {
+      "word": "stump",
+      "type": "n",
+      "meaning": "the short part left after something is cut off",
+      "example": "all of it but the stump"
+    },
+    {
+      "word": "misfortune",
+      "type": "n",
+      "meaning": "bad luck",
+      "example": "a bolder face upon his misfortune"
+    },
+    {
+      "word": "assemble",
+      "type": "v",
+      "meaning": "to come together in a group",
+      "example": "When they had assembled together"
+    },
+    {
+      "word": "inconvenient",
+      "type": "adj",
+      "meaning": "causing problems or difficulty",
+      "example": "how inconvenient a tail was"
+    },
+    {
+      "word": "pursue",
+      "type": "v",
+      "meaning": "to chase",
+      "example": "when they were pursued by their enemies"
+    },
+    {
+      "word": "advantage",
+      "type": "n",
+      "meaning": "something that helps you; a good point",
+      "example": "any advantage in carrying about"
+    },
+    {
+      "word": "ornament",
+      "type": "n",
+      "meaning": "something beautiful that decorates",
+      "example": "our chief ornament"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Reflexive pronouns and each other",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Pronoun",
+            "Reflexive"
+          ],
+          "rows": [
+            [
+              "I",
+              "myself"
+            ],
+            [
+              "you",
+              "yourself / yourselves"
+            ],
+            [
+              "he / she / it",
+              "himself / herself / itself"
+            ],
+            [
+              "we / they",
+              "ourselves / themselves"
+            ]
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "The subject and object are the same: \"He pulled himself free.\" \"Enjoy yourselves!\"",
+            "By myself = alone, without help: \"I did it by myself.\"",
+            "Each other: two or more people do it to the other(s): \"The foxes looked at each other.\" (not themselves)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "A friend of mine, on my own; there and it",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "a friend of mine / his / ours = one of my friends",
+            "my own / his own = belonging to me, not someone else: \"his own tail\"",
+            "on my own = alone",
+            "there is / there are = something exists: \"There is a problem.\"",
+            "it = a thing already mentioned, or weather, time and distance: \"It is cold.\" \"It’s 5 km to town.\""
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Reflexive pronouns",
+      "instructions": "Complete with myself, yourself, himself ...",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox pulled ___ out of the trap.",
+          "blanks": [
+            [
+              "himself"
+            ]
+          ]
+        },
+        {
+          "prompt": "I cut ___ while I was cooking.",
+          "blanks": [
+            [
+              "myself"
+            ]
+          ]
+        },
+        {
+          "prompt": "Enjoy ___ at the party, children!",
+          "blanks": [
+            [
+              "yourselves"
+            ]
+          ]
+        },
+        {
+          "prompt": "She taught ___ to play the guitar.",
+          "blanks": [
+            [
+              "herself"
+            ]
+          ]
+        },
+        {
+          "prompt": "We built the house ___ .",
+          "blanks": [
+            [
+              "ourselves"
+            ]
+          ]
+        },
+        {
+          "prompt": "The foxes were ashamed of ___ .",
+          "blanks": [
+            [
+              "themselves"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Themselves or each other?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The foxes looked at ___ in surprise.",
+          "options": [
+            "each other",
+            "themselves"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They hurt ___ when they fell.",
+          "options": [
+            "themselves",
+            "each other"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Ana and Eric send ___ messages every day.",
+          "options": [
+            "each other",
+            "themselves"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We introduced ___ to the new teacher.",
+          "options": [
+            "ourselves",
+            "each other"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The two friends helped ___ with homework.",
+          "options": [
+            "each other",
+            "themselves"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "A friend of mine",
+      "instructions": "Rewrite with of + mine / his / hers ...",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "one of my friends",
+          "answers": [
+            "a friend of mine"
+          ]
+        },
+        {
+          "prompt": "one of his cousins",
+          "answers": [
+            "a cousin of his"
+          ]
+        },
+        {
+          "prompt": "one of her neighbours",
+          "answers": [
+            "a neighbour of hers"
+          ]
+        },
+        {
+          "prompt": "one of our teachers",
+          "answers": [
+            "a teacher of ours"
+          ]
+        },
+        {
+          "prompt": "one of their ideas",
+          "answers": [
+            "an idea of theirs"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Own and on my own",
+      "instructions": "Complete with own or on ... own.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "He lost his ___ tail.",
+          "blanks": [
+            [
+              "own"
+            ]
+          ]
+        },
+        {
+          "prompt": "She lives on her ___ .",
+          "blanks": [
+            [
+              "own"
+            ]
+          ]
+        },
+        {
+          "prompt": "I would like my ___ room.",
+          "blanks": [
+            [
+              "own"
+            ]
+          ]
+        },
+        {
+          "prompt": "Did you do it on ___ own?",
+          "blanks": [
+            [
+              "your"
+            ]
+          ]
+        },
+        {
+          "prompt": "They have their ___ business.",
+          "blanks": [
+            [
+              "own"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "There or it?",
+      "instructions": "Choose there or it.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ is a problem with tails, said the Fox.",
+          "options": [
+            "There",
+            "It"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ is very cold today.",
+          "options": [
+            "It",
+            "There"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ are many foxes in the meeting.",
+          "options": [
+            "There",
+            "It"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I found a trap. ___ was hidden in the grass.",
+          "options": [
+            "It",
+            "There"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "How far is ___ to Huye? About 130 km.",
+          "options": [
+            "it",
+            "there"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ was nobody in the room.",
+          "options": [
+            "There",
+            "It"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He hurt hisself.",
+          "answers": [
+            "He hurt himself."
+          ]
+        },
+        {
+          "prompt": "She is a friend of me.",
+          "answers": [
+            "She is a friend of mine."
+          ]
+        },
+        {
+          "prompt": "Is a problem with my phone.",
+          "answers": [
+            "There is a problem with my phone."
+          ]
+        },
+        {
+          "prompt": "They love themselves very much. (Ana loves Eric and Eric loves Ana.)",
+          "answers": [
+            "They love each other very much."
+          ]
+        },
+        {
+          "prompt": "I did it by my own.",
+          "answers": [
+            "I did it on my own.",
+            "I did it by myself."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The meeting",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fox freed ___ from the trap, but lost his tail.",
+          "blanks": [
+            [
+              "himself"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"___ is no advantage in a tail,\" he said.",
+          "blanks": [
+            [
+              "There"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Cut off your tails ___ !\" he told the foxes.",
+          "blanks": [
+            [
+              "yourselves"
+            ]
+          ]
+        },
+        {
+          "prompt": "An old fox, a friend ___ his, laughed.",
+          "blanks": [
+            [
+              "of"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"You say this because you lost your ___ tail.\"",
+          "blanks": [
+            [
+              "own"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Do you live on your own? (no / with my family)",
+          "answers": [
+            "No, I don't. I live with my family.",
+            "No, I live with my family."
+          ]
+        },
+        {
+          "prompt": "Who taught you to cook? (I / myself)",
+          "answers": [
+            "I taught myself to cook.",
+            "I taught myself."
+          ]
+        },
+        {
+          "prompt": "Is there a market near your house? (yes)",
+          "answers": [
+            "Yes, there is a market near my house.",
+            "Yes, there is."
+          ]
+        },
+        {
+          "prompt": "Who is Eric? (a friend / mine)",
+          "answers": [
+            "Eric is a friend of mine.",
+            "He's a friend of mine."
+          ]
+        },
+        {
+          "prompt": "Do you and your best friend often call each other? (yes / every day)",
+          "answers": [
+            "Yes, we call each other every day."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How did the Fox lose his tail?",
+      "options": [
+        "He caught it in a trap",
+        "A dog bit it",
+        "He cut it off for fun"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What was left?",
+      "options": [
+        "Half the tail",
+        "Nothing at all",
+        "Only the stump"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How did he feel at first?",
+      "options": [
+        "Angry",
+        "Ashamed to show himself",
+        "Proud"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he decide to do?",
+      "options": [
+        "Put a bolder face on his misfortune",
+        "Hide forever",
+        "Leave the forest"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he call?",
+      "options": [
+        "The dogs",
+        "A doctor",
+        "A general meeting of all the foxes"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he propose?",
+      "options": [
+        "That they should fight the dogs",
+        "That they should all do away with their tails",
+        "That they should hunt together"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did he say tails were bad?",
+      "options": [
+        "They are inconvenient when dogs chase them",
+        "They are too short",
+        "They are too beautiful"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who answered him?",
+      "options": [
+        "A young fox",
+        "A dog",
+        "One of the older foxes"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the old fox say?",
+      "options": [
+        "They should vote",
+        "He would not suggest it if he had not lost his own tail",
+        "It was a great idea"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Distrust interested advice",
+        "Tails are useless",
+        "Foxes are always honest"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox Without a Tail. Then talk about something you learned by yourself, and a piece of advice from a friend of yours that really helped you.",
+    "mustUse": [
+      "two reflexive pronouns",
+      "a friend of mine / his / hers",
+      "there is / there are and it"
+    ],
+    "modelAnswer": "A Fox lost his tail in a trap. He was ashamed of himself, so he told the other foxes to cut off their tails. An old fox said he only wanted this because he had lost his own. I taught myself to use a computer when I was fifteen. There was an old laptop at my uncle’s house, and I practised on my own every weekend. Later a friend of mine told me to learn typing. It was the best advice, because now I type fast.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "82–84"
+}

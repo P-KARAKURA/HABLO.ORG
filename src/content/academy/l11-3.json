@@ -1,0 +1,652 @@
+{
+  "id": "l11-3",
+  "course": "m11",
+  "number": 3,
+  "title": "The Two Pots",
+  "summary": "An authentic Aesop fable. All, most, some, none; both, either, neither; every, each and whole.",
+  "moral": "The strong and the weak cannot keep company.",
+  "warmup": [
+    "Can a very strong person and a weak person be equal partners?",
+    "Do you and your best friend both like the same things?"
+  ],
+  "story": {
+    "title": "The Two Pots",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Two Pots had been left on the bank of a river, one of brass, and one of earthenware. When the tide rose they both floated off down the stream. Now the earthenware pot tried its best to keep aloof from the brass one, which cried out: “Fear nothing, friend, I will not strike you.”",
+      "“But I may come in contact with you,” said the other, “if I come too close; and whether I hit you, or you hit me, I shall suffer for it.”"
+    ],
+    "moral": "The strong and the weak cannot keep company.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "Two pots are left by a river. One is made of brass, and the other is made of clay. When the water rises, both pots float away down the river.",
+      "The brass pot says, \"Come closer, friend. Neither of us is in danger. I won’t hit you.\" But the clay pot moves away each time the brass pot comes near.",
+      "\"Every time we touch, I will suffer,\" says the clay pot. \"If you hit me or I hit you, either way I will break. The whole trip is dangerous for me.\" The strong and the weak cannot be good company."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "pot",
+      "type": "n",
+      "meaning": "a round container for cooking or storing",
+      "example": "Two Pots had been left"
+    },
+    {
+      "word": "bank",
+      "type": "n",
+      "meaning": "the land at the side of a river",
+      "example": "on the bank of a river"
+    },
+    {
+      "word": "brass",
+      "type": "n",
+      "meaning": "a hard yellow metal",
+      "example": "one of brass"
+    },
+    {
+      "word": "earthenware",
+      "type": "n",
+      "meaning": "pots made of baked clay",
+      "example": "one of earthenware"
+    },
+    {
+      "word": "tide",
+      "type": "n",
+      "meaning": "the rise and fall of water",
+      "example": "When the tide rose"
+    },
+    {
+      "word": "float",
+      "type": "v",
+      "meaning": "to stay on top of water",
+      "example": "they both floated off down the stream"
+    },
+    {
+      "word": "stream",
+      "type": "n",
+      "meaning": "moving water; a small river",
+      "example": "down the stream"
+    },
+    {
+      "word": "keep aloof",
+      "type": "phr",
+      "meaning": "to stay away from",
+      "example": "to keep aloof from the brass one"
+    },
+    {
+      "word": "strike",
+      "type": "v",
+      "meaning": "to hit",
+      "example": "I will not strike you"
+    },
+    {
+      "word": "suffer",
+      "type": "v",
+      "meaning": "to be hurt or damaged",
+      "example": "I shall suffer for it"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "All, most, some, none; every, each, whole",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "all / most / some / none of + the / my / them: \"All of the pots floated.\" \"None of them broke.\"",
+            "every + singular noun (all together, with no exceptions): \"Every pot is different.\"",
+            "each + singular noun (one by one, often two or a few): \"Each pot has a handle.\" \"each of them\"",
+            "whole = complete, all of one thing: \"the whole trip\", \"the whole day\" (not all the day in formal English)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Both, either, neither (for two)",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Word",
+            "Meaning",
+            "Example"
+          ],
+          "rows": [
+            [
+              "both (of)",
+              "the two together",
+              "Both pots floated. Both of them were old."
+            ],
+            [
+              "either (of)",
+              "one or the other",
+              "Either way, I will break. You can take either bus."
+            ],
+            [
+              "neither (of)",
+              "not one and not the other",
+              "Neither pot was safe. Neither of us is in danger."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "both ... and, either ... or, neither ... nor: \"Neither the brass pot nor the clay pot could stop.\""
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Both, either or neither?",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ pots floated down the river.",
+          "options": [
+            "Both",
+            "Either"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ of them could stop. They both kept floating.",
+          "options": [
+            "Neither",
+            "Both"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "You can sit on ___ side. I don’t mind which.",
+          "options": [
+            "either",
+            "both"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Tea or coffee?\" \"___. I don’t drink them.\"",
+          "options": [
+            "Neither",
+            "Either"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ my parents are teachers.",
+          "options": [
+            "Both",
+            "Neither of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "If you hit me or I hit you, ___ way I break.",
+          "options": [
+            "either",
+            "neither"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Both ... and / either ... or / neither ... nor",
+      "instructions": "Join the sentences.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The brass pot floated. The clay pot floated. (both ... and)",
+          "answers": [
+            "Both the brass pot and the clay pot floated."
+          ]
+        },
+        {
+          "prompt": "We can go by bus. We can go by moto. (either ... or)",
+          "answers": [
+            "We can go either by bus or by moto.",
+            "We can go by either bus or moto."
+          ]
+        },
+        {
+          "prompt": "He doesn’t smoke. He doesn’t drink. (neither ... nor)",
+          "answers": [
+            "He neither smokes nor drinks."
+          ]
+        },
+        {
+          "prompt": "She speaks French. She speaks Swahili. (both ... and)",
+          "answers": [
+            "She speaks both French and Swahili."
+          ]
+        },
+        {
+          "prompt": "Eric wasn’t there. Ana wasn’t there. (neither ... nor)",
+          "answers": [
+            "Neither Eric nor Ana was there.",
+            "Neither Eric nor Ana were there."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "All, most, some, none",
+      "instructions": "Choose the correct word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ of the students passed. Everyone did well!",
+          "options": [
+            "All",
+            "None"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ of the pots broke. They were all safe.",
+          "options": [
+            "None",
+            "All"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ people in Rwanda speak Kinyarwanda. (nearly all)",
+          "options": [
+            "Most",
+            "Some"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ of my friends like football, but not all.",
+          "options": [
+            "Some",
+            "None"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I spent ___ my money. I have nothing left.",
+          "options": [
+            "all",
+            "most of"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Every or each?",
+      "instructions": "Choose every or each.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The clay pot moved away ___ time the brass pot came near.",
+          "options": [
+            "each",
+            "every of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ child in the class has a book.",
+          "options": [
+            "Every",
+            "All"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The two pots ___ had a handle.",
+          "options": [
+            "each",
+            "every"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I go running ___ morning.",
+          "options": [
+            "every",
+            "each of"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ of the pots was a different colour.",
+          "options": [
+            "Each",
+            "Every"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Whole or all?",
+      "instructions": "Complete with whole or all.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The ___ trip was dangerous for the clay pot.",
+          "blanks": [
+            [
+              "whole"
+            ]
+          ]
+        },
+        {
+          "prompt": "I was ill, so I stayed in bed the ___ day.",
+          "blanks": [
+            [
+              "whole"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ the pots floated away.",
+          "blanks": [
+            [
+              "All"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ate the ___ cake by herself!",
+          "blanks": [
+            [
+              "whole"
+            ]
+          ]
+        },
+        {
+          "prompt": "We worked ___ day.",
+          "blanks": [
+            [
+              "all"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Every students passed.",
+          "answers": [
+            "Every student passed.",
+            "All the students passed."
+          ]
+        },
+        {
+          "prompt": "Both of pots floated.",
+          "answers": [
+            "Both of the pots floated.",
+            "Both pots floated."
+          ]
+        },
+        {
+          "prompt": "Neither of them are not here.",
+          "answers": [
+            "Neither of them is here.",
+            "Neither of them are here."
+          ]
+        },
+        {
+          "prompt": "None of the pot broke.",
+          "answers": [
+            "None of the pots broke."
+          ]
+        },
+        {
+          "prompt": "I read the all book.",
+          "answers": [
+            "I read the whole book.",
+            "I read all the book."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "On the river",
+      "instructions": "Complete the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "___ pots were left on the bank. (the two)",
+          "blanks": [
+            [
+              "Both"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ of them was made of brass; the other was clay.",
+          "blanks": [
+            [
+              "One"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"___ of us is in danger,\" said the brass pot.",
+          "blanks": [
+            [
+              "Neither"
+            ]
+          ]
+        },
+        {
+          "prompt": "The clay pot moved away ___ time the brass pot came near.",
+          "blanks": [
+            [
+              "every",
+              "each"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"___ way, I will break,\" said the clay pot.",
+          "blanks": [
+            [
+              "Either"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Do your parents both work? (yes / both)",
+          "answers": [
+            "Yes, they both work.",
+            "Yes, both of them work.",
+            "Yes, both my parents work."
+          ]
+        },
+        {
+          "prompt": "Tea or coffee? (neither)",
+          "answers": [
+            "Neither, thanks.",
+            "I'd like neither.",
+            "Neither."
+          ]
+        },
+        {
+          "prompt": "Do you study every day? (yes / every)",
+          "answers": [
+            "Yes, I study every day."
+          ]
+        },
+        {
+          "prompt": "Did you read the whole fable? (yes / whole)",
+          "answers": [
+            "Yes, I read the whole fable."
+          ]
+        },
+        {
+          "prompt": "How many of your friends speak English? (most)",
+          "answers": [
+            "Most of my friends speak English."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where were the Two Pots left?",
+      "options": [
+        "On the bank of a river",
+        "In a kitchen",
+        "At the market"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What were they made of?",
+      "options": [
+        "Gold and silver",
+        "Wood and stone",
+        "Brass and earthenware"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened when the tide rose?",
+      "options": [
+        "They sank",
+        "They both floated off down the stream",
+        "They broke"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the earthenware pot try to do?",
+      "options": [
+        "Keep aloof from the brass one",
+        "Come close to the brass one",
+        "Swim to the bank"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the brass pot say?",
+      "options": [
+        "\"Get away from me\"",
+        "\"Help me\"",
+        "\"Fear nothing, friend, I will not strike you\""
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was the clay pot afraid of?",
+      "options": [
+        "Fish",
+        "Coming in contact with the brass pot",
+        "The water"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Who would suffer if they hit each other?",
+      "options": [
+        "The earthenware pot",
+        "The brass pot",
+        "Both equally"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Did it matter who hit whom?",
+      "options": [
+        "Yes, very much",
+        "Only if the brass pot hit first",
+        "No, the clay pot would suffer either way"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Which pot is the weak one?",
+      "options": [
+        "Neither",
+        "The earthenware pot",
+        "The brass pot"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "The strong and the weak cannot keep company",
+        "Brass pots are better",
+        "Never leave pots by a river"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Two Pots. Then compare two people, places or things you know well, using both, either, neither, all and every.",
+    "mustUse": [
+      "both ... and or neither ... nor",
+      "either",
+      "every / each or whole"
+    ],
+    "modelAnswer": "Two pots, one brass and one clay, were floating down a river. The brass pot said it would not hit the clay pot, but the clay pot stayed away, because either way, it would break. My two cousins are very different. Both of them are clever, but neither of them likes the other’s music. Every weekend they argue. One loves football and the other hates it. The whole family laughs at them. You can ask either of them for help, though. They are both kind.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "88–91"
+}

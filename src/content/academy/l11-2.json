@@ -1,0 +1,687 @@
+{
+  "id": "l11-2",
+  "course": "m11",
+  "number": 2,
+  "title": "The Fisher and the Little Fish",
+  "summary": "An authentic Aesop fable. Some and any; no and none; much, many, a lot; (a) few and (a) little.",
+  "moral": "A little thing in hand is worth more than a great thing in prospect.",
+  "warmup": [
+    "Is a small sure thing better than a big possible thing?",
+    "Have you ever waited for something better and lost what you had?"
+  ],
+  "story": {
+    "title": "The Fisher and the Little Fish",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "It happened that a Fisher, after fishing all day, caught only a little fish. “Pray, let me go, master,” said the Fish. “I am much too small for your eating just now. If you put me back into the river I shall soon grow, then you can make a fine meal off me.”",
+      "“Nay, nay, my little Fish,” said the Fisher, “I have you now. I may not catch you hereafter.”"
+    ],
+    "moral": "A little thing in hand is worth more than a great thing in prospect.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Fisher fishes all day, but he catches only a little fish. There aren’t any other fish in his net. He has no food for dinner, and very little money.",
+      "\"Please let me go,\" says the Fish. \"There isn’t much meat on me. In a few months I will be big. Then you can catch me again and have a lot of food.\"",
+      "\"No,\" says the Fisher. \"There are many fish in the river, but none of them are in my hand. I have a little fish now. I may not catch you again.\" A little thing in your hand is better than a big thing in the future."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "fisher",
+      "type": "n",
+      "meaning": "(old use) a person who catches fish",
+      "example": "It happened that a Fisher"
+    },
+    {
+      "word": "catch",
+      "type": "v",
+      "meaning": "to take hold of an animal (past: caught)",
+      "example": "caught only a little fish"
+    },
+    {
+      "word": "pray",
+      "type": "v",
+      "meaning": "(old use, polite) please",
+      "example": "Pray, let me go, master"
+    },
+    {
+      "word": "master",
+      "type": "n",
+      "meaning": "(old use) a polite word for a man in charge",
+      "example": "let me go, master"
+    },
+    {
+      "word": "let go",
+      "type": "phr v",
+      "meaning": "to free someone or something",
+      "example": "let me go"
+    },
+    {
+      "word": "grow",
+      "type": "v",
+      "meaning": "to become bigger",
+      "example": "I shall soon grow"
+    },
+    {
+      "word": "fine",
+      "type": "adj",
+      "meaning": "very good",
+      "example": "a fine meal off me"
+    },
+    {
+      "word": "nay",
+      "type": "adv",
+      "meaning": "(old use) no",
+      "example": "Nay, nay, my little Fish"
+    },
+    {
+      "word": "hereafter",
+      "type": "adv",
+      "meaning": "(old use) in the future",
+      "example": "I may not catch you hereafter"
+    },
+    {
+      "word": "prospect",
+      "type": "n",
+      "meaning": "something that may happen in the future",
+      "example": "a great thing in prospect"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Some, any, no, none",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Word",
+            "Use",
+            "Example"
+          ],
+          "rows": [
+            [
+              "some",
+              "positive sentences; offers and requests",
+              "He caught some fish. Would you like some tea?"
+            ],
+            [
+              "any",
+              "negatives and questions",
+              "There aren’t any fish. Have you got any money?"
+            ],
+            [
+              "no + noun",
+              "= not any",
+              "He has no food."
+            ],
+            [
+              "none (of)",
+              "alone, without a noun",
+              "How many fish? None. None of them were big."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Much, many, a lot; (a) few, (a) little",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Countable",
+            "Uncountable"
+          ],
+          "rows": [
+            [
+              "many fish, a few fish, few fish",
+              "much meat, a little meat, little meat"
+            ],
+            [
+              "How many?",
+              "How much?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "a lot of / lots of = both. a few / a little = some (positive). few / little = not enough (negative): \"I have a little money\" (OK) / \"I have little money\" (a problem)."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Some or any?",
+      "instructions": "Choose some or any.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "There aren’t ___ other fish in the net.",
+          "options": [
+            "any",
+            "some"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "He caught ___ fish yesterday.",
+          "options": [
+            "some",
+            "any"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Have you got ___ money?",
+          "options": [
+            "any",
+            "some"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Would you like ___ bread?",
+          "options": [
+            "some",
+            "any"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I don’t have ___ time today.",
+          "options": [
+            "any",
+            "some"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Can I have ___ water, please?",
+          "options": [
+            "some",
+            "any"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "No or none?",
+      "instructions": "Write no or none.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "He had ___ food for dinner.",
+          "blanks": [
+            [
+              "no"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"How many fish did you catch?\" \"___.\"",
+          "blanks": [
+            [
+              "None"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ of the fish were big.",
+          "blanks": [
+            [
+              "None"
+            ]
+          ]
+        },
+        {
+          "prompt": "There is ___ milk in the fridge.",
+          "blanks": [
+            [
+              "no"
+            ]
+          ]
+        },
+        {
+          "prompt": "I have ___ idea.",
+          "blanks": [
+            [
+              "no"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Much or many?",
+      "instructions": "Choose much or many.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "There isn’t ___ meat on me.",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "There are ___ fish in the river.",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "How ___ money do you need?",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "How ___ people came?",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I don’t have ___ friends here.",
+          "options": [
+            "many",
+            "much"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "We didn’t get ___ rain this year.",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "A few or a little?",
+      "instructions": "Write a few or a little.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "In ___ months the fish will be big.",
+          "blanks": [
+            [
+              "a few"
+            ]
+          ]
+        },
+        {
+          "prompt": "Can I have ___ sugar in my tea?",
+          "blanks": [
+            [
+              "a little"
+            ]
+          ]
+        },
+        {
+          "prompt": "I have ___ friends in Kigali.",
+          "blanks": [
+            [
+              "a few"
+            ]
+          ]
+        },
+        {
+          "prompt": "He speaks ___ French.",
+          "blanks": [
+            [
+              "a little"
+            ]
+          ]
+        },
+        {
+          "prompt": "We waited ___ minutes.",
+          "blanks": [
+            [
+              "a few"
+            ]
+          ]
+        },
+        {
+          "prompt": "There is ___ milk left.",
+          "blanks": [
+            [
+              "a little"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Few or a few? Little or a little?",
+      "instructions": "Choose the best form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The shop is good. It has ___ customers every day. (positive)",
+          "options": [
+            "a few",
+            "few"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Sadly, ___ people came to the meeting. It was nearly empty.",
+          "options": [
+            "few",
+            "a few"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Hurry! We have very ___ time.",
+          "options": [
+            "little",
+            "a little"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Don’t worry, we have ___ time. Let’s have tea.",
+          "options": [
+            "a little",
+            "little"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Fisher had ___ money, so he was poor.",
+          "options": [
+            "little",
+            "a little"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "There isn’t no food.",
+          "answers": [
+            "There isn't any food.",
+            "There is no food."
+          ]
+        },
+        {
+          "prompt": "How much fish did you catch? (number)",
+          "answers": [
+            "How many fish did you catch?"
+          ]
+        },
+        {
+          "prompt": "I have a few money.",
+          "answers": [
+            "I have a little money."
+          ]
+        },
+        {
+          "prompt": "He has much friends.",
+          "answers": [
+            "He has many friends.",
+            "He has a lot of friends."
+          ]
+        },
+        {
+          "prompt": "None fish were big.",
+          "answers": [
+            "None of the fish were big.",
+            "No fish were big."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "By the river",
+      "instructions": "Complete with some, any, no, many, much, a few or a little.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Fisher fished all day, but he didn’t catch ___ big fish.",
+          "blanks": [
+            [
+              "any"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"There isn’t ___ meat on me,\" said the Fish.",
+          "blanks": [
+            [
+              "much"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"In ___ months I will be big.\"",
+          "blanks": [
+            [
+              "a few"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"There are ___ fish in the river,\" said the Fisher.",
+          "blanks": [
+            [
+              "many",
+              "lots of",
+              "a lot of"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"But I have ___ other fish. I will keep you.\"",
+          "blanks": [
+            [
+              "no"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Answer with a full sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Do you have any brothers? (yes / two)",
+          "answers": [
+            "Yes, I have two brothers."
+          ]
+        },
+        {
+          "prompt": "How much free time do you have? (a little)",
+          "answers": [
+            "I have a little free time."
+          ]
+        },
+        {
+          "prompt": "How many languages do you speak? (three)",
+          "answers": [
+            "I speak three languages."
+          ]
+        },
+        {
+          "prompt": "Is there any coffee? (no)",
+          "answers": [
+            "No, there isn't any coffee.",
+            "No, there is no coffee.",
+            "No, there isn't."
+          ]
+        },
+        {
+          "prompt": "Did you buy any fruit? (yes / some bananas)",
+          "answers": [
+            "Yes, I bought some bananas."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "How long did the Fisher fish?",
+      "options": [
+        "All day",
+        "One hour",
+        "All week"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he catch?",
+      "options": [
+        "Many big fish",
+        "Nothing at all",
+        "Only a little fish"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Fish ask?",
+      "options": [
+        "To be cooked quickly",
+        "To be let go",
+        "For some food"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did the Fish say he should be freed?",
+      "options": [
+        "He was much too small for eating now",
+        "He was sick",
+        "He was the king of the fish"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the Fish want to be put?",
+      "options": [
+        "In a pot",
+        "In the sea",
+        "Back into the river"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Fish promise?",
+      "options": [
+        "He would give gold",
+        "He would grow and make a fine meal later",
+        "He would bring his friends"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Fisher answer?",
+      "options": [
+        "\"Nay, nay, my little Fish\"",
+        "\"Yes, of course\"",
+        "\"Bring me gold\""
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did the Fisher keep the Fish?",
+      "options": [
+        "He was very hungry",
+        "He did not like fish",
+        "He might not catch it later"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What does \"in prospect\" mean?",
+      "options": [
+        "In the river",
+        "Possible in the future",
+        "In your hand"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "A little thing in hand is worth more than a great thing in prospect",
+        "Small fish taste better",
+        "Always free little fish"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fisher and the Little Fish. Then talk about a time you had to choose between something small now and something bigger later.",
+    "mustUse": [
+      "some and any",
+      "much / many or a lot of",
+      "a few or a little"
+    ],
+    "modelAnswer": "A Fisher fished all day and caught only a little fish. The Fish asked to be let go so that it could grow bigger, but the Fisher kept it, because he might not catch it again. Last year I had a choice. A shop offered me a job with a little money, and I had some hope of a better job in a few months. I didn’t have any savings and I didn’t have much time, so I took the small job. I don’t regret it. A little money now was better than none.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "85–87"
+}
