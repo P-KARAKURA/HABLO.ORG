@@ -1,0 +1,677 @@
+{
+  "id": "l1-2",
+  "course": "m01",
+  "number": 2,
+  "title": "The Fox and the Grapes",
+  "summary": "An authentic Aesop fable. Present simple and present continuous; state verbs (want, know, like, seem, belong).",
+  "moral": "It is easy to despise what you cannot get.",
+  "warmup": [
+    "Have you ever wanted something you could not get? What did you say?",
+    "Why do people sometimes say \"I didn’t want it anyway\"?"
+  ],
+  "story": {
+    "title": "The Fox and the Grapes",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "One hot summer’s day a Fox was strolling through an orchard till he came to a bunch of Grapes just ripening on a vine which had been trained over a lofty branch. “Just the thing to quench my thirst,” quoth he. Drawing back a few paces, he took a run and a jump, and just missed the bunch. Turning round again with a One, Two, Three, he jumped up, but with no greater success. Again and again he tried after the tempting morsel, but at last had to give it up, and walked away with his nose in the air, saying: “I am sure they are sour.”"
+    ],
+    "moral": "It is easy to despise what you cannot get.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "It is a hot summer day. A Fox is walking through an orchard. He is very thirsty. He sees some grapes on a high branch. \"I want those grapes,\" he thinks. \"They look delicious.\"",
+      "He jumps, but he misses. He is trying again and again, but the grapes are too high. He feels tired and angry.",
+      "At last he walks away with his nose in the air. \"I don’t want them now,\" he says. \"I know they are sour.\" The Fox doesn’t like to admit that he cannot get them."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "stroll",
+      "type": "v",
+      "meaning": "to walk slowly, for pleasure",
+      "example": "a Fox was strolling through an orchard"
+    },
+    {
+      "word": "orchard",
+      "type": "n",
+      "meaning": "a garden with fruit trees",
+      "example": "strolling through an orchard"
+    },
+    {
+      "word": "bunch",
+      "type": "n",
+      "meaning": "a group of things growing together",
+      "example": "a bunch of Grapes"
+    },
+    {
+      "word": "ripen",
+      "type": "v",
+      "meaning": "to become ready to eat",
+      "example": "just ripening on a vine"
+    },
+    {
+      "word": "vine",
+      "type": "n",
+      "meaning": "the plant that grapes grow on",
+      "example": "just ripening on a vine"
+    },
+    {
+      "word": "lofty",
+      "type": "adj",
+      "meaning": "very high",
+      "example": "over a lofty branch"
+    },
+    {
+      "word": "quench your thirst",
+      "type": "phrase",
+      "meaning": "to drink so you are no longer thirsty",
+      "example": "Just the thing to quench my thirst"
+    },
+    {
+      "word": "miss",
+      "type": "v",
+      "meaning": "to fail to catch or touch something",
+      "example": "just missed the bunch"
+    },
+    {
+      "word": "sour",
+      "type": "adj",
+      "meaning": "with a sharp taste, like a lemon",
+      "example": "I am sure they are sour."
+    },
+    {
+      "word": "despise",
+      "type": "v",
+      "meaning": "to think something is worth nothing",
+      "example": "It is easy to despise what you cannot get."
+    }
+  ],
+  "grammar": [
+    {
+      "title": "State verbs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some verbs describe states, not actions. We usually do NOT use them in the continuous: want, need, like, love, hate, know, understand, believe, remember, seem, belong, own, mean."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"I want those grapes.\" (not I am wanting)",
+            "\"I know they are sour.\" (not I am knowing)",
+            "\"The grapes belong to the farmer.\" (not are belonging)"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Verbs with two meanings",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Verb",
+            "State (simple)",
+            "Action (continuous)"
+          ],
+          "rows": [
+            [
+              "think",
+              "I think they are sour. (= my opinion)",
+              "I am thinking about the grapes. (= in my head now)"
+            ],
+            [
+              "have",
+              "He has a long tail. (= owns)",
+              "He is having a rest. (= doing)"
+            ],
+            [
+              "see",
+              "I see the grapes. (= with my eyes)",
+              "I am seeing the doctor today. (= meeting)"
+            ],
+            [
+              "look",
+              "They look sweet. (= seem)",
+              "He is looking at the grapes. (= watching)"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "State or action?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Fox ___ the grapes.",
+          "options": [
+            "wants",
+            "is wanting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ what you mean.",
+          "options": [
+            "understand",
+            "am understanding"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Look! The Fox ___ again.",
+          "options": [
+            "is jumping",
+            "jumps"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "This bag ___ to my sister.",
+          "options": [
+            "belongs",
+            "is belonging"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The grapes ___ delicious.",
+          "options": [
+            "seem",
+            "are seeming"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Quiet, please. I ___ a fable.",
+          "options": [
+            "am reading",
+            "read"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Think, have, see, look",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "I ___ the Fox is a bad loser.",
+          "options": [
+            "think",
+            "am thinking"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"What are you doing?\" \"I ___ about my answer.\"",
+          "options": [
+            "am thinking",
+            "think"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Fox ___ a beautiful red tail.",
+          "options": [
+            "has",
+            "is having"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The farmer ___ lunch at the moment.",
+          "options": [
+            "is having",
+            "has"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Why ___ you ___ at me like that?",
+          "options": [
+            "are / looking",
+            "do / look"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Those grapes ___ ripe to me.",
+          "options": [
+            "look",
+            "are looking"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Complete the story",
+      "instructions": "Write the verb in the present simple or present continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Today the Fox ___ (walk) through an orchard.",
+          "blanks": [
+            [
+              "is walking",
+              "'s walking"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (need) a drink because it is hot.",
+          "blanks": [
+            [
+              "needs"
+            ]
+          ]
+        },
+        {
+          "prompt": "Now he ___ (try) to reach the grapes.",
+          "blanks": [
+            [
+              "is trying",
+              "'s trying"
+            ]
+          ]
+        },
+        {
+          "prompt": "He ___ (not / understand) why he can’t reach them.",
+          "blanks": [
+            [
+              "does not understand",
+              "doesn't understand"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I ___ (know) they are sour,\" he says.",
+          "blanks": [
+            [
+              "know"
+            ]
+          ]
+        },
+        {
+          "prompt": "Foxes usually ___ (like) sweet fruit.",
+          "blanks": [
+            [
+              "like"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Make it negative",
+      "instructions": "Write the negative sentence.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Fox likes sour grapes.",
+          "answers": [
+            "The Fox doesn't like sour grapes.",
+            "The Fox does not like sour grapes."
+          ]
+        },
+        {
+          "prompt": "He is eating the grapes.",
+          "answers": [
+            "He isn't eating the grapes.",
+            "He is not eating the grapes.",
+            "He's not eating the grapes."
+          ]
+        },
+        {
+          "prompt": "I know the answer.",
+          "answers": [
+            "I don't know the answer.",
+            "I do not know the answer."
+          ]
+        },
+        {
+          "prompt": "The grapes belong to the Fox.",
+          "answers": [
+            "The grapes don't belong to the Fox.",
+            "The grapes do not belong to the Fox."
+          ]
+        },
+        {
+          "prompt": "We are studying today.",
+          "answers": [
+            "We aren't studying today.",
+            "We are not studying today.",
+            "We're not studying today."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "I am wanting a drink.",
+          "answers": [
+            "I want a drink."
+          ]
+        },
+        {
+          "prompt": "Are you knowing the answer?",
+          "answers": [
+            "Do you know the answer?"
+          ]
+        },
+        {
+          "prompt": "The Fox is believing the grapes are sour.",
+          "answers": [
+            "The Fox believes the grapes are sour."
+          ]
+        },
+        {
+          "prompt": "This phone is belonging to me.",
+          "answers": [
+            "This phone belongs to me."
+          ]
+        },
+        {
+          "prompt": "He jump again now.",
+          "answers": [
+            "He is jumping again now."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Questions",
+      "instructions": "Make a question. Use the words given.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What / the Fox / want?",
+          "answers": [
+            "What does the Fox want?"
+          ]
+        },
+        {
+          "prompt": "What / the Fox / do / now?",
+          "answers": [
+            "What is the Fox doing now?"
+          ]
+        },
+        {
+          "prompt": "you / like / grapes?",
+          "answers": [
+            "Do you like grapes?"
+          ]
+        },
+        {
+          "prompt": "Who / the orchard / belong to?",
+          "answers": [
+            "Who does the orchard belong to?"
+          ]
+        },
+        {
+          "prompt": "Why / he / walk away?",
+          "answers": [
+            "Why is he walking away?",
+            "Why does he walk away?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Your life",
+      "instructions": "Complete with the correct form of the verb.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "I ___ (not / remember) his name.",
+          "blanks": [
+            [
+              "don't remember",
+              "do not remember"
+            ]
+          ]
+        },
+        {
+          "prompt": "My brother ___ (study) for an exam this week.",
+          "blanks": [
+            [
+              "is studying",
+              "'s studying"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (own) a small shop in Kigali.",
+          "blanks": [
+            [
+              "owns"
+            ]
+          ]
+        },
+        {
+          "prompt": "What ___ this word ___ (mean)?",
+          "blanks": [
+            [
+              "does"
+            ],
+            [
+              "mean"
+            ]
+          ]
+        },
+        {
+          "prompt": "They ___ (wait) for the bus right now.",
+          "blanks": [
+            [
+              "are waiting",
+              "'re waiting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About the fable",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Fox ___ the grapes are sour, but they are not.",
+          "options": [
+            "says",
+            "is saying always"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Many people ___ like the Fox when they lose.",
+          "options": [
+            "act",
+            "are acting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I ___ what you are doing,\" says the farmer to the Fox.",
+          "options": [
+            "see",
+            "am seeing"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "At this moment the Fox ___ away.",
+          "options": [
+            "is walking",
+            "walks"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The moral ___: it is easy to despise what you cannot get.",
+          "options": [
+            "means",
+            "is meaning"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What season is it?",
+      "options": [
+        "Summer",
+        "Winter",
+        "Spring"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where is the Fox walking?",
+      "options": [
+        "Along a river",
+        "In a village",
+        "Through an orchard"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why does the Fox want the grapes?",
+      "options": [
+        "To give them to a friend",
+        "To quench his thirst",
+        "To sell them"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Where are the grapes?",
+      "options": [
+        "On a vine over a high branch",
+        "On the ground",
+        "In a basket"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What happens on his first jump?",
+      "options": [
+        "He gets the grapes",
+        "He falls into the river",
+        "He just misses the bunch"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How many times does he try?",
+      "options": [
+        "Twice",
+        "Again and again",
+        "Only once"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How does he walk away?",
+      "options": [
+        "With his nose in the air",
+        "Crying",
+        "Happily, with the grapes"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does he say about the grapes?",
+      "options": [
+        "They are sweet",
+        "They are his",
+        "They are sour"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Are the grapes really sour?",
+      "options": [
+        "The fable says they are rotten",
+        "Probably not; he just cannot get them",
+        "Yes, they are bad"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "It is easy to despise what you cannot get",
+        "Never eat grapes",
+        "Foxes are good at jumping"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox and the Grapes in the present. Then say: when do people act like the Fox? Give one example.",
+    "mustUse": [
+      "at least three state verbs (want, know, like, seem...)",
+      "at least two verbs in the present continuous",
+      "one example from real life"
+    ],
+    "modelAnswer": "A Fox is walking through an orchard on a hot day. He is thirsty and he wants some grapes. They look sweet, but they are very high. He is jumping again and again, but he can’t reach them. Finally he walks away and says, \"I know they are sour.\" I think people act like the Fox when they fail. For example, a student doesn’t get a place at a school and says, \"I don’t like that school anyway.\" It seems easier than saying \"I failed.\"",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "3–4"
+}

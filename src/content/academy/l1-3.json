@@ -1,0 +1,701 @@
+{
+  "id": "l1-3",
+  "course": "m01",
+  "number": 3,
+  "title": "The Lion and the Mouse",
+  "summary": "An authentic Aesop fable. Past simple (I did) and past continuous (I was doing).",
+  "moral": "Little friends may prove great friends.",
+  "warmup": [
+    "Tell a partner about a time someone small or young helped you.",
+    "What were you doing at eight o’clock last night?"
+  ],
+  "story": {
+    "title": "The Lion and the Mouse",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Once when a Lion was asleep a little Mouse began running up and down upon him; this soon wakened the Lion, who placed his huge paw upon him, and opened his big jaws to swallow him. “Pardon, O King,” cried the little Mouse: “forgive me this time, I shall never forget it: who knows but what I may be able to do you a turn some of these days?” The Lion was so tickled at the idea of the Mouse being able to help him, that he lifted up his paw and let him go. Some time after the Lion was caught in a trap, and the hunters who desired to carry him alive to the King, tied him to a tree while they went in search of a waggon to carry him on. Just then the little Mouse happened to pass by, and seeing the sad plight in which the Lion was, went up to him and soon gnawed away the ropes that bound the King of the Beasts. “Was I not right?” said the little Mouse."
+    ],
+    "moral": "Little friends may prove great friends.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "One day a Lion was sleeping in the forest. A little Mouse was running up and down on him, and the Lion woke up. He put his big paw on the Mouse and opened his mouth.",
+      "\"Please forgive me,\" cried the Mouse. \"One day I will help you.\" The Lion laughed, but he let the Mouse go.",
+      "Some time later, while the Lion was walking in the forest, hunters caught him in a trap. They tied him to a tree and went to look for a wagon. While they were looking, the Mouse passed by. He saw the Lion and bit through the ropes. \"Was I not right?\" said the little Mouse."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "asleep",
+      "type": "adj",
+      "meaning": "sleeping",
+      "example": "Once when a Lion was asleep"
+    },
+    {
+      "word": "waken",
+      "type": "v",
+      "meaning": "to wake someone up",
+      "example": "this soon wakened the Lion"
+    },
+    {
+      "word": "paw",
+      "type": "n",
+      "meaning": "the foot of an animal like a lion or a dog",
+      "example": "placed his huge paw upon him"
+    },
+    {
+      "word": "jaws",
+      "type": "n",
+      "meaning": "the bones of the mouth that hold the teeth",
+      "example": "opened his big jaws"
+    },
+    {
+      "word": "swallow",
+      "type": "v",
+      "meaning": "to make food go down your throat",
+      "example": "opened his big jaws to swallow him"
+    },
+    {
+      "word": "pardon",
+      "type": "n",
+      "meaning": "forgiveness",
+      "example": "Pardon, O King"
+    },
+    {
+      "word": "trap",
+      "type": "n",
+      "meaning": "a thing used to catch animals",
+      "example": "the Lion was caught in a trap"
+    },
+    {
+      "word": "hunter",
+      "type": "n",
+      "meaning": "a person who catches and kills animals",
+      "example": "the hunters who desired to carry him alive"
+    },
+    {
+      "word": "gnaw",
+      "type": "v",
+      "meaning": "to bite something again and again",
+      "example": "soon gnawed away the ropes"
+    },
+    {
+      "word": "rope",
+      "type": "n",
+      "meaning": "a thick, strong string",
+      "example": "gnawed away the ropes"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Past simple and past continuous",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Past simple",
+            "Past continuous"
+          ],
+          "rows": [
+            [
+              "Use",
+              "a finished action in the past",
+              "an action in progress at a time in the past"
+            ],
+            [
+              "Form",
+              "walked, saw, did not see, did you see?",
+              "was / were + -ing"
+            ],
+            [
+              "Example",
+              "The Lion opened his jaws.",
+              "The Mouse was running up and down."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Together: the long action (past continuous) is interrupted by a short action (past simple)."
+        },
+        {
+          "type": "list",
+          "items": [
+            "\"While the hunters were looking for a wagon, the Mouse passed by.\"",
+            "\"The Mouse was running on him when the Lion woke up.\""
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Irregular verbs in the fable",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Many common verbs are irregular: begin → began, put → put, let → let, go → went, see → saw, bite → bit, catch → caught, tie → tied (regular), say → said, think → thought."
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Past simple",
+      "instructions": "Write the past simple.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Lion ___ (open) his big jaws.",
+          "blanks": [
+            [
+              "opened"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Mouse ___ (cry), \"Pardon, O King!\"",
+          "blanks": [
+            [
+              "cried"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lion ___ (let) him go.",
+          "blanks": [
+            [
+              "let"
+            ]
+          ]
+        },
+        {
+          "prompt": "The hunters ___ (catch) the Lion in a trap.",
+          "blanks": [
+            [
+              "caught"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Mouse ___ (see) the Lion and ___ (go) up to him.",
+          "blanks": [
+            [
+              "saw"
+            ],
+            [
+              "went"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Lion ___ (not / believe) the Mouse at first.",
+          "blanks": [
+            [
+              "didn't believe",
+              "did not believe"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Past continuous",
+      "instructions": "Write the past continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Lion ___ (sleep) in the forest.",
+          "blanks": [
+            [
+              "was sleeping"
+            ]
+          ]
+        },
+        {
+          "prompt": "The little Mouse ___ (run) up and down.",
+          "blanks": [
+            [
+              "was running"
+            ]
+          ]
+        },
+        {
+          "prompt": "The hunters ___ (look) for a wagon.",
+          "blanks": [
+            [
+              "were looking"
+            ]
+          ]
+        },
+        {
+          "prompt": "What ___ you ___ (do) at 8 pm yesterday?",
+          "blanks": [
+            [
+              "were"
+            ],
+            [
+              "doing"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (not / watch) TV. We ___ (study).",
+          "blanks": [
+            [
+              "weren't watching",
+              "were not watching"
+            ],
+            [
+              "were studying"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "When and while",
+      "instructions": "Complete with the past simple or the past continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Lion ___ (sleep) when the Mouse ___ (wake) him.",
+          "blanks": [
+            [
+              "was sleeping"
+            ],
+            [
+              "woke"
+            ]
+          ]
+        },
+        {
+          "prompt": "While the hunters ___ (search) for a wagon, the Mouse ___ (arrive).",
+          "blanks": [
+            [
+              "were searching"
+            ],
+            [
+              "arrived"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (walk) home when it ___ (start) to rain.",
+          "blanks": [
+            [
+              "was walking"
+            ],
+            [
+              "started"
+            ]
+          ]
+        },
+        {
+          "prompt": "She ___ (cook) dinner when her phone ___ (ring).",
+          "blanks": [
+            [
+              "was cooking"
+            ],
+            [
+              "rang"
+            ]
+          ]
+        },
+        {
+          "prompt": "When the teacher ___ (come) in, the students ___ (talk).",
+          "blanks": [
+            [
+              "came"
+            ],
+            [
+              "were talking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Choose the right tense",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The Lion ___ his paw on the Mouse.",
+          "options": [
+            "put",
+            "was putting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "It ___ when we left the house.",
+          "options": [
+            "was raining",
+            "rained"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Mouse ___ the ropes in a few minutes.",
+          "options": [
+            "gnawed away",
+            "was gnawing away"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What ___ when I called you?",
+          "options": [
+            "were you doing",
+            "did you do"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Yesterday I ___ my old teacher in town.",
+          "options": [
+            "met",
+            "was meeting"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "While I ___ , I fell asleep.",
+          "options": [
+            "was reading",
+            "read"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Questions",
+      "instructions": "Make a question in the past.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "What / the Lion / do / when the Mouse ran on him?",
+          "answers": [
+            "What was the Lion doing when the Mouse ran on him?"
+          ]
+        },
+        {
+          "prompt": "Why / the Lion / let / the Mouse go?",
+          "answers": [
+            "Why did the Lion let the Mouse go?"
+          ]
+        },
+        {
+          "prompt": "Where / the hunters / tie / the Lion?",
+          "answers": [
+            "Where did the hunters tie the Lion?"
+          ]
+        },
+        {
+          "prompt": "What / the hunters / look for?",
+          "answers": [
+            "What were the hunters looking for?",
+            "What did the hunters look for?"
+          ]
+        },
+        {
+          "prompt": "How / the Mouse / help / the Lion?",
+          "answers": [
+            "How did the Mouse help the Lion?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Irregular verbs",
+      "instructions": "Write the past simple.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "begin → ___",
+          "blanks": [
+            [
+              "began"
+            ]
+          ]
+        },
+        {
+          "prompt": "think → ___",
+          "blanks": [
+            [
+              "thought"
+            ]
+          ]
+        },
+        {
+          "prompt": "bite → ___",
+          "blanks": [
+            [
+              "bit"
+            ]
+          ]
+        },
+        {
+          "prompt": "say → ___",
+          "blanks": [
+            [
+              "said"
+            ]
+          ]
+        },
+        {
+          "prompt": "know → ___",
+          "blanks": [
+            [
+              "knew"
+            ]
+          ]
+        },
+        {
+          "prompt": "tell → ___",
+          "blanks": [
+            [
+              "told"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The Lion was sleep when the Mouse came.",
+          "answers": [
+            "The Lion was sleeping when the Mouse came."
+          ]
+        },
+        {
+          "prompt": "The hunters catched the Lion.",
+          "answers": [
+            "The hunters caught the Lion."
+          ]
+        },
+        {
+          "prompt": "While I walked home, I was seeing an accident.",
+          "answers": [
+            "While I was walking home, I saw an accident."
+          ]
+        },
+        {
+          "prompt": "Did the Mouse helped the Lion?",
+          "answers": [
+            "Did the Mouse help the Lion?"
+          ]
+        },
+        {
+          "prompt": "They was looking for a wagon.",
+          "answers": [
+            "They were looking for a wagon."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Tell the story",
+      "instructions": "Put the verbs in the right tense.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "One day a Lion ___ (lie) under a tree.",
+          "blanks": [
+            [
+              "was lying"
+            ]
+          ]
+        },
+        {
+          "prompt": "Suddenly a Mouse ___ (run) over his nose.",
+          "blanks": [
+            [
+              "ran"
+            ]
+          ]
+        },
+        {
+          "prompt": "Later, while the Lion ___ (hunt), he ___ (fall) into a trap.",
+          "blanks": [
+            [
+              "was hunting"
+            ],
+            [
+              "fell"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Mouse ___ (hear) him and ___ (come) to help.",
+          "blanks": [
+            [
+              "heard"
+            ],
+            [
+              "came"
+            ]
+          ]
+        },
+        {
+          "prompt": "In the end, the Lion ___ (thank) his little friend.",
+          "blanks": [
+            [
+              "thanked"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What was the Lion doing at the start?",
+      "options": [
+        "Sleeping",
+        "Hunting",
+        "Eating"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What woke the Lion up?",
+      "options": [
+        "A loud noise",
+        "The hunters",
+        "A Mouse running on him"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Lion want to do to the Mouse?",
+      "options": [
+        "Make him king",
+        "Swallow him",
+        "Play with him"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Mouse promise?",
+      "options": [
+        "To help the Lion one day",
+        "To leave the forest",
+        "To bring food"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why did the Lion let the Mouse go?",
+      "options": [
+        "He was not hungry",
+        "The Mouse ran away",
+        "The idea of a mouse helping him made him laugh"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened to the Lion later?",
+      "options": [
+        "He lost his way",
+        "Hunters caught him in a trap",
+        "He became ill"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "Why did the hunters tie him to a tree?",
+      "options": [
+        "They went to look for a wagon",
+        "They wanted to sleep",
+        "The King told them to"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "How did the Mouse free the Lion?",
+      "options": [
+        "He called other animals",
+        "He opened the trap",
+        "He gnawed away the ropes"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Mouse say at the end?",
+      "options": [
+        "\"Now you owe me\"",
+        "\"Was I not right?\"",
+        "\"Goodbye, King\""
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Little friends may prove great friends",
+        "Never sleep in the forest",
+        "Lions are kind"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Lion and the Mouse in the past. Then tell a short story: what were you doing when someone helped you?",
+    "mustUse": [
+      "at least four verbs in the past simple",
+      "at least two verbs in the past continuous",
+      "when or while"
+    ],
+    "modelAnswer": "One day a Lion was sleeping when a little Mouse ran over him. The Lion caught the Mouse and wanted to eat him, but the Mouse promised to help him one day. The Lion laughed and let him go. Later, while the Lion was walking in the forest, hunters caught him in a trap. The Mouse heard him, came and gnawed the ropes. Last year I was walking to school when my bag broke. A small boy saw me and gave me a plastic bag. He helped me a lot.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "5–6"
+}

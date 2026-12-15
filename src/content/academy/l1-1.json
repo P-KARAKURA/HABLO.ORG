@@ -1,0 +1,715 @@
+{
+  "id": "l1-1",
+  "course": "m01",
+  "number": 1,
+  "title": "The Hare and the Tortoise",
+  "summary": "An authentic Aesop fable. Present continuous (I am doing) and present simple (I do).",
+  "moral": "Plodding wins the race.",
+  "warmup": [
+    "What are you doing at the moment? What do you usually do at this time?",
+    "Do you know anyone who is fast but careless, or slow but steady?"
+  ],
+  "story": {
+    "title": "The Hare and the Tortoise",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "The Hare was once boasting of his speed before the other animals. “I have never yet been beaten,” said he, “when I put forth my full speed. I challenge any one here to race with me.”",
+      "The Tortoise said quietly, “I accept your challenge.”",
+      "“That is a good joke,” said the Hare; “I could dance round you all the way.”",
+      "“Keep your boasting till you’ve beaten,” answered the Tortoise. “Shall we race?”",
+      "So a course was fixed and a start was made. The Hare darted almost out of sight at once, but soon stopped and, to show his contempt for the Tortoise, lay down to have a nap. The Tortoise plodded on and plodded on, and when the Hare awoke from his nap, he saw the Tortoise just near the winning-post and could not run up in time to save the race. Then said the Tortoise:"
+    ],
+    "moral": "Plodding wins the race.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "The Hare always talks about his speed. \"Nobody beats me,\" he says. Today he is standing in front of the animals and he is laughing at the Tortoise.",
+      "The Tortoise answers quietly, \"I accept your challenge.\" The race starts. The Hare is running very fast, and soon he is far ahead. He stops and lies down. Now he is sleeping under a tree.",
+      "The Tortoise never runs, but he never stops. He is walking slowly, step by step. When the Hare wakes up, the Tortoise is crossing the finishing line. Slow and steady wins the race."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "boast",
+      "type": "v",
+      "meaning": "to talk proudly about yourself",
+      "example": "The Hare was once boasting of his speed"
+    },
+    {
+      "word": "speed",
+      "type": "n",
+      "meaning": "how fast something moves",
+      "example": "boasting of his speed"
+    },
+    {
+      "word": "challenge",
+      "type": "n / v",
+      "meaning": "an invitation to compete; to invite someone to compete",
+      "example": "I challenge any one here to race with me."
+    },
+    {
+      "word": "accept",
+      "type": "v",
+      "meaning": "to say yes to something",
+      "example": "I accept your challenge."
+    },
+    {
+      "word": "joke",
+      "type": "n",
+      "meaning": "something you say to make people laugh",
+      "example": "That is a good joke"
+    },
+    {
+      "word": "dart",
+      "type": "v",
+      "meaning": "to move suddenly and quickly",
+      "example": "The Hare darted almost out of sight"
+    },
+    {
+      "word": "contempt",
+      "type": "n",
+      "meaning": "the feeling that someone is not important",
+      "example": "to show his contempt for the Tortoise"
+    },
+    {
+      "word": "nap",
+      "type": "n",
+      "meaning": "a short sleep in the day",
+      "example": "lay down to have a nap"
+    },
+    {
+      "word": "plod",
+      "type": "v",
+      "meaning": "to walk slowly and with effort",
+      "example": "The Tortoise plodded on"
+    },
+    {
+      "word": "winning-post",
+      "type": "n",
+      "meaning": "the post that marks the end of a race",
+      "example": "just near the winning-post"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Present simple or present continuous?",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "",
+            "Present simple",
+            "Present continuous"
+          ],
+          "rows": [
+            [
+              "Use",
+              "habits, facts, things that are always true",
+              "actions happening now, or around now"
+            ],
+            [
+              "Form",
+              "I run / he runs; do / does for questions",
+              "am / is / are + -ing"
+            ],
+            [
+              "Example",
+              "The Tortoise never runs.",
+              "The Hare is sleeping now."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Words that go with the present simple: always, usually, often, never, every day. Words that go with the present continuous: now, at the moment, today, this week."
+        }
+      ]
+    },
+    {
+      "title": "Spelling of -ing",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Most verbs: walk → walking, sleep → sleeping",
+            "Verbs ending in -e: race → racing, smile → smiling",
+            "Short verbs ending consonant-vowel-consonant: run → running, stop → stopping, sit → sitting",
+            "lie → lying, die → dying"
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Simple or continuous?",
+      "instructions": "Choose the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "Look! The Hare ___ under a tree.",
+          "options": [
+            "is sleeping",
+            "sleeps"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Tortoise ___ fast. He is always slow.",
+          "options": [
+            "never runs",
+            "is never running"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Hares usually ___ faster than tortoises.",
+          "options": [
+            "run",
+            "are running"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Be quiet! The animals ___ the race.",
+          "options": [
+            "are watching",
+            "watch"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ to school every morning.",
+          "options": [
+            "walk",
+            "am walking"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Where is Grace? She ___ her homework in her room.",
+          "options": [
+            "is doing",
+            "does"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Write the present continuous",
+      "instructions": "Write the verb in the present continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Hare ___ (run) very fast.",
+          "blanks": [
+            [
+              "is running",
+              "'s running"
+            ]
+          ]
+        },
+        {
+          "prompt": "The animals ___ (laugh) at the Tortoise.",
+          "blanks": [
+            [
+              "are laughing",
+              "'re laughing"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (read) a fable right now.",
+          "blanks": [
+            [
+              "am reading",
+              "'m reading"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Tortoise ___ (not / stop).",
+          "blanks": [
+            [
+              "is not stopping",
+              "isn't stopping",
+              "'s not stopping"
+            ]
+          ]
+        },
+        {
+          "prompt": "Why ___ the Hare ___ (lie) down?",
+          "blanks": [
+            [
+              "is"
+            ],
+            [
+              "lying"
+            ]
+          ]
+        },
+        {
+          "prompt": "We ___ (sit) in class at the moment.",
+          "blanks": [
+            [
+              "are sitting",
+              "'re sitting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Write the present simple",
+      "instructions": "Write the verb in the present simple.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The Tortoise always ___ (walk) slowly.",
+          "blanks": [
+            [
+              "walks"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Hare ___ (boast) every day.",
+          "blanks": [
+            [
+              "boasts"
+            ]
+          ]
+        },
+        {
+          "prompt": "My father ___ (not / drink) coffee.",
+          "blanks": [
+            [
+              "does not drink",
+              "doesn't drink"
+            ]
+          ]
+        },
+        {
+          "prompt": "___ you ___ (like) races?",
+          "blanks": [
+            [
+              "do"
+            ],
+            [
+              "like"
+            ]
+          ]
+        },
+        {
+          "prompt": "Water ___ (boil) at 100 degrees.",
+          "blanks": [
+            [
+              "boils"
+            ]
+          ]
+        },
+        {
+          "prompt": "The children ___ (go) to bed at nine.",
+          "blanks": [
+            [
+              "go"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Now or always?",
+      "instructions": "Complete with the present simple or the present continuous.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "Usually the Hare ___ (win), but today he ___ (lose).",
+          "blanks": [
+            [
+              "wins"
+            ],
+            [
+              "is losing",
+              "'s losing"
+            ]
+          ]
+        },
+        {
+          "prompt": "I ___ (speak) Kinyarwanda at home, but now I ___ (speak) English.",
+          "blanks": [
+            [
+              "speak"
+            ],
+            [
+              "am speaking",
+              "'m speaking"
+            ]
+          ]
+        },
+        {
+          "prompt": "She often ___ (cook) rice. Today she ___ (cook) beans.",
+          "blanks": [
+            [
+              "cooks"
+            ],
+            [
+              "is cooking",
+              "'s cooking"
+            ]
+          ]
+        },
+        {
+          "prompt": "Look! It ___ (rain). It ___ (rain) a lot in April.",
+          "blanks": [
+            [
+              "is raining",
+              "'s raining"
+            ],
+            [
+              "rains"
+            ]
+          ]
+        },
+        {
+          "prompt": "The Tortoise ___ (not / sleep) now. He ___ (walk).",
+          "blanks": [
+            [
+              "is not sleeping",
+              "isn't sleeping",
+              "'s not sleeping"
+            ],
+            [
+              "is walking",
+              "'s walking"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Spelling",
+      "instructions": "Write the -ing form.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "run → ___",
+          "blanks": [
+            [
+              "running"
+            ]
+          ]
+        },
+        {
+          "prompt": "race → ___",
+          "blanks": [
+            [
+              "racing"
+            ]
+          ]
+        },
+        {
+          "prompt": "lie → ___",
+          "blanks": [
+            [
+              "lying"
+            ]
+          ]
+        },
+        {
+          "prompt": "stop → ___",
+          "blanks": [
+            [
+              "stopping"
+            ]
+          ]
+        },
+        {
+          "prompt": "make → ___",
+          "blanks": [
+            [
+              "making"
+            ]
+          ]
+        },
+        {
+          "prompt": "sit → ___",
+          "blanks": [
+            [
+              "sitting"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Make questions",
+      "instructions": "Make a question. Use the words given.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "the Hare / sleep / now?",
+          "answers": [
+            "Is the Hare sleeping now?"
+          ]
+        },
+        {
+          "prompt": "the Tortoise / often / win / races?",
+          "answers": [
+            "Does the Tortoise often win races?"
+          ]
+        },
+        {
+          "prompt": "What / the animals / watch / at the moment?",
+          "answers": [
+            "What are the animals watching at the moment?",
+            "What are the animals watching?"
+          ]
+        },
+        {
+          "prompt": "Where / you / usually / study?",
+          "answers": [
+            "Where do you usually study?"
+          ]
+        },
+        {
+          "prompt": "Why / the Hare / laugh?",
+          "answers": [
+            "Why is the Hare laughing?",
+            "Why does the Hare laugh?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "The Hare sleeping under a tree.",
+          "answers": [
+            "The Hare is sleeping under a tree."
+          ]
+        },
+        {
+          "prompt": "The Tortoise is walk slowly.",
+          "answers": [
+            "The Tortoise is walking slowly."
+          ]
+        },
+        {
+          "prompt": "I am knowing the answer.",
+          "answers": [
+            "I know the answer."
+          ]
+        },
+        {
+          "prompt": "She go to the market every Saturday.",
+          "answers": [
+            "She goes to the market every Saturday."
+          ]
+        },
+        {
+          "prompt": "Look! The Tortoise wins!",
+          "answers": [
+            "Look! The Tortoise is winning!"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Talk about the race",
+      "instructions": "Choose the best word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "The race ___ now. The animals are excited.",
+          "options": [
+            "is starting",
+            "starts every day"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "The Hare ___ about his speed. He does it all the time.",
+          "options": [
+            "always boasts",
+            "is boasting now"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Right now the Tortoise ___ near the winning-post.",
+          "options": [
+            "is walking",
+            "walks"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Tortoises ___ for a very long time. Some live for 100 years.",
+          "options": [
+            "live",
+            "are living"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Why ___ you ___ ?\" asks the Tortoise. The Hare is lying down.",
+          "options": [
+            "are / stopping",
+            "do / stop"
+          ],
+          "answer": 0
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What does the Hare boast about?",
+      "options": [
+        "His speed",
+        "His strength",
+        "His house"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who accepts the Hare’s challenge?",
+      "options": [
+        "The Fox",
+        "The Lion",
+        "The Tortoise"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "How does the Tortoise answer the Hare?",
+      "options": [
+        "With a laugh",
+        "Quietly",
+        "Angrily"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the Hare say he could do round the Tortoise?",
+      "options": [
+        "Dance",
+        "Sing",
+        "Fly"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What does the Hare do at the start of the race?",
+      "options": [
+        "He walks slowly",
+        "He stays at the start",
+        "He darts almost out of sight"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why does the Hare lie down?",
+      "options": [
+        "Because the race is over",
+        "To show his contempt for the Tortoise",
+        "Because he is hurt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What does the Tortoise do while the Hare sleeps?",
+      "options": [
+        "He plods on",
+        "He sleeps too",
+        "He goes home"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where is the Tortoise when the Hare wakes up?",
+      "options": [
+        "At the start",
+        "Behind the Hare",
+        "Near the winning-post"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Who wins the race?",
+      "options": [
+        "Nobody",
+        "The Tortoise",
+        "The Hare"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Plodding wins the race",
+        "Fast animals always win",
+        "Never race with friends"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Hare and the Tortoise as if it is happening now. Then say: are you more like the Hare or the Tortoise in your studies?",
+    "mustUse": [
+      "at least three verbs in the present continuous",
+      "at least three verbs in the present simple",
+      "two time words (always, now, usually, at the moment...)"
+    ],
+    "modelAnswer": "The Hare always boasts about his speed. Today he is racing the Tortoise. At the start, the Hare is running very fast, and the Tortoise is walking slowly. Now the Hare is lying under a tree and he is sleeping. The Tortoise is still walking. When the Hare wakes up, the Tortoise is crossing the line. I think I am more like the Tortoise. I study a little every day, and I never stop. At the moment, I am learning English with HABLO.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "1–2"
+}

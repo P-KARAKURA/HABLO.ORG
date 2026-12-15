@@ -29,10 +29,28 @@ export const courses = [
     description: 'Two authentic Aesop fables that teach the simple present, modal verbs and pronouns. Everyone starts here.',
     units: [l1, l2, final],
   },
+  ...academyCourses(),
 ]
 
-// The 16 modules of the HABLO Academy (grammar syllabus map). Not written yet, so they show as "coming soon".
-export const upcomingModules = modules
+// HABLO Academy: one course per module of the grammar syllabus map (modules.json).
+// Each lesson is a JSON file in ./academy named by its id (l1-1.json = Lesson 1.1).
+function academyCourses() {
+  const files = import.meta.glob('./academy/*.json', { eager: true, import: 'default' })
+  const byId = Object.fromEntries(Object.values(files).map((u) => [u.id, u]))
+  return modules
+    .map((m) => ({
+      id: `m${String(m.number).padStart(2, '0')}`,
+      code: `MODULE ${m.number}`,
+      title: m.title,
+      level: 'HABLO Academy',
+      description: m.lessons.map((l) => `${l.number} ${l.fable}`).join(' · '),
+      units: m.lessons.map((l) => byId[l.id]).filter(Boolean),
+    }))
+    .filter((c) => c.units.length > 0)
+}
+
+// Modules whose lessons are not written yet show as "coming soon".
+export const upcomingModules = modules.filter((m) => !m.lessons.some((l) => courses.some((c) => c.units.some((u) => u.id === l.id))))
 
 export function stepsFor(unit) {
   return unit.steps ?? STEPS

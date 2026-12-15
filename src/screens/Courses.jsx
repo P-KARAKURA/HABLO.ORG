@@ -46,11 +46,11 @@ export default function Courses() {
         )
       })}
 
-      <section className="space-y-3">
+      {upcomingModules.length > 0 && <section className="space-y-3">
         <div>
           <h2 className="text-lg font-bold text-forest-900">HABLO Academy</h2>
           <p className="text-sm text-slate-600">
-            16 modules, 45 lessons, each built on an authentic Aesop fable.{' '}
+            {upcomingModules.length} more modules, each built on authentic Aesop fables.{' '}
             {academyOpen ? 'Coming soon.' : 'They open after your teacher checks your Starter course: your speaking test and a 5-minute interview.'}
           </p>
         </div>
@@ -75,7 +75,7 @@ export default function Courses() {
             )}
           </Card>
         ))}
-      </section>
+      </section>}
     </div>
   )
 }
