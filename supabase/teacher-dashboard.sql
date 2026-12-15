@@ -1,40 +1,66 @@
--- HABLO teacher dashboard: teachers, the learner list, speaking recordings and teacher checks.
+-- HABLO teacher dashboard: teachers and volunteers, class groups of 25 with join codes,
+-- attendance, roll numbers, speaking recordings, teacher ratings and teacher checks.
 -- Safe to run more than once (Supabase > SQL Editor, or the setup script).
 -- No learner data lives in this file: it only creates empty tables and the rules that protect them.
 
--- ---------- Teachers ----------
+-- =====================================================================
+-- Tables
+-- =====================================================================
+
+-- Teachers: full access. Added only here in SQL (never from the app):
+--   insert into public.teachers (user_id) select id from auth.users where lower(email) = lower('teacher@example.com') on conflict do nothing;
 create table if not exists public.teachers (
   user_id uuid primary key references auth.users (id) on delete cascade,
   added_at timestamptz not null default now()
 );
-alter table public.teachers enable row level security;
--- No policies: nobody can read or change this table from the app. Add teachers in the SQL Editor:
---   insert into public.teachers (user_id) select id from auth.users where lower(email) = lower('teacher@example.com') on conflict do nothing;
 
-create or replace function public.is_teacher()
-returns boolean
-language sql stable security definer
-set search_path = public
-as $$ select exists (select 1 from public.teachers where user_id = auth.uid()) $$;
-revoke execute on function public.is_teacher() from public, anon;
-grant execute on function public.is_teacher() to authenticated;
-
--- ---------- Learner list (name + email, so teachers know who is who) ----------
+-- Learner list (name + email, so teachers know who is who).
 create table if not exists public.students (
   user_id uuid primary key references auth.users (id) on delete cascade,
   name text,
   email text,
   updated_at timestamptz not null default now()
 );
-alter table public.students enable row level security;
-drop policy if exists "Learners and teachers read learners" on public.students;
-drop policy if exists "Learners add themselves" on public.students;
-drop policy if exists "Learners update themselves" on public.students;
-create policy "Learners and teachers read learners" on public.students for select to authenticated using (user_id = auth.uid() or public.is_teacher());
-create policy "Learners add themselves" on public.students for insert to authenticated with check (user_id = auth.uid());
-create policy "Learners update themselves" on public.students for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
 
--- ---------- Speaking test recordings ----------
+-- Class groups of 25. Learners join with the group's code.
+create table if not exists public.class_groups (
+  id uuid primary key default gen_random_uuid(),
+  number serial unique,
+  name text not null,
+  join_code text not null unique,
+  capacity integer not null default 25 check (capacity between 1 and 500),
+  created_at timestamptz not null default now()
+);
+
+-- One group per learner. The roll number comes at formal registration (after 3 classes).
+create table if not exists public.group_members (
+  user_id uuid primary key references auth.users (id) on delete cascade,
+  group_id uuid not null references public.class_groups (id) on delete cascade,
+  joined_at timestamptz not null default now(),
+  roll_number text unique,
+  registered_at timestamptz
+);
+create index if not exists group_members_group_idx on public.group_members (group_id);
+
+-- Volunteers follow up the groups they are given (teachers give them from the dashboard).
+create table if not exists public.volunteer_groups (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  group_id uuid not null references public.class_groups (id) on delete cascade,
+  added_at timestamptz not null default now(),
+  primary key (user_id, group_id)
+);
+
+-- Attendance: one row per learner per day (Kigali time), with minutes spent learning.
+create table if not exists public.activity (
+  user_id uuid not null references auth.users (id) on delete cascade,
+  day date not null,
+  first_seen timestamptz not null default now(),
+  last_seen timestamptz not null default now(),
+  minutes integer not null default 0,
+  primary key (user_id, day)
+);
+
+-- Speaking test recordings (audio in the private Storage bucket "speaking").
 create table if not exists public.speaking_submissions (
   id uuid primary key default gen_random_uuid(),
   user_id uuid not null default auth.uid() references auth.users (id) on delete cascade,
@@ -46,14 +72,22 @@ create table if not exists public.speaking_submissions (
   created_at timestamptz not null default now()
 );
 create index if not exists speaking_submissions_user_idx on public.speaking_submissions (user_id, created_at desc);
-alter table public.speaking_submissions enable row level security;
-drop policy if exists "Learners and teachers read recordings" on public.speaking_submissions;
-drop policy if exists "Learners send their own recordings" on public.speaking_submissions;
-create policy "Learners and teachers read recordings" on public.speaking_submissions for select to authenticated using (user_id = auth.uid() or public.is_teacher());
-create policy "Learners send their own recordings" on public.speaking_submissions for insert to authenticated
-  with check (user_id = auth.uid() and audio_path like auth.uid()::text || '/%');
 
--- ---------- Teacher check: speaking level + 5-minute interview, then the next course opens ----------
+-- Teacher ratings for writing and speaking (out of 20). The best-performer board uses them.
+create table if not exists public.ratings (
+  id uuid primary key default gen_random_uuid(),
+  student_id uuid not null references auth.users (id) on delete cascade,
+  kind text not null check (kind in ('writing', 'speaking')),
+  score integer not null check (score between 0 and 20),
+  unit_id text,
+  note text,
+  teacher_id uuid default auth.uid() references auth.users (id) on delete set null,
+  teacher_name text,
+  created_at timestamptz not null default now()
+);
+create index if not exists ratings_student_idx on public.ratings (student_id);
+
+-- Teacher check after each course: speaking level + 5-minute interview (live call), then the next course opens.
 create table if not exists public.course_reviews (
   student_id uuid not null references auth.users (id) on delete cascade,
   course_id text not null,
@@ -67,22 +101,273 @@ create table if not exists public.course_reviews (
   teacher_name text,
   reviewed_at timestamptz not null default now(),
   primary key (student_id, course_id),
-  -- The next course only opens after the interview.
   constraint approved_needs_interview check (decision <> 'approved' or interview_done)
 );
+
+-- =====================================================================
+-- Who may see what
+-- =====================================================================
+
+create or replace function public.is_teacher()
+returns boolean language sql stable security definer set search_path = public
+as $$ select exists (select 1 from public.teachers where user_id = auth.uid()) $$;
+
+-- 'teacher', 'volunteer' or null: which dashboard this account gets.
+create or replace function public.staff_role()
+returns text language sql stable security definer set search_path = public
+as $$
+  select case
+    when exists (select 1 from public.teachers where user_id = auth.uid()) then 'teacher'
+    when exists (select 1 from public.volunteer_groups where user_id = auth.uid()) then 'volunteer'
+  end
+$$;
+
+-- Teachers follow every learner; a volunteer follows the learners in their groups.
+create or replace function public.can_follow(student uuid)
+returns boolean language sql stable security definer set search_path = public
+as $$
+  select exists (select 1 from public.teachers where user_id = auth.uid())
+      or exists (
+        select 1 from public.volunteer_groups v join public.group_members m on m.group_id = v.group_id
+        where v.user_id = auth.uid() and m.user_id = student
+      )
+$$;
+
+create or replace function public.can_see_group(g uuid)
+returns boolean language sql stable security definer set search_path = public
+as $$
+  select exists (select 1 from public.teachers where user_id = auth.uid())
+      or exists (select 1 from public.volunteer_groups where user_id = auth.uid() and group_id = g)
+      or exists (select 1 from public.group_members where user_id = auth.uid() and group_id = g)
+$$;
+
+-- Same, for a Storage folder name (the learner's id).
+create or replace function public.can_follow_folder(folder text)
+returns boolean language plpgsql stable security definer set search_path = public
+as $$
+begin
+  if folder is null or folder !~ '^[0-9a-fA-F-]{36}$' then return false; end if;
+  return public.can_follow(folder::uuid);
+end $$;
+
+alter table public.teachers enable row level security;
+alter table public.students enable row level security;
+alter table public.class_groups enable row level security;
+alter table public.group_members enable row level security;
+alter table public.volunteer_groups enable row level security;
+alter table public.activity enable row level security;
+alter table public.speaking_submissions enable row level security;
+alter table public.ratings enable row level security;
 alter table public.course_reviews enable row level security;
+
+drop policy if exists "Learners and teachers read learners" on public.students;
+drop policy if exists "Learners add themselves" on public.students;
+drop policy if exists "Learners update themselves" on public.students;
+create policy "Learners and teachers read learners" on public.students for select to authenticated using (user_id = auth.uid() or public.can_follow(user_id));
+create policy "Learners add themselves" on public.students for insert to authenticated with check (user_id = auth.uid());
+create policy "Learners update themselves" on public.students for update to authenticated using (user_id = auth.uid()) with check (user_id = auth.uid());
+
+drop policy if exists "See own groups" on public.class_groups;
+drop policy if exists "Teachers change groups" on public.class_groups;
+create policy "See own groups" on public.class_groups for select to authenticated using (public.can_see_group(id));
+create policy "Teachers change groups" on public.class_groups for update to authenticated using (public.is_teacher()) with check (public.is_teacher());
+
+drop policy if exists "See group members" on public.group_members;
+drop policy if exists "Teachers remove group members" on public.group_members;
+create policy "See group members" on public.group_members for select to authenticated using (user_id = auth.uid() or public.can_follow(user_id));
+create policy "Teachers remove group members" on public.group_members for delete to authenticated using (public.is_teacher());
+
+drop policy if exists "See volunteer groups" on public.volunteer_groups;
+create policy "See volunteer groups" on public.volunteer_groups for select to authenticated using (user_id = auth.uid() or public.is_teacher());
+
+drop policy if exists "See attendance" on public.activity;
+create policy "See attendance" on public.activity for select to authenticated using (user_id = auth.uid() or public.can_follow(user_id));
+
+drop policy if exists "Learners and teachers read recordings" on public.speaking_submissions;
+drop policy if exists "Learners send their own recordings" on public.speaking_submissions;
+create policy "Learners and teachers read recordings" on public.speaking_submissions for select to authenticated using (user_id = auth.uid() or public.can_follow(user_id));
+create policy "Learners send their own recordings" on public.speaking_submissions for insert to authenticated
+  with check (user_id = auth.uid() and audio_path like auth.uid()::text || '/%');
+
+drop policy if exists "See ratings" on public.ratings;
+drop policy if exists "Teachers rate" on public.ratings;
+drop policy if exists "Teachers delete ratings" on public.ratings;
+create policy "See ratings" on public.ratings for select to authenticated using (student_id = auth.uid() or public.can_follow(student_id));
+create policy "Teachers rate" on public.ratings for insert to authenticated with check (public.is_teacher());
+create policy "Teachers delete ratings" on public.ratings for delete to authenticated using (public.is_teacher());
+
 drop policy if exists "Learners and teachers read checks" on public.course_reviews;
 drop policy if exists "Teachers add checks" on public.course_reviews;
 drop policy if exists "Teachers change checks" on public.course_reviews;
-create policy "Learners and teachers read checks" on public.course_reviews for select to authenticated using (student_id = auth.uid() or public.is_teacher());
+create policy "Learners and teachers read checks" on public.course_reviews for select to authenticated using (student_id = auth.uid() or public.can_follow(student_id));
 create policy "Teachers add checks" on public.course_reviews for insert to authenticated with check (public.is_teacher());
 create policy "Teachers change checks" on public.course_reviews for update to authenticated using (public.is_teacher()) with check (public.is_teacher());
 
--- ---------- Teachers can read learners' progress (lessons, quiz scores) ----------
 drop policy if exists "Teachers read progress" on public.progress;
-create policy "Teachers read progress" on public.progress for select to authenticated using (public.is_teacher());
+create policy "Teachers read progress" on public.progress for select to authenticated using (public.can_follow(user_id));
 
--- ---------- Audio files: private bucket, one folder per learner ----------
+-- =====================================================================
+-- Actions (run on the server so the rules cannot be skipped)
+-- =====================================================================
+
+-- A learner joins a group with its code. Full groups (25) refuse; registered learners cannot move.
+create or replace function public.join_group(code text)
+returns json language plpgsql security definer set search_path = public
+as $$
+declare
+  g public.class_groups;
+  current_member public.group_members;
+  taken integer;
+begin
+  if auth.uid() is null then raise exception 'not_signed_in'; end if;
+  select * into g from public.class_groups where join_code = upper(regexp_replace(coalesce(code, ''), '\s', '', 'g'));
+  if not found then raise exception 'code_not_found'; end if;
+  select * into current_member from public.group_members where user_id = auth.uid();
+  if found and current_member.group_id = g.id then return json_build_object('id', g.id, 'name', g.name); end if;
+  if found and current_member.roll_number is not null then raise exception 'already_registered'; end if;
+  perform 1 from public.class_groups where id = g.id for update;
+  select count(*) into taken from public.group_members where group_id = g.id;
+  if taken >= g.capacity then raise exception 'group_full'; end if;
+  insert into public.group_members (user_id, group_id) values (auth.uid(), g.id)
+    on conflict (user_id) do update set group_id = excluded.group_id, joined_at = now();
+  perform public.claim_roll_number();
+  return json_build_object('id', g.id, 'name', g.name);
+end $$;
+
+-- The app calls this about once a minute while a learner is using it.
+create or replace function public.log_activity()
+returns void language plpgsql security definer set search_path = public
+as $$
+declare today date := (now() at time zone 'Africa/Kigali')::date;
+begin
+  if auth.uid() is null then return; end if;
+  insert into public.activity (user_id, day) values (auth.uid(), today)
+  on conflict (user_id, day) do update set
+    minutes = public.activity.minutes + case when now() - public.activity.last_seen between interval '50 seconds' and interval '5 minutes' then 1 else 0 end,
+    last_seen = case when now() - public.activity.last_seen >= interval '50 seconds' then now() else public.activity.last_seen end;
+end $$;
+
+-- Teachers open a new group: "Group N" with a 6-letter code.
+create or replace function public.create_group(group_name text default null, group_capacity integer default 25)
+returns public.class_groups language plpgsql security definer set search_path = public
+as $$
+declare
+  g public.class_groups;
+  new_code text;
+  letters constant text := 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+begin
+  if not public.is_teacher() then raise exception 'teachers_only'; end if;
+  loop
+    new_code := '';
+    for i in 1..6 loop new_code := new_code || substr(letters, 1 + floor(random() * length(letters))::int, 1); end loop;
+    exit when not exists (select 1 from public.class_groups where join_code = new_code);
+  end loop;
+  insert into public.class_groups (name, join_code, capacity) values (coalesce(nullif(trim(group_name), ''), 'New group'), new_code, group_capacity) returning * into g;
+  if nullif(trim(group_name), '') is null then
+    update public.class_groups set name = 'Group ' || g.number where id = g.id returning * into g;
+  end if;
+  return g;
+end $$;
+
+-- Formal registration: the next roll number in the learner's group, like HC-03-07.
+-- Internal: called by claim_roll_number (automatic, after 3 lessons) and register_student (teacher).
+create or replace function public.assign_roll_number(student uuid)
+returns text language plpgsql security definer set search_path = public
+as $$
+declare
+  m public.group_members;
+  g public.class_groups;
+  n integer;
+  roll text;
+begin
+  select * into m from public.group_members where user_id = student for update;
+  if not found then return null; end if;
+  if m.roll_number is not null then return m.roll_number; end if;
+  select * into g from public.class_groups where id = m.group_id for update;
+  select count(*) + 1 into n from public.group_members where group_id = g.id and roll_number is not null;
+  loop
+    roll := 'HC-' || lpad(g.number::text, 2, '0') || '-' || lpad(n::text, 2, '0');
+    exit when not exists (select 1 from public.group_members where roll_number = roll);
+    n := n + 1;
+  end loop;
+  update public.group_members set roll_number = roll, registered_at = now() where user_id = student;
+  return roll;
+end $$;
+
+-- Lessons the learner has finished (the speaking test is the last step of every lesson and test).
+create or replace function public.lessons_finished(student uuid)
+returns integer language sql stable security definer set search_path = public
+as $$
+  select count(*)::int from public.progress p, jsonb_each(coalesce(p.data -> 'units', '{}'::jsonb)) u
+  where p.user_id = student and coalesce(u.value -> 'done', '[]'::jsonb) ? 'speaking'
+$$;
+
+-- Automatic registration: after the first 3 classes (lessons) a learner in a group gets a roll number.
+create or replace function public.claim_roll_number()
+returns text language plpgsql security definer set search_path = public
+as $$
+begin
+  if auth.uid() is null then return null; end if;
+  if public.lessons_finished(auth.uid()) < 3 then
+    return (select roll_number from public.group_members where user_id = auth.uid());
+  end if;
+  return public.assign_roll_number(auth.uid());
+end $$;
+
+-- Teachers can also register a learner by hand.
+create or replace function public.register_student(student uuid)
+returns text language plpgsql security definer set search_path = public
+as $$
+declare roll text;
+begin
+  if not public.is_teacher() then raise exception 'teachers_only'; end if;
+  roll := public.assign_roll_number(student);
+  if roll is null then raise exception 'not_in_a_group'; end if;
+  return roll;
+end $$;
+
+-- Teachers give a volunteer a group by email (the volunteer must have signed up first).
+create or replace function public.add_volunteer(volunteer_email text, g uuid)
+returns boolean language plpgsql security definer set search_path = public
+as $$
+declare v uuid;
+begin
+  if not public.is_teacher() then raise exception 'teachers_only'; end if;
+  select id into v from auth.users where lower(email) = lower(trim(volunteer_email));
+  if v is null then return false; end if;
+  insert into public.volunteer_groups (user_id, group_id) values (v, g) on conflict do nothing;
+  return true;
+end $$;
+
+create or replace function public.remove_volunteer(v uuid, g uuid)
+returns void language plpgsql security definer set search_path = public
+as $$
+begin
+  if not public.is_teacher() then raise exception 'teachers_only'; end if;
+  delete from public.volunteer_groups where user_id = v and group_id = g;
+end $$;
+
+-- Volunteers and their groups, with emails (teachers only).
+create or replace function public.list_volunteers()
+returns table (user_id uuid, email text, group_id uuid) language plpgsql stable security definer set search_path = public
+as $$
+begin
+  if not public.is_teacher() then raise exception 'teachers_only'; end if;
+  return query select v.user_id, u.email::text, v.group_id from public.volunteer_groups v join auth.users u on u.id = v.user_id;
+end $$;
+
+revoke execute on function public.is_teacher(), public.staff_role(), public.can_follow(uuid), public.can_follow_folder(text), public.can_see_group(uuid),
+  public.join_group(text), public.log_activity(), public.create_group(text, integer), public.register_student(uuid), public.claim_roll_number(), public.lessons_finished(uuid),
+  public.add_volunteer(text, uuid), public.remove_volunteer(uuid, uuid), public.list_volunteers() from public, anon;
+grant execute on function public.is_teacher(), public.staff_role(), public.can_follow(uuid), public.can_follow_folder(text), public.can_see_group(uuid),
+  public.join_group(text), public.log_activity(), public.create_group(text, integer), public.register_student(uuid), public.claim_roll_number(), public.lessons_finished(uuid),
+  public.add_volunteer(text, uuid), public.remove_volunteer(uuid, uuid), public.list_volunteers() to authenticated;
+-- Internal only (no direct calls from the app).
+revoke execute on function public.assign_roll_number(uuid) from public, anon, authenticated;
+
+-- =====================================================================
+-- Audio files: private bucket, one folder per learner
+-- =====================================================================
 insert into storage.buckets (id, name, public, file_size_limit)
 values ('speaking', 'speaking', false, 5242880)
 on conflict (id) do update set public = false, file_size_limit = 5242880;
@@ -91,4 +376,4 @@ drop policy if exists "Learners and teachers listen to recordings" on storage.ob
 create policy "Learners upload their own recordings" on storage.objects for insert to authenticated
   with check (bucket_id = 'speaking' and (storage.foldername(name))[1] = auth.uid()::text);
 create policy "Learners and teachers listen to recordings" on storage.objects for select to authenticated
-  using (bucket_id = 'speaking' and ((storage.foldername(name))[1] = auth.uid()::text or public.is_teacher()));
+  using (bucket_id = 'speaking' and ((storage.foldername(name))[1] = auth.uid()::text or public.can_follow_folder((storage.foldername(name))[1])));

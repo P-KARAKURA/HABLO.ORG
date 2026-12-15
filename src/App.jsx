@@ -62,7 +62,7 @@ function Router() {
 
   if (status === 'loading' || !splashDone) return <Splash />
 
-  if (teacherPage) return status === 'signedIn' ? <TeacherDashboard studentId={params[0]} /> : <TeacherLogIn />
+  if (teacherPage) return status === 'signedIn' ? <TeacherDashboard params={params} /> : <TeacherLogIn />
 
   if (status === 'signedOut') {
     const Page = SIGNED_OUT_PAGES[page] ?? Welcome

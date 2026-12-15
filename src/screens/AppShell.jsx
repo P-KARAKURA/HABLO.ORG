@@ -1,4 +1,5 @@
 import { Logo } from '../components/ui'
+import { useAttendance } from '../lib/teacher'
 
 const TABS = [
   { page: 'home', href: '#/', label: 'Home', icon: 'M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z' },
@@ -12,6 +13,8 @@ const TAB_FOR = { home: 'home', courses: 'courses', course: 'courses', lesson: '
 
 export default function AppShell({ page, children }) {
   const active = TAB_FOR[page] ?? 'home'
+  // Attendance for the teacher: about once a minute while the learner has HABLO open.
+  useAttendance(true)
   return (
     <div className="mx-auto flex min-h-dvh max-w-md flex-col bg-forest-50">
       <header className="print:hidden sticky top-0 z-10 flex items-center justify-between bg-forest-900 px-4 py-3 text-white">

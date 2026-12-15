@@ -4,7 +4,8 @@ import { useProgress } from '../lib/progress'
 import { Alert, Button, Card, TextField } from '../components/ui'
 import { GOALS } from '../content/goals'
 import { platform } from '../lib/platform'
-import { isTeacher } from '../lib/teacher'
+import { staffRole } from '../lib/teacher'
+import MyClass from '../components/MyClass'
 
 export default function Profile() {
   const { user, updateProfile, signOut, hasServer } = useAuth()
@@ -17,7 +18,7 @@ export default function Profile() {
 
   // Teachers get a link to their dashboard (website only).
   useEffect(() => {
-    if (platform === 'web') isTeacher().then(setTeacher)
+    if (platform === 'web') staffRole().then((role) => setTeacher(Boolean(role)))
   }, [user.id])
 
   const save = async () => {
@@ -41,6 +42,8 @@ export default function Profile() {
           👩‍🏫 Open the teacher dashboard →
         </a>
       )}
+
+      <MyClass />
 
       <Card className="space-y-4">
         <h2 className="font-bold text-forest-900">My details</h2>

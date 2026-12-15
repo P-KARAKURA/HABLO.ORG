@@ -4,6 +4,7 @@ import { useProgress } from '../lib/progress'
 import { isCourseDone, learnerStats, nextUp, percentDone } from '../lib/progressRules'
 import { Card, ProgressBar } from '../components/ui'
 import TeacherCheck from '../components/TeacherCheck'
+import MyClass from '../components/MyClass'
 
 function greeting() {
   const h = new Date().getHours()
@@ -45,6 +46,7 @@ export default function Home() {
         </Card>
       )}
       {!next && courses.map((c) => <TeacherCheck key={c.id} course={c} />)}
+      <MyClass />
 
       <section className="grid grid-cols-3 gap-3">
         <Card className="text-center">

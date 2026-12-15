@@ -118,7 +118,17 @@ The Supabase library is only downloaded when the keys are set, so device mode st
 
 ## Teacher dashboard (website only)
 
-After a course, a teacher checks each learner before the next course opens:
+**Classes of 25.** Teachers open classes ("Group 1", "Group 2", ...) in the dashboard. Each class has a 6-letter class code. A learner types the code on their Home or Profile page to join; a full class (25) refuses new learners, so the teacher opens a new one.
+
+**Attendance.** While a learner has HABLOCLASS open, the app tells the server about once a minute. The dashboard shows days and minutes per learner (last 7 and 30 days) and the last visit.
+
+**Roll numbers.** After the first 3 lessons in the app, a learner in a class is registered automatically with a roll number like `HC-01-07` (class 01, learner 07). Teachers can also register a learner by hand.
+
+**Ratings and best performers.** Teachers rate writing and speaking (out of 20). Each class page shows the top 3 in speaking, writing and overall, and a table of all learners by roll number.
+
+**Volunteers.** A volunteer signs up on the website like a learner. A teacher adds the volunteer's email to a class; the volunteer then sees that class only (read-only) to follow up its learners by roll number.
+
+**Teacher check after each course.** After a course, a teacher checks each learner before the next course opens:
 
 1. The learner passes the final 45-second speaking test. The recording is sent to the teacher (private Supabase Storage bucket `speaking`).
 2. The teacher opens **<website>/#/teacher** in any browser (computer or phone), listens, and scores the speaking test with the course rubric.
