@@ -1,6 +1,10 @@
 import { useState } from 'react'
 import { Alert, FullLogo } from '../components/ui'
 import GoogleButton from './GoogleButton'
+import { AFTER_SIGN_IN } from '../lib/useHashRoute'
+
+// Job practice from the opening screen: sign up first, then go straight to it.
+const startDirect = (kind) => sessionStorage.setItem(AFTER_SIGN_IN, `/direct/${kind}`)
 
 export default function Welcome() {
   const [error, setError] = useState(null)
@@ -15,6 +19,15 @@ export default function Welcome() {
           <li className="flex gap-3"><span className="text-gold-500">●</span> Record a 45-second speaking test</li>
           <li className="flex gap-3"><span className="text-gold-500">●</span> Watch your progress grow</li>
         </ul>
+        <div className="mt-8 space-y-3 rounded-2xl bg-white/10 p-4">
+          <p className="font-semibold text-gold-500">Looking for a job? Start here, no course needed:</p>
+          <a href="#/signup" onClick={() => startDirect('interview')} className="flex min-h-12 items-center gap-3 rounded-xl bg-white px-4 font-semibold text-forest-900 active:bg-forest-50">
+            <span aria-hidden="true">💼</span> Job interview practice
+          </a>
+          <a href="#/signup" onClick={() => startDirect('exam')} className="flex min-h-12 items-center gap-3 rounded-xl bg-white px-4 font-semibold text-forest-900 active:bg-forest-50">
+            <span aria-hidden="true">📝</span> Job English exam
+          </a>
+        </div>
       </div>
       <div className="space-y-3 rounded-t-3xl bg-forest-50 px-6 pt-6 pb-8 text-slate-900">
         {error && <Alert>{error}</Alert>}

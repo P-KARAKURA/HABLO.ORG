@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { AuthProvider, useAuth } from './lib/auth'
 import { ProgressProvider } from './lib/progress'
-import { go, useHashRoute } from './lib/useHashRoute'
+import { AFTER_SIGN_IN, go, useHashRoute } from './lib/useHashRoute'
 import { hasServer } from './lib/backend'
 import { platform } from './lib/platform'
 import { saveStudentProfile } from './lib/teacher'
@@ -49,6 +49,12 @@ function Router() {
     if (status === 'signedIn' && signedOutPage) go('/')
     // Coming back from Google or an email link leaves tokens in the address; tidy it.
     if (status === 'signedIn' && window.location.hash.includes('access_token')) go('/')
+    // A learner who chose job practice on the opening screen goes straight to it after signing in.
+    const after = sessionStorage.getItem(AFTER_SIGN_IN)
+    if (status === 'signedIn' && after) {
+      sessionStorage.removeItem(AFTER_SIGN_IN)
+      go(after)
+    }
     // A teacher who logged in with Google on the dashboard goes back to it.
     if (status === 'signedIn' && sessionStorage.getItem(TEACHER_RETURN)) {
       sessionStorage.removeItem(TEACHER_RETURN)

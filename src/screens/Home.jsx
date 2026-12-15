@@ -47,7 +47,7 @@ export default function Home() {
         </Card>
       )}
       {!next && courses.map((c) => <TeacherCheck key={c.id} course={c} />)}
-      {user.goal === 'job' && hasServer && <DirectCards />}
+      {hasServer && <DirectCards />}
       <MyClass />
 
       <section className="grid grid-cols-3 gap-3">

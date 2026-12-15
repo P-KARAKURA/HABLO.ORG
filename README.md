@@ -128,7 +128,7 @@ The Supabase library is only downloaded when the keys are set, so device mode st
 
 **Facilitators (volunteers).** A facilitator signs up on the website like a learner. A teacher adds the facilitator's email to a class; the facilitator then sees that class only, follows up its learners by roll number, and rates their writing and speaking. The owner/teacher prepares the courses, gives the interviews and opens the next course.
 
-**Direct sessions (for jobs).** Without taking a course, a learner can do **Job interview practice** (record answers to interview questions) or the **English level exam** (20 written + 2 speaking questions), then ask for a 5-minute phone call. Teachers see the requests under "Direct sessions", listen, call, and give a level. Questions are in `src/content/direct/direct.json` (first draft, to be checked by Patrick). Learners whose goal is "Find a job" see these first.
+**Direct sessions (for jobs).** Without taking a course, a learner can do **Job interview practice** (record answers to interview questions) or the **English level exam** (20 written + 2 speaking questions), then ask for a 5-minute phone call. Teachers see the requests under "Direct sessions", listen, call, and give a level. Questions are in `src/content/direct/direct.json` (first draft, to be checked by Patrick). They are on the opening screen and at the top of Home and Courses for everyone.
 
 **No copy and paste** in the learner app's lessons and tests (copy, cut, paste, right-click and drag are blocked).
 

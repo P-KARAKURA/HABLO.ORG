@@ -8,8 +8,8 @@ import { DirectCards } from './Direct'
 
 export default function Courses() {
   const { unitProgress, reviews, needsTeacher } = useProgress()
-  const { user, hasServer } = useAuth()
-  const jobFirst = hasServer && user.goal === 'job'
+  const { hasServer } = useAuth()
+  const jobFirst = hasServer
   const [open, setOpen] = useState(null)
 
   return (
@@ -58,7 +58,7 @@ export default function Courses() {
                 <p className="text-xs text-slate-500">Module {m.number} · {m.lessons.length} lessons</p>
                 <p className="font-semibold">{m.title}</p>
               </div>
-              <span className="shrink-0 rounded-full bg-leaf-100 px-3 py-1 text-xs font-semibold text-leaf-500">Open</span>
+              <span className="shrink-0 rounded-full bg-slate-100 px-3 py-1 text-xs text-slate-500">Soon</span>
             </button>
             {open === m.number && (
               <ul className="space-y-2 border-t border-forest-50 px-4 py-3">

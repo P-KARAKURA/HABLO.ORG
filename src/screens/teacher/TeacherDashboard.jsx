@@ -29,14 +29,17 @@ function unitProgressFor(student) {
   return (unitId) => ({ done: [], scores: {}, ...units[unitId] })
 }
 
-// Where a learner is now: the first course the teacher has not approved yet.
+// Where a learner is now: a finished course waiting for the teacher comes first, then one that needs
+// more practice, then the course they are learning. All courses are open, so any of them can be finished.
 function currentCheck(student) {
   const up = unitProgressFor(student)
-  for (const course of courses) {
-    const state = teacherCheck(course, up, student.reviews, true)
-    if (state !== 'approved') return { course, state }
+  const states = courses.map((course) => ({ course, state: teacherCheck(course, up, student.reviews, true) }))
+  for (const want of ['waiting', 'practice']) {
+    const found = states.find((s) => s.state === want)
+    if (found) return found
   }
-  return { course: courses.at(-1), state: 'approved' }
+  const started = states.find((s) => s.state === 'learning' && s.course.units.some((u) => up(u.id).done.length))
+  return started ?? states.find((s) => s.state === 'learning') ?? { course: courses.at(-1), state: 'approved' }
 }
 
 function Badge({ state }) {

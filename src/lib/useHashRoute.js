@@ -20,6 +20,9 @@ export function useHashRoute() {
   return route
 }
 
+// Where to go once the learner is signed in (set on the opening screen, e.g. job interview practice).
+export const AFTER_SIGN_IN = 'hablo.afterSignIn'
+
 export function go(path) {
   window.location.hash = path
 }
