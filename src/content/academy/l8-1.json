@@ -1,0 +1,644 @@
+{
+  "id": "l8-1",
+  "course": "m08",
+  "number": 1,
+  "title": "The Wolf and the Lamb",
+  "summary": "An authentic Aesop fable. Making questions; question words; indirect questions (Do you know where ...?).",
+  "moral": "Any excuse will serve a tyrant.",
+  "warmup": [
+    "What questions would you ask a person who accuses you of something you didn’t do?",
+    "Why do strong people sometimes look for excuses?"
+  ],
+  "story": {
+    "title": "The Wolf and the Lamb",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Once upon a time a Wolf was lapping at a spring on a hillside, when, looking up, what should he see but a Lamb just beginning to drink a little lower down. “There’s my supper,” thought he, “if only I can find some excuse to seize it.” Then he called out to the Lamb, “How dare you muddle the water from which I am drinking?”",
+      "“Nay, master, nay,” said Lambikin; “if the water be muddy up there, I cannot be the cause of it, for it runs down from you to me.”",
+      "“Well, then,” said the Wolf, “why did you call me bad names this time last year?”",
+      "“That cannot be,” said the Lamb; “I am only six months old.”",
+      "“I don’t care,” snarled the Wolf; “if it was not you it was your father;” and with that he rushed upon the poor little Lamb and",
+      "WARRA WARRA WARRA WARRA WARRA",
+      "ate her all up. But before she died she gasped out—"
+    ],
+    "moral": "Any excuse will serve a tyrant.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Wolf is drinking at a stream. Lower down, a Lamb is drinking too. The Wolf wants to eat her, but he wants an excuse. \"Why are you making my water dirty?\" he asks.",
+      "\"How can I do that?\" says the Lamb. \"The water runs from you to me.\" \"Then why did you call me bad names last year?\" asks the Wolf. \"How old do you think I am?\" says the Lamb. \"I’m only six months old.\"",
+      "\"Do you know who I am?\" the Wolf shouts. \"I don’t care if it was you or your father!\" And he eats her. Any excuse will do for a tyrant."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "lap",
+      "type": "v",
+      "meaning": "to drink with the tongue",
+      "example": "a Wolf was lapping at a spring"
+    },
+    {
+      "word": "spring",
+      "type": "n",
+      "meaning": "a place where water comes out of the ground",
+      "example": "at a spring on a hillside"
+    },
+    {
+      "word": "excuse",
+      "type": "n",
+      "meaning": "a reason given to explain or defend an action",
+      "example": "some excuse to seize it"
+    },
+    {
+      "word": "muddle",
+      "type": "v",
+      "meaning": "(here) to make water dirty and cloudy",
+      "example": "muddle the water from which I am drinking"
+    },
+    {
+      "word": "muddy",
+      "type": "adj",
+      "meaning": "dirty with soft earth",
+      "example": "if the water be muddy up there"
+    },
+    {
+      "word": "cause",
+      "type": "n",
+      "meaning": "the thing that makes something happen",
+      "example": "I cannot be the cause of it"
+    },
+    {
+      "word": "name",
+      "type": "n",
+      "meaning": "(call someone names) to say rude words to them",
+      "example": "call me bad names"
+    },
+    {
+      "word": "snarl",
+      "type": "v",
+      "meaning": "to speak angrily, showing teeth",
+      "example": "snarled the Wolf"
+    },
+    {
+      "word": "gasp",
+      "type": "v",
+      "meaning": "to speak with short, quick breaths",
+      "example": "she gasped out"
+    },
+    {
+      "word": "tyrant",
+      "type": "n",
+      "meaning": "a cruel ruler who uses power unfairly",
+      "example": "Any excuse will serve a tyrant"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Making questions",
+      "blocks": [
+        {
+          "type": "table",
+          "head": [
+            "Statement",
+            "Question"
+          ],
+          "rows": [
+            [
+              "You are drinking.",
+              "Are you drinking?"
+            ],
+            [
+              "She lives here.",
+              "Where does she live?"
+            ],
+            [
+              "You called me names.",
+              "Why did you call me names?"
+            ],
+            [
+              "He has eaten.",
+              "Has he eaten?"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Subject questions have no do: Who called you? (not Who did call you?) What happened? (not What did happen?)"
+        }
+      ]
+    },
+    {
+      "title": "Indirect questions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "After Do you know ...? Can you tell me ...? I wonder ..., use normal word order (subject + verb) and no do."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Where is the stream? → Do you know where the stream is?",
+            "How old is she? → Can you tell me how old she is?",
+            "Did he come? → I wonder if he came."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Make the question",
+      "instructions": "Write a question for the words.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "you / drink / from this stream? (present continuous)",
+          "answers": [
+            "Are you drinking from this stream?"
+          ]
+        },
+        {
+          "prompt": "Where / the Lamb / live?",
+          "answers": [
+            "Where does the Lamb live?"
+          ]
+        },
+        {
+          "prompt": "Why / you / call me names? (past)",
+          "answers": [
+            "Why did you call me names?"
+          ]
+        },
+        {
+          "prompt": "How old / you?",
+          "answers": [
+            "How old are you?"
+          ]
+        },
+        {
+          "prompt": "you / ever / see a wolf?",
+          "answers": [
+            "Have you ever seen a wolf?"
+          ]
+        },
+        {
+          "prompt": "What time / the market / open?",
+          "answers": [
+            "What time does the market open?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Question words",
+      "instructions": "Choose the question word.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"___ old are you?\" \"Six months.\"",
+          "options": [
+            "How",
+            "What"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ did you call me names?\" \"I didn’t!\"",
+          "options": [
+            "Why",
+            "Who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ does the water run?\" \"From you to me.\"",
+          "options": [
+            "Which way",
+            "How much"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ is your father?\" \"He is dead.\"",
+          "options": [
+            "Where",
+            "When"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ book is this?\" \"It’s mine.\"",
+          "options": [
+            "Whose",
+            "Who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"___ often do you come here?\" \"Every day.\"",
+          "options": [
+            "How",
+            "What"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Subject or object question?",
+      "instructions": "Choose the correct question.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "___ the water dirty? (Something made it dirty.)",
+          "options": [
+            "What made",
+            "What did make"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ you call? (You called someone.)",
+          "options": [
+            "Who did",
+            "Who"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ last year? (Something happened.)",
+          "options": [
+            "What happened",
+            "What did happen"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ the Lamb? (Someone ate her.)",
+          "options": [
+            "Who ate",
+            "Who did eat"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "___ the Wolf want? (He wants something.)",
+          "options": [
+            "What does",
+            "What"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Indirect questions",
+      "instructions": "Begin with the words in brackets.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Where is the stream? (Do you know ...)",
+          "answers": [
+            "Do you know where the stream is?"
+          ]
+        },
+        {
+          "prompt": "How old is the Lamb? (Can you tell me ...)",
+          "answers": [
+            "Can you tell me how old the Lamb is?"
+          ]
+        },
+        {
+          "prompt": "What time does the bus leave? (Do you know ...)",
+          "answers": [
+            "Do you know what time the bus leaves?"
+          ]
+        },
+        {
+          "prompt": "Did the Wolf eat her? (I wonder ...)",
+          "answers": [
+            "I wonder if the Wolf ate her.",
+            "I wonder whether the Wolf ate her."
+          ]
+        },
+        {
+          "prompt": "Where does she live? (Could you tell me ...)",
+          "answers": [
+            "Could you tell me where she lives?"
+          ]
+        },
+        {
+          "prompt": "Is the shop open? (Do you know ...)",
+          "answers": [
+            "Do you know if the shop is open?",
+            "Do you know whether the shop is open?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Short questions",
+      "instructions": "Ask a question about the missing part.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "The Wolf was drinking at ___. (Where?)",
+          "answers": [
+            "Where was the Wolf drinking?"
+          ]
+        },
+        {
+          "prompt": "The Lamb is ___ months old. (How old?)",
+          "answers": [
+            "How old is the Lamb?"
+          ]
+        },
+        {
+          "prompt": "He wanted ___ to eat. (What?)",
+          "answers": [
+            "What did he want to eat?"
+          ]
+        },
+        {
+          "prompt": "She arrived ___ . (When?)",
+          "answers": [
+            "When did she arrive?"
+          ]
+        },
+        {
+          "prompt": "___ called me names. (Who?)",
+          "answers": [
+            "Who called me names?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "Where you live?",
+          "answers": [
+            "Where do you live?"
+          ]
+        },
+        {
+          "prompt": "Why you called me names?",
+          "answers": [
+            "Why did you call me names?"
+          ]
+        },
+        {
+          "prompt": "Do you know where is the stream?",
+          "answers": [
+            "Do you know where the stream is?"
+          ]
+        },
+        {
+          "prompt": "Who did break the window?",
+          "answers": [
+            "Who broke the window?"
+          ]
+        },
+        {
+          "prompt": "Can you tell me what time does it start?",
+          "answers": [
+            "Can you tell me what time it starts?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "At the stream",
+      "instructions": "Complete the questions.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"How ___ you make my water dirty?\" asked the Wolf.",
+          "blanks": [
+            [
+              "dare"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"How ___ I muddy the water? It runs from you to me.\"",
+          "blanks": [
+            [
+              "can"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Why ___ you call me names last year?\"",
+          "blanks": [
+            [
+              "did"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"How old ___ you think I am?\"",
+          "blanks": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Do you know who I ___?\" shouted the Wolf.",
+          "blanks": [
+            [
+              "am"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Polite questions",
+      "instructions": "Make the question more polite.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "Where is the toilet? (Could you tell me ...)",
+          "answers": [
+            "Could you tell me where the toilet is?"
+          ]
+        },
+        {
+          "prompt": "How much does this cost? (Do you know ...)",
+          "answers": [
+            "Do you know how much this costs?"
+          ]
+        },
+        {
+          "prompt": "When does the class start? (Can you tell me ...)",
+          "answers": [
+            "Can you tell me when the class starts?"
+          ]
+        },
+        {
+          "prompt": "Is the doctor here? (Do you know ...)",
+          "answers": [
+            "Do you know if the doctor is here?",
+            "Do you know whether the doctor is here?"
+          ]
+        },
+        {
+          "prompt": "Where did you buy that bag? (Can I ask ...)",
+          "answers": [
+            "Can I ask where you bought that bag?"
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where was the Wolf drinking?",
+      "options": [
+        "At a spring on a hillside",
+        "In a lake",
+        "From a pitcher"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where was the Lamb drinking?",
+      "options": [
+        "Higher up",
+        "At home",
+        "A little lower down"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Wolf want to find?",
+      "options": [
+        "A friend",
+        "An excuse to seize the Lamb",
+        "Some water"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the Wolf first say the Lamb did?",
+      "options": [
+        "Muddled his water",
+        "Stole his food",
+        "Laughed at him"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Why could the Lamb not be the cause?",
+      "options": [
+        "She was not drinking",
+        "She was asleep",
+        "The water ran down from the Wolf to her"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What was the Wolf’s second excuse?",
+      "options": [
+        "She ran away",
+        "She called him bad names last year",
+        "She was too fat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How old was the Lamb?",
+      "options": [
+        "Six months old",
+        "One year old",
+        "Two years old"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who did the Wolf blame next?",
+      "options": [
+        "Her mother",
+        "Her brother",
+        "Her father"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What happened to the Lamb?",
+      "options": [
+        "A shepherd saved her",
+        "The Wolf ate her all up",
+        "She escaped"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Any excuse will serve a tyrant",
+        "Lambs should not drink",
+        "Wolves are always right"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Wolf and the Lamb with the Wolf’s questions. Then ask your partner five questions about their weekend, two of them indirect (Do you know ...? Can you tell me ...?).",
+    "mustUse": [
+      "at least three direct questions",
+      "two indirect questions",
+      "one subject question (Who ...? What happened?)"
+    ],
+    "modelAnswer": "A Wolf wanted to eat a Lamb, so he looked for an excuse. He asked why she was making his water dirty, but the water ran from him to her. Then he asked why she had called him names last year, but she was only six months old. He ate her anyway. Now my questions: What did you do at the weekend? Where did you go? Who went with you? Can you tell me what you ate? Do you know if the new café is open on Sunday?",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "49–50"
+}

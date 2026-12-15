@@ -1,0 +1,664 @@
+{
+  "id": "l8-2",
+  "course": "m08",
+  "number": 2,
+  "title": "The Fox and the Crow",
+  "summary": "An authentic Aesop fable. Auxiliary verbs (do, have, can ...); So do I and Neither do I; question tags.",
+  "moral": "Do not trust flatterers.",
+  "warmup": [
+    "Do you like it when people praise you? Do you always believe them?",
+    "What is the difference between a compliment and flattery?"
+  ],
+  "story": {
+    "title": "The Fox and the Crow",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "A Fox once saw a Crow fly off with a piece of cheese in its beak and settle on a branch of a tree. “That’s for me, as I am a Fox,” said Master Reynard, and he walked up to the foot of the tree. “Good-day, Mistress Crow,” he cried. “How well you are looking to-day: how glossy your feathers; how bright your eye. I feel sure your voice must surpass that of other birds, just as your figure does; let me hear but one song from you that I may greet you as the Queen of Birds.” The Crow lifted up her head and began to caw her best, but the moment she opened her mouth the piece of cheese fell to the ground, only to be snapped up by Master Fox. “That will do,” said he. “That was all I wanted. In exchange for your cheese I will give you a piece of advice for the future—"
+    ],
+    "moral": "Do not trust flatterers.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "A Crow sits in a tree with a piece of cheese in her beak. A Fox wants it. \"You are beautiful, aren’t you?\" he says. \"Your feathers are shiny. And you can sing, can’t you?\"",
+      "\"I don’t usually sing,\" the Crow thinks. \"But I do like praise!\" The Fox says, \"I love music.\" \"So do I,\" thinks the Crow. She opens her mouth to sing, and the cheese falls.",
+      "The Fox catches it. \"You didn’t expect that, did you?\" he laughs. \"My advice: don’t trust people who flatter you.\" The Crow never trusted him again, and neither did her friends."
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "cheese",
+      "type": "n",
+      "meaning": "a food made from milk",
+      "example": "a piece of cheese in its beak"
+    },
+    {
+      "word": "settle",
+      "type": "v",
+      "meaning": "to land and stay in a place",
+      "example": "settle on a branch of a tree"
+    },
+    {
+      "word": "glossy",
+      "type": "adj",
+      "meaning": "smooth and shiny",
+      "example": "how glossy your feathers"
+    },
+    {
+      "word": "surpass",
+      "type": "v",
+      "meaning": "to be better than",
+      "example": "your voice must surpass that of other birds"
+    },
+    {
+      "word": "figure",
+      "type": "n",
+      "meaning": "the shape of a body",
+      "example": "just as your figure does"
+    },
+    {
+      "word": "greet",
+      "type": "v",
+      "meaning": "to say hello to someone; to welcome",
+      "example": "that I may greet you as the Queen of Birds"
+    },
+    {
+      "word": "caw",
+      "type": "v",
+      "meaning": "to make the loud sound of a crow",
+      "example": "began to caw her best"
+    },
+    {
+      "word": "snap up",
+      "type": "phr v",
+      "meaning": "to take something quickly",
+      "example": "only to be snapped up by Master Fox"
+    },
+    {
+      "word": "in exchange for",
+      "type": "phr",
+      "meaning": "as a payment for",
+      "example": "In exchange for your cheese"
+    },
+    {
+      "word": "flatterer",
+      "type": "n",
+      "meaning": "a person who praises you too much to get something",
+      "example": "Do not trust flatterers"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Auxiliary verbs, so and neither",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the auxiliary (do, does, did, have, is, can ...) to avoid repeating a verb."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Statement",
+            "Agree (+)",
+            "Agree (−)"
+          ],
+          "rows": [
+            [
+              "I love music.",
+              "So do I.",
+              ""
+            ],
+            [
+              "I can’t sing.",
+              "",
+              "Neither can I."
+            ],
+            [
+              "She was hungry.",
+              "So was I.",
+              ""
+            ],
+            [
+              "He didn’t see it.",
+              "",
+              "Neither did I."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Emphatic do: \"I do like praise!\" (= I really like it)."
+        }
+      ]
+    },
+    {
+      "title": "Question tags",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A positive sentence takes a negative tag; a negative sentence takes a positive tag. Use the same auxiliary."
+        },
+        {
+          "type": "list",
+          "items": [
+            "You can sing, can’t you?",
+            "She is beautiful, isn’t she?",
+            "You didn’t expect that, did you?",
+            "He likes cheese, doesn’t he?"
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "So or neither?",
+      "instructions": "Agree with the speaker.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"I love cheese.\" \"So ___ I.\"",
+          "blanks": [
+            [
+              "do"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I can’t sing.\" \"Neither ___ I.\"",
+          "blanks": [
+            [
+              "can"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I was tired yesterday.\" \"So ___ I.\"",
+          "blanks": [
+            [
+              "was"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I haven’t finished.\" \"Neither ___ I.\"",
+          "blanks": [
+            [
+              "have"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I went to the market.\" \"So ___ I.\"",
+          "blanks": [
+            [
+              "did"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I won’t be late.\" \"Neither ___ I.\"",
+          "blanks": [
+            [
+              "will"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Question tags",
+      "instructions": "Add the question tag.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "You can sing, ___ you?",
+          "blanks": [
+            [
+              "can't"
+            ]
+          ]
+        },
+        {
+          "prompt": "Your feathers are glossy, ___ they?",
+          "blanks": [
+            [
+              "aren't"
+            ]
+          ]
+        },
+        {
+          "prompt": "You didn’t see the Fox, ___ you?",
+          "blanks": [
+            [
+              "did"
+            ]
+          ]
+        },
+        {
+          "prompt": "She likes cheese, ___ she?",
+          "blanks": [
+            [
+              "doesn't"
+            ]
+          ]
+        },
+        {
+          "prompt": "He has finished, ___ he?",
+          "blanks": [
+            [
+              "hasn't"
+            ]
+          ]
+        },
+        {
+          "prompt": "It isn’t cold today, ___ it?",
+          "blanks": [
+            [
+              "is"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Short answers",
+      "instructions": "Answer with a short answer.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"Can the Crow sing well?\" \"No, she ___.\"",
+          "options": [
+            "can't",
+            "doesn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Did the cheese fall?\" \"Yes, it ___.\"",
+          "options": [
+            "did",
+            "was"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Is the Fox clever?\" \"Yes, he ___.\"",
+          "options": [
+            "is",
+            "does"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Have you read this fable?\" \"No, I ___.\"",
+          "options": [
+            "haven't",
+            "didn't"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Will you trust him again?\" \"No, I ___.\"",
+          "options": [
+            "won't",
+            "don't"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Emphatic do",
+      "instructions": "Make the sentence stronger with do / does / did.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "I like praise.",
+          "answers": [
+            "I do like praise."
+          ]
+        },
+        {
+          "prompt": "She sings well.",
+          "answers": [
+            "She does sing well."
+          ]
+        },
+        {
+          "prompt": "I told you!",
+          "answers": [
+            "I did tell you!"
+          ]
+        },
+        {
+          "prompt": "He works hard.",
+          "answers": [
+            "He does work hard."
+          ]
+        },
+        {
+          "prompt": "We enjoyed the lesson.",
+          "answers": [
+            "We did enjoy the lesson."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Agree or say you are different",
+      "instructions": "Choose the best reply.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"I don’t like flatterers.\" (You don’t either.) Reply: ___",
+          "options": [
+            "Neither do I.",
+            "So do I."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I like the Crow.\" (You don’t.) Reply: ___",
+          "options": [
+            "Oh, I don't.",
+            "Neither do I."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I’ve been to Rubavu.\" (You have too.) Reply: ___",
+          "options": [
+            "So have I.",
+            "So did I."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I couldn’t sleep last night.\" (You couldn’t either.) Reply: ___",
+          "options": [
+            "Neither could I.",
+            "So could I."
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I’m not hungry.\" (You are.) Reply: ___",
+          "options": [
+            "Oh, I am.",
+            "Neither am I."
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "\"I love music.\" \"So I do.\"",
+          "answers": [
+            "So do I.",
+            "\"I love music.\" \"So do I.\""
+          ]
+        },
+        {
+          "prompt": "You can sing, can you?",
+          "answers": [
+            "You can sing, can't you?"
+          ]
+        },
+        {
+          "prompt": "She didn’t come, didn’t she?",
+          "answers": [
+            "She didn't come, did she?"
+          ]
+        },
+        {
+          "prompt": "\"I can’t swim.\" \"Neither I can.\"",
+          "answers": [
+            "Neither can I.",
+            "\"I can't swim.\" \"Neither can I.\""
+          ]
+        },
+        {
+          "prompt": "He likes cheese, isn’t he?",
+          "answers": [
+            "He likes cheese, doesn't he?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "The Fox talks",
+      "instructions": "Complete the Fox’s words with tags or auxiliaries.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "\"You’re the Queen of Birds, ___ you?\"",
+          "blanks": [
+            [
+              "aren't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"Your voice is beautiful, ___ it?\"",
+          "blanks": [
+            [
+              "isn't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"I love songs. ___ do you, I think.\"",
+          "blanks": [
+            [
+              "So"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"You will sing for me, ___ you?\"",
+          "blanks": [
+            [
+              "won't"
+            ]
+          ]
+        },
+        {
+          "prompt": "\"You didn’t expect that, ___ you?\" he laughed.",
+          "blanks": [
+            [
+              "did"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "About you",
+      "instructions": "Agree with So / Neither or add a tag.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "\"I like fables.\" (agree)",
+          "answers": [
+            "So do I."
+          ]
+        },
+        {
+          "prompt": "\"I don’t trust flatterers.\" (agree)",
+          "answers": [
+            "Neither do I."
+          ]
+        },
+        {
+          "prompt": "\"I was born in Rwanda.\" (agree)",
+          "answers": [
+            "So was I."
+          ]
+        },
+        {
+          "prompt": "You are a student. (add a tag)",
+          "answers": [
+            "You are a student, aren't you?",
+            "You're a student, aren't you?"
+          ]
+        },
+        {
+          "prompt": "It didn’t rain yesterday. (add a tag)",
+          "answers": [
+            "It didn't rain yesterday, did it?"
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "What did the Crow have in its beak?",
+      "options": [
+        "A piece of cheese",
+        "A piece of bread",
+        "A worm"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the Crow settle?",
+      "options": [
+        "On the ground",
+        "On a roof",
+        "On a branch of a tree"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Fox say about her feathers?",
+      "options": [
+        "They were short",
+        "They were glossy",
+        "They were dirty"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did he say her voice must do?",
+      "options": [
+        "Surpass that of other birds",
+        "Be very quiet",
+        "Sound like a fox"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did he want to call her?",
+      "options": [
+        "The Wise Crow",
+        "His best friend",
+        "The Queen of Birds"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Crow do?",
+      "options": [
+        "She ate the cheese",
+        "She began to caw her best",
+        "She flew away"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What happened when she opened her mouth?",
+      "options": [
+        "The cheese fell to the ground",
+        "She sang beautifully",
+        "The Fox ran away"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Who snapped up the cheese?",
+      "options": [
+        "Another crow",
+        "A dog",
+        "Master Fox"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the Fox give in exchange?",
+      "options": [
+        "Nothing at all",
+        "A piece of advice",
+        "Some meat"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Do not trust flatterers",
+        "Crows sing badly",
+        "Cheese is the best food"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Fox and the Crow. Then talk with a partner about likes and dislikes, using So do I / Neither do I and question tags.",
+    "mustUse": [
+      "two question tags",
+      "So ... I or Neither ... I",
+      "one emphatic do / does / did"
+    ],
+    "modelAnswer": "A Crow had a piece of cheese. A Fox praised her feathers and said she must have a beautiful voice. She opened her mouth to sing, the cheese fell, and the Fox took it. He told her not to trust flatterers. You like fables, don’t you? So do I. I don’t like people who flatter me. Neither do you, I think. I do like honest compliments, though. You weren’t at the market yesterday, were you?",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "51–52"
+}

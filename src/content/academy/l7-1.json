@@ -1,0 +1,655 @@
+{
+  "id": "l7-1",
+  "course": "m07",
+  "number": 1,
+  "title": "The Two Fellows and the Bear",
+  "summary": "An authentic Aesop fable. Reported speech: he said (that) ..., she told me ..., he asked me to ...",
+  "moral": "Never trust a friend who deserts you at a pinch.",
+  "warmup": [
+    "What makes a true friend?",
+    "Has a friend ever left you alone when you needed help?"
+  ],
+  "story": {
+    "title": "The Two Fellows and the Bear",
+    "source": "Aesop, translated by Joseph Jacobs, The Fables of Aesop (1894). Public domain.",
+    "paragraphs": [
+      "Two Fellows were travelling together through a wood, when a Bear rushed out upon them. One of the travellers happened to be in front, and he seized hold of the branch of a tree, and hid himself among the leaves. The other, seeing no help for it, threw himself flat down upon the ground, with his face in the dust. The Bear, coming up to him, put his muzzle close to his ear, and sniffed and sniffed. But at last with a growl he shook his head and slouched off, for bears will not touch dead meat. Then the fellow in the tree came down to his comrade, and, laughing, said “What was it that Master Bruin whispered to you?”",
+      "“He told me,” said the other,"
+    ],
+    "moral": "Never trust a friend who deserts you at a pinch.",
+    "retellingTitle": "The story in simple English",
+    "retelling": [
+      "Two friends are walking in a forest. \"I will always help you,\" says the first man. Suddenly a bear comes out. The first man climbs a tree fast. He doesn’t help his friend.",
+      "The second man lies on the ground and doesn’t move. The bear smells his ear, then walks away, because bears don’t touch dead bodies.",
+      "The first man comes down and laughs. \"What did the bear say to you?\" he asks. His friend answers, \"The bear told me never to trust a friend who leaves you in danger. He said that you weren’t a real friend.\""
+    ]
+  },
+  "vocabulary": [
+    {
+      "word": "fellow",
+      "type": "n",
+      "meaning": "(old use) a man; a companion",
+      "example": "Two Fellows were travelling together"
+    },
+    {
+      "word": "rush",
+      "type": "v",
+      "meaning": "to move very fast",
+      "example": "a Bear rushed out upon them"
+    },
+    {
+      "word": "happen to",
+      "type": "v",
+      "meaning": "to do something by chance",
+      "example": "happened to be in front"
+    },
+    {
+      "word": "seize",
+      "type": "v",
+      "meaning": "to take hold of something quickly and strongly",
+      "example": "he seized hold of the branch"
+    },
+    {
+      "word": "flat",
+      "type": "adj",
+      "meaning": "lying straight along the ground",
+      "example": "threw himself flat down"
+    },
+    {
+      "word": "muzzle",
+      "type": "n",
+      "meaning": "the nose and mouth of an animal",
+      "example": "put his muzzle close to his ear"
+    },
+    {
+      "word": "sniff",
+      "type": "v",
+      "meaning": "to smell with short breaths",
+      "example": "sniffed and sniffed"
+    },
+    {
+      "word": "growl",
+      "type": "n",
+      "meaning": "a low, angry sound made by an animal",
+      "example": "with a growl he shook his head"
+    },
+    {
+      "word": "comrade",
+      "type": "n",
+      "meaning": "a friend or companion",
+      "example": "came down to his comrade"
+    },
+    {
+      "word": "desert",
+      "type": "v",
+      "meaning": "to leave someone alone when they need you",
+      "example": "a friend who deserts you at a pinch"
+    }
+  ],
+  "grammar": [
+    {
+      "title": "Reported statements",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When we report what someone said, the verb often moves one step back into the past."
+        },
+        {
+          "type": "table",
+          "head": [
+            "Direct speech",
+            "Reported speech"
+          ],
+          "rows": [
+            [
+              "\"I am tired.\"",
+              "He said (that) he was tired."
+            ],
+            [
+              "\"I will help you.\"",
+              "He said he would help me."
+            ],
+            [
+              "\"I have seen a bear.\"",
+              "She said she had seen a bear."
+            ],
+            [
+              "\"I can climb.\"",
+              "He said he could climb."
+            ],
+            [
+              "\"The bear came.\"",
+              "He said the bear had come."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "say something / tell somebody something: He said that ... / He told me that ... (not He said me)."
+        }
+      ]
+    },
+    {
+      "title": "Reported questions and orders",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "\"What did he say?\" → He asked what the bear had said.",
+            "\"Are you OK?\" → She asked if / whether I was OK.",
+            "\"Run!\" → He told me to run. \"Don’t move.\" → He told me not to move."
+          ]
+        }
+      ]
+    }
+  ],
+  "practice": [
+    {
+      "id": "A",
+      "title": "Report the statement",
+      "instructions": "Report what they said. Start with He said / She said.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "\"I am afraid.\" (he)",
+          "answers": [
+            "He said he was afraid.",
+            "He said that he was afraid."
+          ]
+        },
+        {
+          "prompt": "\"I will always help you.\" (he)",
+          "answers": [
+            "He said he would always help me.",
+            "He said that he would always help me."
+          ]
+        },
+        {
+          "prompt": "\"I can’t climb trees.\" (she)",
+          "answers": [
+            "She said she couldn't climb trees.",
+            "She said that she couldn't climb trees."
+          ]
+        },
+        {
+          "prompt": "\"I have lost my key.\" (she)",
+          "answers": [
+            "She said she had lost her key.",
+            "She said that she had lost her key."
+          ]
+        },
+        {
+          "prompt": "\"We live in Huye.\" (they)",
+          "answers": [
+            "They said they lived in Huye.",
+            "They said that they lived in Huye."
+          ]
+        },
+        {
+          "prompt": "\"The bear is coming.\" (he)",
+          "answers": [
+            "He said the bear was coming.",
+            "He said that the bear was coming."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "title": "Say or tell?",
+      "instructions": "Choose say or tell in the correct form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "He ___ me that he was a good friend.",
+          "options": [
+            "told",
+            "said"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "She ___ that she was tired.",
+          "options": [
+            "said",
+            "told"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "What did the bear ___ to you?",
+          "options": [
+            "say",
+            "tell"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "Please ___ me the truth.",
+          "options": [
+            "tell",
+            "say"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "They ___ us to wait outside.",
+          "options": [
+            "told",
+            "said"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "I ___ goodbye and left.",
+          "options": [
+            "said",
+            "told"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "title": "Report the question",
+      "instructions": "Report the question. Start with He asked / She asked.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "\"What did the bear say?\" (he)",
+          "answers": [
+            "He asked what the bear had said.",
+            "He asked me what the bear had said."
+          ]
+        },
+        {
+          "prompt": "\"Are you hurt?\" (she)",
+          "answers": [
+            "She asked if I was hurt.",
+            "She asked whether I was hurt.",
+            "She asked me if I was hurt."
+          ]
+        },
+        {
+          "prompt": "\"Where do you live?\" (he)",
+          "answers": [
+            "He asked where I lived.",
+            "He asked me where I lived."
+          ]
+        },
+        {
+          "prompt": "\"Can you help me?\" (she)",
+          "answers": [
+            "She asked if I could help her.",
+            "She asked me if I could help her.",
+            "She asked whether I could help her."
+          ]
+        },
+        {
+          "prompt": "\"Why are you laughing?\" (he)",
+          "answers": [
+            "He asked why I was laughing.",
+            "He asked me why I was laughing."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "D",
+      "title": "Orders and requests",
+      "instructions": "Report with told / asked + to.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "\"Climb the tree!\" (he told me)",
+          "answers": [
+            "He told me to climb the tree."
+          ]
+        },
+        {
+          "prompt": "\"Don’t move!\" (she told him)",
+          "answers": [
+            "She told him not to move."
+          ]
+        },
+        {
+          "prompt": "\"Please wait for me.\" (he asked us)",
+          "answers": [
+            "He asked us to wait for him."
+          ]
+        },
+        {
+          "prompt": "\"Don’t trust him.\" (the bear told me)",
+          "answers": [
+            "The bear told me not to trust him."
+          ]
+        },
+        {
+          "prompt": "\"Close the door, please.\" (she asked me)",
+          "answers": [
+            "She asked me to close the door."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E",
+      "title": "Which form?",
+      "instructions": "Choose the correct reported form.",
+      "kind": "choose",
+      "items": [
+        {
+          "prompt": "\"I am hungry.\" → She said she ___ hungry.",
+          "options": [
+            "was",
+            "is being"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I will call you.\" → He said he ___ me.",
+          "options": [
+            "would call",
+            "will called"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"I saw a bear.\" → He said he ___ a bear.",
+          "options": [
+            "had seen",
+            "has saw"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Is it far?\" → She asked if it ___ far.",
+          "options": [
+            "was",
+            "is it"
+          ],
+          "answer": 0
+        },
+        {
+          "prompt": "\"Where is the bus stop?\" → He asked where the bus stop ___.",
+          "options": [
+            "was",
+            "is was"
+          ],
+          "answer": 0
+        }
+      ]
+    },
+    {
+      "id": "F",
+      "title": "Find and correct the mistake",
+      "instructions": "Write the correct sentence.",
+      "kind": "correct",
+      "items": [
+        {
+          "prompt": "He said me that he was tired.",
+          "answers": [
+            "He told me that he was tired.",
+            "He said that he was tired."
+          ]
+        },
+        {
+          "prompt": "She asked me where did I live.",
+          "answers": [
+            "She asked me where I lived."
+          ]
+        },
+        {
+          "prompt": "He told to me to wait.",
+          "answers": [
+            "He told me to wait."
+          ]
+        },
+        {
+          "prompt": "She said she will come tomorrow.",
+          "answers": [
+            "She said she would come tomorrow."
+          ]
+        },
+        {
+          "prompt": "He asked me if I am OK.",
+          "answers": [
+            "He asked me if I was OK."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "G",
+      "title": "In the forest",
+      "instructions": "Complete the report of the story.",
+      "kind": "fill",
+      "items": [
+        {
+          "prompt": "The first man said that he ___ (will) always help his friend.",
+          "blanks": [
+            [
+              "would"
+            ]
+          ]
+        },
+        {
+          "prompt": "When the bear came, he ___ his friend nothing and climbed a tree.",
+          "blanks": [
+            [
+              "told"
+            ]
+          ]
+        },
+        {
+          "prompt": "Later he asked his friend what the bear ___ (say).",
+          "blanks": [
+            [
+              "had said"
+            ]
+          ]
+        },
+        {
+          "prompt": "His friend said that the bear ___ (tell) him something important.",
+          "blanks": [
+            [
+              "had told"
+            ]
+          ]
+        },
+        {
+          "prompt": "The bear told him ___ trust a friend who deserts you.",
+          "blanks": [
+            [
+              "not to"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "H",
+      "title": "Report a conversation",
+      "instructions": "Report what your friend said.",
+      "kind": "rewrite",
+      "items": [
+        {
+          "prompt": "\"I’m going to the market.\"",
+          "answers": [
+            "She said she was going to the market.",
+            "He said he was going to the market."
+          ]
+        },
+        {
+          "prompt": "\"I don’t like cold weather.\"",
+          "answers": [
+            "She said she didn't like cold weather.",
+            "He said he didn't like cold weather."
+          ]
+        },
+        {
+          "prompt": "\"Do you want to come?\"",
+          "answers": [
+            "She asked if I wanted to come.",
+            "He asked if I wanted to come.",
+            "She asked me if I wanted to come.",
+            "He asked me if I wanted to come."
+          ]
+        },
+        {
+          "prompt": "\"Bring some money.\"",
+          "answers": [
+            "She told me to bring some money.",
+            "He told me to bring some money."
+          ]
+        },
+        {
+          "prompt": "\"We have finished our work.\"",
+          "answers": [
+            "She said they had finished their work.",
+            "He said they had finished their work."
+          ]
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "q": "Where were the Two Fellows travelling?",
+      "options": [
+        "Through a wood",
+        "Along a river",
+        "Across a desert"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What rushed out upon them?",
+      "options": [
+        "A Lion",
+        "A Wolf",
+        "A Bear"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did the man in front do?",
+      "options": [
+        "He helped his friend",
+        "He hid among the leaves of a tree",
+        "He fought the Bear"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What did the other man do?",
+      "options": [
+        "He threw himself flat on the ground",
+        "He ran away",
+        "He climbed another tree"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "Where did the Bear put his muzzle?",
+      "options": [
+        "On his back",
+        "On the tree",
+        "Close to the man’s ear"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "Why did the Bear go away?",
+      "options": [
+        "He was not hungry",
+        "Bears will not touch dead meat",
+        "The man shouted"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "How did the Bear leave?",
+      "options": [
+        "With a growl, he shook his head and slouched off",
+        "He ran very fast",
+        "He climbed the tree"
+      ],
+      "answer": 0
+    },
+    {
+      "q": "What did the man in the tree do when he came down?",
+      "options": [
+        "He cried",
+        "He said sorry",
+        "He laughed"
+      ],
+      "answer": 2
+    },
+    {
+      "q": "What did he ask his friend?",
+      "options": [
+        "Where the Bear went",
+        "What the Bear had whispered to him",
+        "If he was hurt"
+      ],
+      "answer": 1
+    },
+    {
+      "q": "What is the moral?",
+      "options": [
+        "Never trust a friend who deserts you at a pinch",
+        "Bears are dangerous",
+        "Always climb trees"
+      ],
+      "answer": 0
+    }
+  ],
+  "speaking": {
+    "seconds": 45,
+    "prompt": "Tell the fable of the Two Fellows and the Bear in reported speech. Then report a conversation you had with a friend this week.",
+    "mustUse": [
+      "at least two reported statements (said / told)",
+      "one reported question (asked if / what)",
+      "one told / asked someone to"
+    ],
+    "modelAnswer": "Two friends were walking in a forest. One said he would always help the other. But when a bear came, he climbed a tree and left his friend. The other man lay down, and the bear went away. Later the first man asked what the bear had said. His friend said the bear had told him not to trust a friend who deserts you. This week my friend Grace told me she had found a new job. She asked if I could help her move. I said I would, and she told me to come on Saturday.",
+    "passMark": 12,
+    "rubric": [
+      {
+        "area": "Grammar",
+        "levels": {
+          "5": "Correct -s, modals and pronouns, few mistakes",
+          "3": "Some mistakes but the meaning is clear",
+          "1": "Many mistakes; meaning is often unclear"
+        }
+      },
+      {
+        "area": "Vocabulary",
+        "levels": {
+          "5": "Uses 3 or more story words correctly",
+          "3": "Uses 1 to 2 story words",
+          "1": "Uses very basic words only"
+        }
+      },
+      {
+        "area": "Fluency",
+        "levels": {
+          "5": "Speaks for 40 to 45 seconds with few pauses",
+          "3": "Speaks for 25 to 40 seconds or pauses often",
+          "1": "Speaks for less than 25 seconds"
+        }
+      },
+      {
+        "area": "Content",
+        "levels": {
+          "5": "Retells the story clearly and gives a reason for the opinion",
+          "3": "Retells part of the story or gives an opinion with no reason",
+          "1": "Does not answer the prompt"
+        }
+      }
+    ]
+  },
+  "bookUnits": "47–48"
+}
