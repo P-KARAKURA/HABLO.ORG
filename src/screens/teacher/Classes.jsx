@@ -2,7 +2,8 @@
 import { useState } from 'react'
 import { addVolunteer, createGroup, removeVolunteer } from '../../lib/teacher'
 import { Alert, Button, Card, Spinner } from '../../components/ui'
-import { attendance, byRoll, lessonsDone, scores, when } from './stats'
+import { advanced, attendance, byRoll, lessonsDone, scores, when } from './stats'
+import AdvancedPercent from '../../components/AdvancedPercent'
 
 const fmt = (x) => (x == null ? '–' : x)
 
@@ -176,7 +177,7 @@ export function ClassPage({ groupId, data, role, reload }) {
               {rows.map((r) => (
                 <li key={r.id}>
                   <a href={`#/teacher/learner/${r.id}`} className="block rounded-2xl bg-white p-4 shadow-sm">
-                    <p className="font-semibold text-forest-900">{r.rollNumber && <span className="font-mono text-sm text-slate-500">{r.rollNumber} · </span>}{r.name || r.email}</p>
+                    <p className="font-semibold text-forest-900">{r.rollNumber && <span className="font-mono text-sm text-slate-500">{r.rollNumber} · </span>}{r.name || r.email} <AdvancedPercent value={advanced(r)} /></p>
                     <p className="text-sm text-slate-600">
                       {r.lessons} lessons · {r.att.days} days / {r.att.minutes} min (30 days) · speaking {fmt(r.score.speaking)} · writing {fmt(r.score.writing)}
                     </p>
@@ -204,7 +205,7 @@ export function ClassPage({ groupId, data, role, reload }) {
                   {rows.map((r) => (
                     <tr key={r.id} className="hover:bg-forest-50">
                       <td className="px-3 py-2 font-mono">{r.rollNumber ?? <span className="text-slate-400">not yet</span>}</td>
-                      <td className="px-3 py-2"><a href={`#/teacher/learner/${r.id}`} className="font-semibold text-forest-700 underline">{r.name || r.email}</a></td>
+                      <td className="px-3 py-2"><a href={`#/teacher/learner/${r.id}`} className="font-semibold text-forest-700 underline">{r.name || r.email}</a> <AdvancedPercent value={advanced(r)} /></td>
                       <td className="px-3 py-2 whitespace-nowrap">{r.phone ?? '–'}</td>
                       <td className="px-3 py-2">{r.lessons}</td>
                       <td className="px-3 py-2">{r.att.days}</td>

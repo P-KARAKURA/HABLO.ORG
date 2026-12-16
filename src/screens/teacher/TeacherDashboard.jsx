@@ -8,7 +8,8 @@ import { useAuth } from '../../lib/auth'
 import { isUnitDone, percentDone, teacherCheck } from '../../lib/progressRules'
 import { addRating, deleteRating, LEVELS, loadClassroom, recordingUrl, registerStudent, saveReview, staffRole } from '../../lib/teacher'
 import { ClassList, ClassPage } from './Classes'
-import { attendance, day, scores, when } from './stats'
+import { advanced, attendance, day, scores, when } from './stats'
+import AdvancedPercent from '../../components/AdvancedPercent'
 import { Alert, Button, Card, Logo, Spinner } from '../../components/ui'
 
 const STATE_LABEL = {
@@ -99,7 +100,7 @@ function LearnerList({ students }) {
                 <a href={`#/teacher/learner/${r.id}`} className="block rounded-2xl bg-white p-4 shadow-sm active:bg-forest-50 sm:hover:bg-forest-50">
                   <div className="flex flex-wrap items-start justify-between gap-2">
                     <div className="min-w-0">
-                      <p className="font-semibold text-forest-900">{r.name || 'No name yet'}</p>
+                      <p className="font-semibold text-forest-900">{r.name || 'No name yet'} <AdvancedPercent value={advanced(r)} /></p>
                       <p className="truncate text-sm text-slate-500">{r.email || r.id}</p>
                     </div>
                     <Badge state={r.check.state} />
@@ -473,7 +474,7 @@ function LearnerPage({ student, data, role, reload }) {
       <div>
         <h2 className="text-2xl font-bold text-forest-900">
           {student.rollNumber && <span className="font-mono text-lg text-slate-500">{student.rollNumber} · </span>}
-          {student.name || 'No name yet'}
+          {student.name || 'No name yet'} <AdvancedPercent value={advanced(student)} />
         </h2>
         <p className="text-sm text-slate-500">{student.email}{student.phone && <> · 📞 <a href={`tel:${student.phone.replace(/\s/g, '')}`} className="text-forest-700 underline">{student.phone}</a></>}</p>
       </div>

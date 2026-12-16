@@ -1,5 +1,6 @@
 // Numbers the teacher dashboard shows for each learner.
 import { lessonsFinished } from '../../lib/teacher'
+import { advancedPercent } from '../../lib/progressRules'
 
 const isoDay = (d) => d.toISOString().slice(0, 10)
 export const daysAgo = (n) => isoDay(new Date(Date.now() - n * 86_400_000))
@@ -34,6 +35,12 @@ export function scores(student) {
 }
 
 export const lessonsDone = (student) => lessonsFinished(student.progress)
+
+// "% toward the advanced level" for a learner, from their saved progress.
+export function advanced(student) {
+  const units = student.progress?.units ?? {}
+  return advancedPercent((id) => ({ done: [], scores: {}, ...units[id] }))
+}
 
 // Sort by roll number first (registered learners), then by name.
 export function byRoll(a, b) {

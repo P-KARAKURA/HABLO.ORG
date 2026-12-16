@@ -1,7 +1,8 @@
 import { courses } from '../content'
 import { useAuth } from '../lib/auth'
 import { useProgress } from '../lib/progress'
-import { isCourseDone, learnerStats, nextUp, percentDone } from '../lib/progressRules'
+import { advancedPercent, isCourseDone, learnerStats, nextUp, percentDone } from '../lib/progressRules'
+import AdvancedPercent from '../components/AdvancedPercent'
 import { Card, ProgressBar } from '../components/ui'
 import TeacherCheck from '../components/TeacherCheck'
 import MyClass from '../components/MyClass'
@@ -23,7 +24,9 @@ export default function Home() {
     <div className="space-y-5">
       <section>
         <p className="text-slate-600">{greeting()},</p>
-        <h1 className="text-2xl font-bold text-forest-900">{user.name}</h1>
+        <h1 className="text-2xl font-bold text-forest-900">
+          {user.name} <AdvancedPercent value={advancedPercent(unitProgress)} className="ml-1" />
+        </h1>
       </section>
 
       {next ? (

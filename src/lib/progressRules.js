@@ -49,6 +49,15 @@ export function isAcademyOpen() {
   return true
 }
 
+// Progress toward the advanced level: lessons and tests finished (every step done) out of all
+// lessons and tests in the Starter course and the 16 HABLO Academy modules.
+export function advancedPercent(unitProgress) {
+  const units = courses.flatMap((c) => c.units)
+  if (!units.length) return 0
+  const done = units.filter((u) => isUnitDone(u, unitProgress(u.id))).length
+  return Math.round((done / units.length) * 100)
+}
+
 // The next thing the learner should do: first unfinished step of the first unfinished unit.
 export function nextUp(unitProgress) {
   for (const course of courses) {
