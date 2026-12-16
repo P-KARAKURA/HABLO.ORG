@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">HABLO</string>
-    <string name="title_activity_main">HABLO</string>
+    <string name="app_name">HABLOCLASS</string>
+    <string name="title_activity_main">HABLOCLASS</string>
     <string name="package_name">org.hablo.app</string>
     <string name="custom_url_scheme">org.hablo.app</string>
 </resources>

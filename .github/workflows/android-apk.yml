@@ -1,5 +1,6 @@
-# Builds the HABLO Android app (APK) on GitHub's computers every time code is pushed.
-# Download it from the repository's Actions tab: open the latest run, then "Artifacts" > hablo-android-apk.
+# Builds the HABLOCLASS Android app (APK) on GitHub's computers every time code is pushed.
+# Every push to main also puts it on a public download link that learners can open on their phone:
+#   https://github.com/P-KARAKURA/HABLO.ORG/releases/latest/download/HABLOCLASS.apk
 name: Android APK
 
 on:
@@ -7,6 +8,9 @@ on:
     branches: [main, 'claude/**']
   pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   apk:
@@ -44,10 +48,22 @@ jobs:
         working-directory: android
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          ./gradlew assembleRelease --no-daemon -PversionCode=${{ github.run_number }}
+          cp app/build/outputs/apk/release/app-release.apk ../HABLOCLASS.apk
 
       - name: Upload the APK
         uses: actions/upload-artifact@v4
         with:
           name: hablo-android-apk
-          path: android/app/build/outputs/apk/debug/app-debug.apk
+          path: HABLOCLASS.apk
+
+      - name: Put the APK on the public download link
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete android --yes --cleanup-tag || true
+          gh release create android HABLOCLASS.apk --target "$GITHUB_SHA" --latest \
+            --title "HABLOCLASS Android app 1.0.${{ github.run_number }}" \
+            --notes "Open this page on an Android phone, tap HABLOCLASS.apk, then Install. If the phone asks, allow installs from this browser."
+

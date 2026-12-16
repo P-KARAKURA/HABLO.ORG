@@ -1,8 +1,13 @@
 {
   "appId": "org.hablo.app",
-  "appName": "HABLO",
+  "appName": "HABLOCLASS",
   "webDir": "dist",
   "android": {
-    "backgroundColor": "#14532d"
+    "backgroundColor": "#0b2a63"
+  },
+  "plugins": {
+    "SystemBars": {
+      "initialViewportFitValueHint": "cover"
+    }
   }
 }

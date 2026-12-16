@@ -19,7 +19,7 @@ export default function AppShell({ page, children }) {
   useAttendance(true)
   return (
     <div className="mx-auto flex min-h-dvh max-w-md flex-col bg-forest-50">
-      <header className="print:hidden sticky top-0 z-10 flex items-center justify-between bg-forest-900 px-4 py-3 text-white">
+      <header className="print:hidden sticky top-[env(safe-area-inset-top)] z-10 flex items-center justify-between bg-forest-900 px-4 py-3 text-white">
         <a href="#/"><Logo className="text-xl" /></a>
         <span className="text-xs text-forest-100">Speak, Connect and Grow.</span>
       </header>

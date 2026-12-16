@@ -24,4 +24,22 @@ html {
 
 body {
   @apply bg-forest-50 text-slate-900 antialiased;
+  /* Android app: the screen runs edge to edge, so keep HABLOCLASS below the status bar and above the
+     navigation bar. On the website these insets are 0, so nothing changes there. */
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Navy band behind the phone's status bar (clock, battery) in the Android app. */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 50;
+  height: env(safe-area-inset-top);
+  background: var(--color-forest-900);
+}
+
+#root .min-h-dvh {
+  min-height: calc(100dvh - env(safe-area-inset-top) - env(safe-area-inset-bottom));
 }

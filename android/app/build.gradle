@@ -7,8 +7,9 @@ android {
         applicationId "org.hablo.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        // GitHub Actions passes its run number, so every new APK installs over the old one as an update.
+        versionCode((project.findProperty('versionCode') ?: '1') as Integer)
+        versionName "1.0.${project.findProperty('versionCode') ?: '1'}"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,8 +17,23 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // One fixed key for every APK, so phones accept each new version as an update of the installed app
+    // (a fresh random key each build would force learners to uninstall first). For Google Play, use a private
+    // upload key kept out of this public repository instead.
+    signingConfigs {
+        hablo {
+            storeFile file('hablo-app.keystore')
+            storePassword 'hablo-app'
+            keyAlias 'hablo'
+            keyPassword 'hablo-app'
+        }
+    }
     buildTypes {
+        debug {
+            signingConfig signingConfigs.hablo
+        }
         release {
+            signingConfig signingConfigs.hablo
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
