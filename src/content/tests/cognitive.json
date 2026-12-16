@@ -1,0 +1,264 @@
+{
+  "id": "test-cognitive",
+  "title": "Cognitive test",
+  "icon": "🧠",
+  "minutes": 25,
+  "summary": "Numbers, logic and words. 20 questions.",
+  "sections": [
+    {
+      "title": "Section A: Numerical reasoning",
+      "questions": [
+        {
+          "n": "1",
+          "q": "What number comes next? 3, 7, 15, 31, 63, ...",
+          "options": [
+            "95",
+            "126",
+            "127",
+            "128"
+          ],
+          "answer": 2,
+          "why": "Each number is doubled, then 1 is added: 63 × 2 + 1 = 127."
+        },
+        {
+          "n": "2",
+          "q": "If 4 pens cost 1,200 RWF, how much will 9 pens cost at the same price?",
+          "options": [
+            "2,400 RWF",
+            "2,700 RWF",
+            "3,000 RWF",
+            "3,600 RWF"
+          ],
+          "answer": 1,
+          "why": "One pen costs 1,200 ÷ 4 = 300 RWF, so 9 pens cost 2,700 RWF."
+        },
+        {
+          "n": "3",
+          "q": "A number is divided by 3, and then 5 is subtracted. The result is 7. What is the number?",
+          "options": [
+            "24",
+            "30",
+            "36",
+            "42"
+          ],
+          "answer": 2,
+          "why": "Work backwards: 7 + 5 = 12, and 12 × 3 = 36."
+        },
+        {
+          "n": "4",
+          "q": "Which number does NOT belong in the sequence? 2, 5, 10, 17, 26, 36",
+          "options": [
+            "10",
+            "17",
+            "26",
+            "36"
+          ],
+          "answer": 3,
+          "why": "The rule is n² + 1 (1+1, 4+1, 9+1 ...). The last number should be 37."
+        },
+        {
+          "n": "5",
+          "q": "A shirt costs 20,000 RWF. The shop reduces the price by 15%. What is the new price?",
+          "options": [
+            "15,000 RWF",
+            "17,000 RWF",
+            "18,500 RWF",
+            "3,000 RWF"
+          ],
+          "answer": 1,
+          "why": "15% of 20,000 is 3,000, and 20,000 − 3,000 = 17,000 RWF."
+        }
+      ]
+    },
+    {
+      "title": "Section B: Logical reasoning",
+      "questions": [
+        {
+          "n": "6",
+          "q": "Every learner in Class B passed the exam. Keza did not pass the exam. Which statement must be true?",
+          "options": [
+            "Keza is in Class B.",
+            "Keza is not in Class B.",
+            "Keza is a teacher.",
+            "The exam was easy."
+          ],
+          "answer": 1,
+          "why": "Everyone in Class B passed. Keza did not, so she cannot be in Class B."
+        },
+        {
+          "n": "7",
+          "q": "If MILK is coded as LHKJ, how is BREAD coded using the same rule?",
+          "options": [
+            "AQDZC",
+            "CSFBE",
+            "AQDZD",
+            "BQDZC"
+          ],
+          "answer": 0,
+          "why": "Each letter moves one place back: B→A, R→Q, E→D, A→Z, D→C."
+        },
+        {
+          "n": "8",
+          "q": "Aline is older than Bosco. Diane is younger than Bosco. Eric is older than Aline. Who is the oldest?",
+          "options": [
+            "Aline",
+            "Bosco",
+            "Diane",
+            "Eric"
+          ],
+          "answer": 3,
+          "why": "Order from oldest: Eric, Aline, Bosco, Diane."
+        },
+        {
+          "n": "9",
+          "q": "If today is Monday, what day will it be 25 days from today?",
+          "options": [
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "answer": 1,
+          "why": "25 days = 3 weeks + 4 days. Monday + 4 days = Friday."
+        },
+        {
+          "n": "10",
+          "q": "Find the missing number: 2 → 5, 3 → 7, 5 → 11, 8 → ...",
+          "options": [
+            "15",
+            "16",
+            "17",
+            "18"
+          ],
+          "answer": 2,
+          "why": "Each number is doubled, then 1 is added: 8 × 2 + 1 = 17."
+        }
+      ]
+    },
+    {
+      "title": "Section C: Verbal reasoning",
+      "questions": [
+        {
+          "n": "11",
+          "q": "Choose the word that is most different from the others.",
+          "options": [
+            "Lion",
+            "Elephant",
+            "Eagle",
+            "Zebra"
+          ],
+          "answer": 2,
+          "why": "An eagle is a bird. The others are mammals."
+        },
+        {
+          "n": "12",
+          "q": "Pen is to Writing as Knife is to:",
+          "options": [
+            "Eating",
+            "Cutting",
+            "Cooking",
+            "Washing"
+          ],
+          "answer": 1,
+          "why": "A pen is used for writing. A knife is used for cutting."
+        },
+        {
+          "n": "13",
+          "q": "Choose the word closest in meaning to \"accurate\".",
+          "options": [
+            "Correct",
+            "Quick",
+            "Careless",
+            "Rough"
+          ],
+          "answer": 0,
+          "why": "\"Accurate\" means correct, with no mistakes."
+        },
+        {
+          "n": "14",
+          "q": "Nurse : Hospital :: Judge : ...",
+          "options": [
+            "Law",
+            "Court",
+            "Prison",
+            "Lawyer"
+          ],
+          "answer": 1,
+          "why": "A nurse works in a hospital. A judge works in a court."
+        },
+        {
+          "n": "15",
+          "q": "Rearrange the letters E A R T H to make a word for the organ that pumps blood.",
+          "options": [
+            "Hater",
+            "Heart",
+            "Earth",
+            "Rathe"
+          ],
+          "answer": 1,
+          "why": "EARTH rearranged gives HEART."
+        },
+        {
+          "n": "16",
+          "q": "Mary has 4 daughters. Each daughter has 2 brothers. How many children does Mary have?",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "answer": 0,
+          "why": "4 daughters + 2 sons = 6. All the daughters share the same 2 brothers."
+        },
+        {
+          "n": "17",
+          "q": "Four runners finish a race. Ange finishes before Ben but after Cedric. David finishes after Ben. Who finishes first?",
+          "options": [
+            "Ange",
+            "Ben",
+            "Cedric",
+            "David"
+          ],
+          "answer": 2,
+          "why": "Cedric is before Ange, Ange before Ben, and Ben before David."
+        },
+        {
+          "n": "18",
+          "q": "All GLIMS are TOVS. No TOVS are WEMS. Which statement must be true?",
+          "options": [
+            "Some GLIMS are WEMS.",
+            "No GLIMS are WEMS.",
+            "All WEMS are GLIMS.",
+            "All TOVS are GLIMS."
+          ],
+          "answer": 1,
+          "why": "GLIMS are inside TOVS, and TOVS never meet WEMS."
+        },
+        {
+          "n": "19",
+          "q": "Which word has exactly three different letters that appear twice?",
+          "options": [
+            "BALLOON",
+            "COMMITTEE",
+            "LETTER",
+            "PAPER"
+          ],
+          "answer": 1,
+          "why": "COMMITTEE has M, T and E twice each."
+        },
+        {
+          "n": "20",
+          "q": "You must do four jobs: buy food, cook, eat, and wash the dishes. You cook after you buy food, eat after you cook, and wash the dishes after you eat. Which order is possible?",
+          "options": [
+            "Cook → Buy food → Eat → Wash the dishes",
+            "Buy food → Eat → Cook → Wash the dishes",
+            "Buy food → Cook → Eat → Wash the dishes",
+            "Wash the dishes → Buy food → Cook → Eat"
+          ],
+          "answer": 2,
+          "why": "It is the only order that keeps all three rules."
+        }
+      ]
+    }
+  ]
+}

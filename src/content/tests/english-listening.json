@@ -1,0 +1,76 @@
+{
+  "id": "test-english-listening",
+  "title": "English test: Listening",
+  "icon": "🎧",
+  "minutes": 10,
+  "summary": "Listen to a recording, then answer 5 questions.",
+  "audio": "",
+  "script": "Good morning, everyone. This is an announcement from the HABLO career office. Next Thursday, there will be a job fair at the youth centre. It starts at nine o'clock in the morning and finishes at three in the afternoon. More than twenty companies will be there, including banks, hotels and technology companies. Please bring three copies of your CV, and dress smartly. Before the fair, we will run a free workshop on interview skills on Tuesday at four p.m. in Room 12. Places are limited to thirty learners, so register early with your teacher. If you have any questions, send an email to the career office. Thank you, and good luck.",
+  "sections": [
+    {
+      "title": "Section A: Listening",
+      "questions": [
+        {
+          "n": "L1",
+          "q": "What day is the job fair?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "answer": 3,
+          "why": "The speaker says \"Next Thursday\"."
+        },
+        {
+          "n": "L2",
+          "q": "What time does the job fair finish?",
+          "options": [
+            "3 p.m.",
+            "4 p.m.",
+            "9 a.m.",
+            "12 p.m."
+          ],
+          "answer": 0,
+          "why": "It \"finishes at three in the afternoon\"."
+        },
+        {
+          "n": "L3",
+          "q": "How many copies of their CV should learners bring?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 2,
+          "why": "\"Please bring three copies of your CV.\""
+        },
+        {
+          "n": "L4",
+          "q": "Where is the interview workshop?",
+          "options": [
+            "Room 2",
+            "Room 12",
+            "Room 20",
+            "Room 30"
+          ],
+          "answer": 1,
+          "why": "The workshop is \"in Room 12\"."
+        },
+        {
+          "n": "L5",
+          "q": "What must learners do to join the workshop?",
+          "options": [
+            "Send an email",
+            "Register early with their teacher",
+            "Bring a CV",
+            "Arrive at nine o'clock"
+          ],
+          "answer": 1,
+          "why": "\"Register early with your teacher.\""
+        }
+      ]
+    }
+  ]
+}

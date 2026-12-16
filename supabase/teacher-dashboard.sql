@@ -482,3 +482,21 @@ create policy "Learners upload their own recordings" on storage.objects for inse
   with check (bucket_id = 'speaking' and (storage.foldername(name))[1] = auth.uid()::text);
 create policy "Learners and teachers listen to recordings" on storage.objects for select to authenticated
   using (bucket_id = 'speaking' and ((storage.foldername(name))[1] = auth.uid()::text or public.can_follow_folder((storage.foldername(name))[1])));
+
+-- =====================================================================
+-- Timed tests: the time limit of each test (the teacher can change it)
+-- =====================================================================
+create table if not exists public.test_settings (
+  test_id text primary key,
+  minutes integer not null check (minutes between 1 and 240),
+  updated_at timestamptz not null default now(),
+  updated_by uuid default auth.uid()
+);
+alter table public.test_settings enable row level security;
+drop policy if exists "Everyone signed in reads test times" on public.test_settings;
+drop policy if exists "Teachers add test times" on public.test_settings;
+drop policy if exists "Teachers change test times" on public.test_settings;
+create policy "Everyone signed in reads test times" on public.test_settings for select to authenticated using (true);
+create policy "Teachers add test times" on public.test_settings for insert to authenticated with check (public.is_teacher());
+create policy "Teachers change test times" on public.test_settings for update to authenticated using (public.is_teacher()) with check (public.is_teacher());
+grant select, insert, update on public.test_settings to authenticated;

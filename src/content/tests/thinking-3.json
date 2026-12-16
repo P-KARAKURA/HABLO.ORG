@@ -1,0 +1,134 @@
+{
+  "id": "test-thinking-3",
+  "title": "Critical thinking 3: Problems and decisions",
+  "icon": "🧭",
+  "minutes": 12,
+  "summary": "Choose the best action and think about results. 10 questions.",
+  "sections": [
+    {
+      "title": "Choose the best answer",
+      "questions": [
+        {
+          "n": "1",
+          "q": "Your bus is late and you will miss the start of your online class. What is the best first step?",
+          "options": [
+            "Do nothing.",
+            "Go home and sleep.",
+            "Complain about the driver online.",
+            "Message the teacher, explain, and ask how to catch up."
+          ],
+          "answer": 3,
+          "why": "Tell the people affected and look for a solution."
+        },
+        {
+          "n": "2",
+          "q": "You have three tasks: an assignment due tomorrow morning, a film you want to watch, and cleaning your room before Sunday. What should you do first?",
+          "options": [
+            "The assignment.",
+            "The film.",
+            "Cleaning your room.",
+            "Nothing. Wait until Sunday."
+          ],
+          "answer": 0,
+          "why": "Do the most urgent important task first."
+        },
+        {
+          "n": "3",
+          "q": "Your team has two ideas and cannot agree. Which is the fairest way to decide?",
+          "options": [
+            "The loudest person wins.",
+            "List the good and bad points of each idea, then decide together.",
+            "Give up on both ideas.",
+            "Choose the idea that came first."
+          ],
+          "answer": 1,
+          "why": "Comparing good and bad points is fair and uses reasons."
+        },
+        {
+          "n": "4",
+          "q": "\"All HABLO learners have a roll number. Keza has a roll number.\" Can we be sure that Keza is a HABLO learner?",
+          "options": [
+            "Yes, certainly.",
+            "No. People at other schools can have roll numbers too.",
+            "Yes, because she studies English.",
+            "No, because Keza is a teacher."
+          ],
+          "answer": 1,
+          "why": "\"All A have B\" does not mean \"all B are A\"."
+        },
+        {
+          "n": "5",
+          "q": "\"If it rains, the football match is cancelled. The match was not cancelled.\" What do we know?",
+          "options": [
+            "It rained.",
+            "The match was cancelled.",
+            "It did not rain.",
+            "We know nothing about the weather."
+          ],
+          "answer": 2,
+          "why": "Rain always cancels the match. No cancel means no rain."
+        },
+        {
+          "n": "6",
+          "q": "Your phone screen is cracked, but the phone still works well. A repair costs 20,000 RWF. A similar new phone costs 150,000 RWF. What is the smartest choice for most people?",
+          "options": [
+            "Repair it.",
+            "Buy a new phone today.",
+            "Buy two new phones.",
+            "Throw the phone away."
+          ],
+          "answer": 0,
+          "why": "The repair costs much less and the phone still works."
+        },
+        {
+          "n": "7",
+          "q": "Uwase sells 10 cakes a day at 500 RWF each. The ingredients cost 3,000 RWF a day. How much profit does she make each day?",
+          "options": [
+            "5,000 RWF",
+            "3,000 RWF",
+            "8,000 RWF",
+            "2,000 RWF"
+          ],
+          "answer": 3,
+          "why": "10 × 500 = 5,000. 5,000 − 3,000 = 2,000 RWF profit."
+        },
+        {
+          "n": "8",
+          "q": "In Aesop's fable \"The Lion and the Mouse\", the lion lets a small mouse go free. Later, the mouse frees the lion from a hunter's net. Which lesson can help us make decisions?",
+          "options": [
+            "Never help small animals.",
+            "Lions are always kind.",
+            "Do not judge someone's value by their size; kindness can come back to you.",
+            "Mice are stronger than lions."
+          ],
+          "answer": 2,
+          "why": "The lion did not expect help from something so small."
+        },
+        {
+          "n": "9",
+          "q": "Job A pays more but needs three hours of travel every day. Job B pays a little less and is 15 minutes from home. What should you compare?",
+          "options": [
+            "Only the salary.",
+            "The salary, travel time and travel cost together.",
+            "The company logos.",
+            "Which job your friend chose."
+          ],
+          "answer": 1,
+          "why": "Three hours of travel costs time and money every day."
+        },
+        {
+          "n": "10",
+          "q": "Before you send a job application by email, what is most important to check?",
+          "options": [
+            "That it is very long.",
+            "That it has many emojis.",
+            "That you send it at midnight.",
+            "That the name, subject line, spelling and attached CV are correct."
+          ],
+          "answer": 3,
+          "why": "Small mistakes in an application can cost you the job."
+        }
+      ]
+    }
+  ]
+}

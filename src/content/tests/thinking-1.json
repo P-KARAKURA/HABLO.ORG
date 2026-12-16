@@ -1,0 +1,134 @@
+{
+  "id": "test-thinking-1",
+  "title": "Critical thinking 1: Facts, opinions and evidence",
+  "icon": "🔎",
+  "minutes": 10,
+  "summary": "Tell a fact from an opinion, and ask \"How do we know?\" 10 questions.",
+  "sections": [
+    {
+      "title": "Choose the best answer",
+      "questions": [
+        {
+          "n": "1",
+          "q": "Which sentence is a fact?",
+          "options": [
+            "Kigali is the most beautiful city in Africa.",
+            "Kigali is the capital of Rwanda.",
+            "Everyone enjoys living in Kigali.",
+            "Kigali has the best food in the region."
+          ],
+          "answer": 1,
+          "why": "It can be checked and is true for everyone. The others are feelings."
+        },
+        {
+          "n": "2",
+          "q": "Which sentence is an opinion?",
+          "options": [
+            "Water boils at 100°C at sea level.",
+            "Our class has 25 learners.",
+            "English is easier to learn than French.",
+            "The lesson starts at 9 a.m."
+          ],
+          "answer": 2,
+          "why": "\"Easier\" depends on the person, so it is an opinion."
+        },
+        {
+          "n": "3",
+          "q": "Amani says, \"This phone is the best one in the shop, because my friend told me so.\" What is the problem with his reason?",
+          "options": [
+            "It is only one person's view, not real evidence.",
+            "His friend is lying.",
+            "Phones are not important.",
+            "The shop is too small."
+          ],
+          "answer": 0,
+          "why": "One friend's view is not evidence. Reviews, tests or prices would be."
+        },
+        {
+          "n": "4",
+          "q": "A WhatsApp message says, \"Drinking cold water before an exam makes you fail. Share this now!\" What should you do first?",
+          "options": [
+            "Share it with all your friends.",
+            "Stop drinking cold water.",
+            "Believe it, because many people shared it.",
+            "Check what a doctor or a reliable website says."
+          ],
+          "answer": 3,
+          "why": "Check before you believe or share. \"Share now!\" is a warning sign."
+        },
+        {
+          "n": "5",
+          "q": "Which is the strongest evidence that a shop has many customers?",
+          "options": [
+            "The owner says so.",
+            "The shop has a big, bright sign.",
+            "A count shows that about 300 customers visit each day.",
+            "The shop is near a bus stop."
+          ],
+          "answer": 2,
+          "why": "A count is measured evidence. The owner's words are not."
+        },
+        {
+          "n": "6",
+          "q": "\"All the learners in our class passed the test, so the test was too easy.\" Which is another possible explanation?",
+          "options": [
+            "The learners prepared well.",
+            "Tests are never difficult.",
+            "The teacher was absent.",
+            "Nobody took the test."
+          ],
+          "answer": 0,
+          "why": "One result can have more than one cause. Look for other explanations."
+        },
+        {
+          "n": "7",
+          "q": "In Aesop's fable \"The Fox and the Grapes\", the fox cannot reach the grapes. Then he says, \"They are sour anyway.\" Why does he say this?",
+          "options": [
+            "He tasted them.",
+            "A bird told him.",
+            "Grapes are always sour.",
+            "He wants to feel better about failing."
+          ],
+          "answer": 3,
+          "why": "The fox makes an excuse to hide his failure. We do this too."
+        },
+        {
+          "n": "8",
+          "q": "You read a surprising news story online. Which question helps you check it best?",
+          "options": [
+            "Is the headline exciting?",
+            "Who wrote it, and where did the information come from?",
+            "How many photos does it have?",
+            "Do I agree with it?"
+          ],
+          "answer": 1,
+          "why": "Knowing the writer and the source tells you if you can trust it."
+        },
+        {
+          "n": "9",
+          "q": "Grace sees that the road outside her house is wet in the morning. Which conclusion is the most careful?",
+          "options": [
+            "It rained all night.",
+            "It probably rained, but there could be another cause, like someone washing a car.",
+            "There was a flood.",
+            "It will rain again today."
+          ],
+          "answer": 1,
+          "why": "A careful thinker says \"probably\" and remembers other causes."
+        },
+        {
+          "n": "10",
+          "q": "Which words often show that a sentence is an opinion?",
+          "options": [
+            "\"was measured at\"",
+            "\"in the year 2024\"",
+            "\"I believe\" or \"the best\"",
+            "\"kilometres away\""
+          ],
+          "answer": 2,
+          "why": "\"I believe\" and \"the best\" show a personal view, not a measured fact."
+        }
+      ]
+    }
+  ]
+}

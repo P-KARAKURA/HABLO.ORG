@@ -1,0 +1,347 @@
+{
+  "id": "test-english",
+  "title": "English test",
+  "icon": "📝",
+  "minutes": 30,
+  "summary": "Grammar, words, sentences and reading. 26 questions.",
+  "sections": [
+    {
+      "title": "Section B: Grammar and language use",
+      "questions": [
+        {
+          "n": "1",
+          "q": "Either the workers or the manager ...... responsible for locking the office.",
+          "options": [
+            "is",
+            "are",
+            "were",
+            "have"
+          ],
+          "answer": 0,
+          "why": "With either...or, the verb agrees with the nearer subject, \"the manager\" (singular)."
+        },
+        {
+          "n": "2",
+          "q": "If she ...... harder last year, she would have passed the exam.",
+          "options": [
+            "studies",
+            "studied",
+            "has studied",
+            "had studied"
+          ],
+          "answer": 3,
+          "why": "Third conditional: if + past perfect, would have + past participle."
+        },
+        {
+          "n": "3",
+          "q": "By the time the bus arrived, we ...... for an hour.",
+          "options": [
+            "waited",
+            "have waited",
+            "had been waiting",
+            "are waiting"
+          ],
+          "answer": 2,
+          "why": "Past perfect continuous shows an action that continued up to a moment in the past."
+        },
+        {
+          "n": "4",
+          "q": "All applications ...... before 5 p.m. on Monday.",
+          "options": [
+            "must send",
+            "must be sent",
+            "must sending",
+            "must have send"
+          ],
+          "answer": 1,
+          "why": "The applications receive the action, so a passive is needed."
+        },
+        {
+          "n": "5",
+          "q": "It's time we ...... home. It's getting dark.",
+          "options": [
+            "go",
+            "went",
+            "gone",
+            "going"
+          ],
+          "answer": 1,
+          "why": "\"It's time\" + subject takes the past simple to talk about now."
+        },
+        {
+          "n": "6",
+          "q": "When I got to the station, the train ......",
+          "options": [
+            "had already left",
+            "leaves",
+            "has left",
+            "is leaving"
+          ],
+          "answer": 0,
+          "why": "The train left before I arrived, so past perfect."
+        },
+        {
+          "n": "7",
+          "q": "He is very good ...... solving problems.",
+          "options": [
+            "in",
+            "on",
+            "for",
+            "at"
+          ],
+          "answer": 3,
+          "why": "The correct collocation is \"good at\"."
+        },
+        {
+          "n": "8",
+          "q": "The woman ...... car was stolen called the police.",
+          "options": [
+            "who",
+            "whose",
+            "whom",
+            "which"
+          ],
+          "answer": 1,
+          "why": "\"Whose\" shows possession: the woman's car."
+        }
+      ]
+    },
+    {
+      "title": "Section B: Vocabulary and word use",
+      "questions": [
+        {
+          "n": "9",
+          "q": "The word \"essential\" is closest in meaning to:",
+          "options": [
+            "optional",
+            "necessary",
+            "cheap",
+            "rare"
+          ],
+          "answer": 1,
+          "why": "\"Essential\" means necessary."
+        },
+        {
+          "n": "10",
+          "q": "Choose the word that best completes the sentence: The company plans to ...... more young people next year.",
+          "options": [
+            "employ",
+            "enjoy",
+            "explain",
+            "expect"
+          ],
+          "answer": 0,
+          "why": "\"Employ\" means give someone a job."
+        },
+        {
+          "n": "11",
+          "q": "A person who always tells the truth is:",
+          "options": [
+            "proud",
+            "lazy",
+            "shy",
+            "honest"
+          ],
+          "answer": 3,
+          "why": "An honest person tells the truth."
+        },
+        {
+          "n": "12",
+          "q": "Choose the word that is opposite in meaning to \"ancient\".",
+          "options": [
+            "old",
+            "modern",
+            "historic",
+            "famous"
+          ],
+          "answer": 1,
+          "why": "\"Ancient\" means very old. Its opposite is \"modern\"."
+        }
+      ]
+    },
+    {
+      "title": "Section C: Sentence structure",
+      "questions": [
+        {
+          "n": "13",
+          "q": "Which sentence is grammatically correct?",
+          "options": [
+            "Despite it rained, we played football.",
+            "Despite of the rain, we played football.",
+            "Despite the rain, we played football.",
+            "Despite raining but we played football."
+          ],
+          "answer": 2,
+          "why": "\"Despite\" takes a noun (the rain), with no \"of\" and no \"but\"."
+        },
+        {
+          "n": "14",
+          "q": "Choose the best combination of the two sentences: It was raining. We stayed at home.",
+          "options": [
+            "It was raining, we stayed at home.",
+            "Because it was raining, we stayed at home.",
+            "We stayed at home because of it was raining.",
+            "It was raining, but we stayed at home."
+          ],
+          "answer": 1,
+          "why": "\"Because\" correctly shows the reason for staying at home."
+        },
+        {
+          "n": "15",
+          "q": "Which sentence is a compound sentence?",
+          "options": [
+            "I like tea, but my brother prefers coffee.",
+            "When I arrived, the shop was closed.",
+            "The tall man in the blue shirt.",
+            "Running quickly to the bus."
+          ],
+          "answer": 0,
+          "why": "Two main clauses joined by \"but\" make a compound sentence."
+        },
+        {
+          "n": "16",
+          "q": "Choose the correct reported speech: She said, \"I will call you tomorrow.\"",
+          "options": [
+            "She said that she will call me tomorrow.",
+            "She said that I would call her the next day.",
+            "She said that she called me yesterday.",
+            "She said that she would call me the next day."
+          ],
+          "answer": 3,
+          "why": "\"Will\" changes to \"would\", and \"tomorrow\" to \"the next day\"."
+        }
+      ]
+    },
+    {
+      "title": "Sentence improvement",
+      "questions": [
+        {
+          "n": "17",
+          "q": "Choose the correct sentence.",
+          "options": [
+            "She don't like rice.",
+            "She doesn't likes rice.",
+            "She doesn't like rice.",
+            "She not like rice."
+          ],
+          "answer": 2,
+          "why": "After \"doesn't\", use the base verb: \"like\"."
+        },
+        {
+          "n": "18",
+          "q": "The teacher made us ...... the classroom again.",
+          "options": [
+            "clean",
+            "to clean",
+            "cleaning",
+            "cleaned"
+          ],
+          "answer": 0,
+          "why": "\"Make someone do\" takes the verb without \"to\"."
+        },
+        {
+          "n": "19",
+          "q": "Which word is spelled correctly?",
+          "options": [
+            "Recieve",
+            "Receive",
+            "Receeve",
+            "Riceive"
+          ],
+          "answer": 1,
+          "why": "Remember: i before e, except after c."
+        },
+        {
+          "n": "20",
+          "q": "Select the best connector: He was ill; ......, he went to work.",
+          "options": [
+            "therefore",
+            "because",
+            "nevertheless",
+            "so that"
+          ],
+          "answer": 2,
+          "why": "\"Nevertheless\" shows contrast: he went to work although he was ill."
+        },
+        {
+          "n": "21",
+          "q": "Which sentence is in the passive voice?",
+          "options": [
+            "The chef cooks the food.",
+            "The chef is cooking.",
+            "The chef cooked well.",
+            "The food is cooked by the chef."
+          ],
+          "answer": 3,
+          "why": "The subject (the food) receives the action: is + past participle."
+        }
+      ]
+    },
+    {
+      "title": "Reading: Questions 22 to 26",
+      "passage": "Many young people in Rwanda now learn new skills online. With a phone and an internet connection, a learner can study English, coding or business at home. Online learning saves travel time and money. However, it is not always easy. Learners need a quiet place, a stable connection and the self-discipline to study without a teacher watching. The most successful online learners set a goal and study a little every day.",
+      "questions": [
+        {
+          "n": "22",
+          "q": "According to the passage, online learning saves:",
+          "options": [
+            "time and money",
+            "phones",
+            "teachers",
+            "internet data"
+          ],
+          "answer": 0,
+          "why": "\"Online learning saves travel time and money.\""
+        },
+        {
+          "n": "23",
+          "q": "According to the passage, what do online learners need?",
+          "options": [
+            "A car",
+            "A big house",
+            "A quiet place and self-discipline",
+            "Many friends"
+          ],
+          "answer": 2,
+          "why": "\"Learners need a quiet place ... and the self-discipline ...\""
+        },
+        {
+          "n": "24",
+          "q": "The word \"self-discipline\" means:",
+          "options": [
+            "asking others for help",
+            "studying in a group",
+            "buying new books",
+            "making yourself do what you should, without anyone watching"
+          ],
+          "answer": 3,
+          "why": "Self-discipline is controlling yourself without a teacher watching."
+        },
+        {
+          "n": "25",
+          "q": "The passage mainly discusses:",
+          "options": [
+            "phones",
+            "online learning",
+            "business",
+            "travel"
+          ],
+          "answer": 1,
+          "why": "Every sentence is about online learning."
+        },
+        {
+          "n": "26",
+          "q": "The most successful online learners:",
+          "options": [
+            "study only at weekends",
+            "never use phones",
+            "set a goal and study a little every day",
+            "travel to school every day"
+          ],
+          "answer": 2,
+          "why": "The last sentence says this."
+        }
+      ]
+    }
+  ]
+}

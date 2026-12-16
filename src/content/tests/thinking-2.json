@@ -1,0 +1,134 @@
+{
+  "id": "test-thinking-2",
+  "title": "Critical thinking 2: Reasons and conclusions",
+  "icon": "💡",
+  "minutes": 12,
+  "summary": "Find the main point and spot weak arguments. 10 questions.",
+  "sections": [
+    {
+      "title": "Choose the best answer",
+      "questions": [
+        {
+          "n": "1",
+          "q": "\"Our school should plant more trees, because trees give shade and keep the air clean.\" What is the main point (the conclusion)?",
+          "options": [
+            "Trees give shade.",
+            "Trees keep the air clean.",
+            "Our school should plant more trees.",
+            "Schools need clean air."
+          ],
+          "answer": 2,
+          "why": "The conclusion is what the speaker wants us to accept. The rest are reasons."
+        },
+        {
+          "n": "2",
+          "q": "\"Musa should go to bed early tonight. He has an important interview at 7 a.m. tomorrow.\" Which part is the reason?",
+          "options": [
+            "He has an interview at 7 a.m. tomorrow.",
+            "Musa should go to bed early.",
+            "Musa likes interviews.",
+            "Musa is tired."
+          ],
+          "answer": 0,
+          "why": "The interview explains why he should sleep early."
+        },
+        {
+          "n": "3",
+          "q": "\"Don't listen to Eric's idea for the market. He is only 19.\" What is wrong with this argument?",
+          "options": [
+            "It is too short.",
+            "It talks about the person, not about his idea.",
+            "Eric is too old.",
+            "Nothing is wrong with it."
+          ],
+          "answer": 1,
+          "why": "Age does not make an idea good or bad. Judge the idea itself."
+        },
+        {
+          "n": "4",
+          "q": "\"Everyone on my street uses this money app, so it must be safe.\" What is the main weakness?",
+          "options": [
+            "Streets are not important.",
+            "The app might be expensive.",
+            "The sentence is too long.",
+            "Popular does not always mean safe."
+          ],
+          "answer": 3,
+          "why": "Many users do not prove safety. Check reviews and security."
+        },
+        {
+          "n": "5",
+          "q": "\"If we let learners use phones in class, soon nobody will read books and every school will close.\" What is the problem?",
+          "options": [
+            "It jumps to an extreme result without proof.",
+            "It is about phones.",
+            "It uses the future tense.",
+            "Schools never close."
+          ],
+          "answer": 0,
+          "why": "Each step is a big jump with no evidence."
+        },
+        {
+          "n": "6",
+          "q": "\"Either you learn English, or you will never get a job.\" What is the problem?",
+          "options": [
+            "English is not useful.",
+            "Jobs are easy to find.",
+            "It gives only two choices when there are more.",
+            "It does not mention French."
+          ],
+          "answer": 2,
+          "why": "There are many paths to a job. Two choices only is a trap."
+        },
+        {
+          "n": "7",
+          "q": "Which reason best supports this idea: \"Learners should practise speaking every day\"?",
+          "options": [
+            "Speaking is fun on Mondays.",
+            "Daily practice helps you remember words and speak with confidence.",
+            "Some learners are tall.",
+            "Phones have microphones."
+          ],
+          "answer": 1,
+          "why": "It is a real reason that links practice to a result."
+        },
+        {
+          "n": "8",
+          "q": "In Aesop's fable \"The Hare and the Tortoise\", the fast hare sleeps during the race and the slow tortoise wins. Which conclusion does the story support?",
+          "options": [
+            "Fast animals always win.",
+            "Tortoises are cleverer than hares.",
+            "Races are unfair.",
+            "Slow, steady work can beat talent that is careless."
+          ],
+          "answer": 3,
+          "why": "The hare was faster but careless. The tortoise kept going."
+        },
+        {
+          "n": "9",
+          "q": "\"Ten people got sick after eating at a café on Friday, so the café's chicken made them sick.\" Which new fact makes this argument stronger?",
+          "options": [
+            "All ten ate the chicken, and other diners who did not eat chicken were fine.",
+            "The café is popular.",
+            "The café opened last year.",
+            "One of the ten was already sick on Thursday."
+          ],
+          "answer": 0,
+          "why": "It links the chicken to the sickness and rules out other foods."
+        },
+        {
+          "n": "10",
+          "q": "Someone says, \"Homework is useless.\" Which reply is the best argument against this?",
+          "options": [
+            "\"You are just lazy.\"",
+            "\"My teacher likes homework.\"",
+            "\"In our last test, learners who did the homework scored 15% higher.\"",
+            "\"Homework has always existed.\""
+          ],
+          "answer": 2,
+          "why": "Evidence (15% higher scores) answers the claim. Insults do not."
+        }
+      ]
+    }
+  ]
+}

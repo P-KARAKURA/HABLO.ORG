@@ -8,6 +8,7 @@ import { useAuth } from '../../lib/auth'
 import { isUnitDone, percentDone, teacherCheck } from '../../lib/progressRules'
 import { addRating, deleteRating, LEVELS, loadClassroom, recordingUrl, registerStudent, saveReview, staffRole } from '../../lib/teacher'
 import { ClassList, ClassPage } from './Classes'
+import TestsTab, { LearnerTests } from './TestsTab'
 import { advanced, attendance, day, scores, when } from './stats'
 import AdvancedPercent from '../../components/AdvancedPercent'
 import { Alert, Button, Card, Logo, Spinner } from '../../components/ui'
@@ -486,6 +487,8 @@ function LearnerPage({ student, data, role, reload }) {
         <Ratings student={student} role={role} reload={reload} />
       </div>
 
+      <LearnerTests student={student} />
+
       {shownCourses.map((course) => {
         const state = teacherCheck(course, up, student.reviews, true)
         const recordings = student.submissions.filter((s) => s.course_id === course.id)
@@ -657,7 +660,7 @@ export default function TeacherDashboard({ params = [] }) {
 
   const [section, id] = params
   // Old links (#/teacher/<learner id>) still work.
-  const view = section === 'classes' ? 'classes' : section === 'direct' ? 'direct' : section === 'class' ? 'class' : section === 'learner' || (section && !id) ? 'learner' : role === 'volunteer' ? 'classes' : 'checks'
+  const view = section === 'classes' ? 'classes' : section === 'direct' ? 'direct' : section === 'tests' ? 'tests' : section === 'class' ? 'class' : section === 'learner' || (section && !id) ? 'learner' : role === 'volunteer' ? 'classes' : 'checks'
   const learnerId = section === 'learner' ? id : section
 
   let body
@@ -678,6 +681,7 @@ export default function TeacherDashboard({ params = [] }) {
   else if (view === 'class') body = <ClassPage groupId={id} data={data} role={role} reload={reload} />
   else if (view === 'learner') body = <LearnerPage student={data.students.find((s) => s.id === learnerId)} data={data} role={role} reload={reload} />
   else if (view === 'direct') body = <DirectList students={data.students} />
+  else if (view === 'tests') body = <TestsTab students={data.students} role={role} />
   else body = <LearnerList students={data.students} />
 
   const tabs =
@@ -686,9 +690,10 @@ export default function TeacherDashboard({ params = [] }) {
           { id: 'checks', href: '#/teacher', label: 'Course checks' },
           { id: 'direct', href: '#/teacher/direct', label: 'Direct sessions' },
           { id: 'classes', href: '#/teacher/classes', label: 'Classes' },
+          { id: 'tests', href: '#/teacher/tests', label: 'Tests' },
         ]
       : []
-  const activeTab = view === 'checks' || view === 'direct' ? view : 'classes'
+  const activeTab = ['checks', 'direct', 'tests'].includes(view) ? view : 'classes'
 
   return (
     <div className="min-h-dvh bg-forest-50">

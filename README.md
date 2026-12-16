@@ -128,6 +128,8 @@ The Supabase library is only downloaded when the keys are set, so device mode st
 
 **Direct sessions (for jobs).** Without taking a course, a learner can do **Job interview practice** (record answers to interview questions) or the **English level exam** (20 written + 2 speaking questions), then ask for a 5-minute phone call. Teachers see the requests under "Direct sessions", listen, call, and give a level. Questions are in `src/content/direct/direct.json` (first draft, to be checked by Patrick). They are on the opening screen and at the top of Home and Courses for everyone.
 
+**Timed tests** (Tests tab): the Cognitive test (20 questions), the English test (26 questions), the English listening test (opens when its recording is added) and three Critical thinking tests (10 questions each). A countdown shows the time left at the top of the screen; when it reaches 0 the answers are sent automatically. The clock keeps running if the learner leaves or refreshes the page. After sending, the learner sees each right answer and why. Pass mark 75%. Questions are in `src/content/tests/*.json`. Teachers change each test's time limit and see every learner's latest result under **Tests** in the teacher dashboard (table `test_settings` in `supabase/teacher-dashboard.sql`). To add the listening recording: save it as `public/audio/listening-1.mp3` and set `"audio": "./audio/listening-1.mp3"` in `src/content/tests/english-listening.json` (the script to record is in the same file).
+
 **No copy and paste** in the learner app's lessons and tests (copy, cut, paste, right-click and drag are blocked).
 
 **Teacher check after each course.** After a course, a teacher checks each learner and records their level and score (no course is locked):

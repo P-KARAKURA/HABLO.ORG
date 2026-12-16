@@ -4,12 +4,13 @@ import { useAttendance } from '../lib/teacher'
 const TABS = [
   { page: 'home', href: '#/', label: 'Home', icon: 'M3 11l9-8 9 8v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z' },
   { page: 'courses', href: '#/courses', label: 'Courses', icon: 'M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zm0 16V5m4 1h8' },
+  { page: 'tests', href: '#/tests', label: 'Tests', icon: 'M9 4h6m-6 0a1 1 0 0 0-1 1v1h8V5a1 1 0 0 0-1-1M8 5H6a1 1 0 0 0-1 1v14a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1h-2m-7 9 2 2 4-4' },
   { page: 'progress', href: '#/progress', label: 'Progress', icon: 'M4 20V10m6 10V4m6 16v-7m4 7H2' },
   { page: 'profile', href: '#/profile', label: 'Profile', icon: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm-8 9a8 8 0 0 1 16 0' },
 ]
 
 // Which tab is lit for each page.
-const TAB_FOR = { home: 'home', courses: 'courses', course: 'courses', lesson: 'courses', certificate: 'courses', direct: 'courses', progress: 'progress', profile: 'profile' }
+const TAB_FOR = { home: 'home', courses: 'courses', course: 'courses', lesson: 'courses', certificate: 'courses', direct: 'courses', tests: 'tests', test: 'tests', progress: 'progress', profile: 'profile' }
 
 const block = (e) => e.preventDefault()
 

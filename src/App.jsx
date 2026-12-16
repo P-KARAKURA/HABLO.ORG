@@ -22,6 +22,7 @@ import ProgressScreen from './screens/Progress'
 import Profile from './screens/Profile'
 import Certificate from './screens/Certificate'
 import Direct from './screens/Direct'
+import TestPage, { TestsList } from './screens/Tests'
 import TeacherLogIn, { TEACHER_RETURN } from './screens/teacher/TeacherLogIn'
 import TeacherDashboard from './screens/teacher/TeacherDashboard'
 
@@ -103,6 +104,12 @@ function Router() {
       break
     case 'direct':
       content = <Direct kind={params[0]} />
+      break
+    case 'tests':
+      content = <TestsList />
+      break
+    case 'test':
+      content = <TestPage key={params[0]} testId={params[0]} />
       break
     case 'certificate':
       content = <Certificate courseId={params[0]} />
