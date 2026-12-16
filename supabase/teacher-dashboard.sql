@@ -283,22 +283,31 @@ begin
     last_seen = case when now() - public.activity.last_seen >= interval '50 seconds' then now() else public.activity.last_seen end;
 end $$;
 
+-- A new, unused 6-letter class code.
+create or replace function public.new_join_code()
+returns text language plpgsql volatile security definer set search_path = public
+as $$
+declare
+  new_code text;
+  letters constant text := 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+begin
+  loop
+    new_code := '';
+    for i in 1..6 loop new_code := new_code || substr(letters, 1 + floor(random() * length(letters))::int, 1); end loop;
+    exit when not exists (select 1 from public.class_groups where join_code = new_code);
+  end loop;
+  return new_code;
+end $$;
+
 -- Teachers open a new group: "Group N" with a 6-letter code.
 create or replace function public.create_group(group_name text default null, group_capacity integer default 25)
 returns public.class_groups language plpgsql security definer set search_path = public
 as $$
 declare
   g public.class_groups;
-  new_code text;
-  letters constant text := 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
 begin
   if not public.is_teacher() then raise exception 'teachers_only'; end if;
-  loop
-    new_code := '';
-    for i in 1..6 loop new_code := new_code || substr(letters, 1 + floor(random() * length(letters))::int, 1); end loop;
-    exit when not exists (select 1 from public.class_groups where join_code = new_code);
-  end loop;
-  insert into public.class_groups (name, join_code, capacity) values (coalesce(nullif(trim(group_name), ''), 'New group'), new_code, group_capacity) returning * into g;
+  insert into public.class_groups (name, join_code, capacity) values (coalesce(nullif(trim(group_name), ''), 'New group'), public.new_join_code(), group_capacity) returning * into g;
   if nullif(trim(group_name), '') is null then
     update public.class_groups set name = 'Group ' || g.number where id = g.id returning * into g;
   end if;
@@ -338,17 +347,69 @@ as $$
   where p.user_id = student and coalesce(u.value -> 'done', '[]'::jsonb) ? 'speaking'
 $$;
 
--- Automatic registration: after the first 3 classes (lessons) a learner in a group gets a roll number.
+-- Automatic registration (Patrick, Dec 16): every new learner account is placed in the first class
+-- with a free seat (a new class of 25 opens by itself when all are full) and gets a roll number
+-- straight away, like HC-03-07. Teachers and facilitators are not placed.
+create or replace function public.place_in_class(student uuid)
+returns text language plpgsql security definer set search_path = public
+as $$
+declare
+  g public.class_groups;
+begin
+  if student is null then return null; end if;
+  if exists (select 1 from public.teachers where user_id = student)
+     or exists (select 1 from public.volunteer_groups where user_id = student) then
+    return null;
+  end if;
+  perform pg_advisory_xact_lock(4242001);  -- one placement at a time, so classes never pass 25
+  if not exists (select 1 from public.group_members where user_id = student) then
+    select c.* into g from public.class_groups c
+    where (select count(*) from public.group_members m where m.group_id = c.id) < c.capacity
+    order by c.number limit 1;
+    if not found then
+      insert into public.class_groups (name, join_code) values ('New group', public.new_join_code()) returning * into g;
+      update public.class_groups set name = 'Group ' || g.number where id = g.id returning * into g;
+    end if;
+    insert into public.group_members (user_id, group_id) values (student, g.id);
+  end if;
+  return public.assign_roll_number(student);
+end $$;
+
+-- The app asks once after sign-in, in case the account was made before this was set up.
 create or replace function public.claim_roll_number()
 returns text language plpgsql security definer set search_path = public
 as $$
 begin
-  if auth.uid() is null then return null; end if;
-  if public.lessons_finished(auth.uid()) < 3 then
-    return (select roll_number from public.group_members where user_id = auth.uid());
-  end if;
-  return public.assign_roll_number(auth.uid());
+  return public.place_in_class(auth.uid());
 end $$;
+
+-- Runs for every new account. Never blocks a sign-up: on a problem the app places the learner later.
+create or replace function public.on_new_account()
+returns trigger language plpgsql security definer set search_path = public
+as $$
+begin
+  begin
+    perform public.place_in_class(new.id);
+  exception when others then
+    raise warning 'HABLO: could not place new account %: %', new.id, sqlerrm;
+  end;
+  return new;
+end $$;
+drop trigger if exists hablo_new_account on auth.users;
+create trigger hablo_new_account after insert on auth.users for each row execute function public.on_new_account();
+
+-- Teachers and facilitators do not take a learner's seat.
+create or replace function public.free_staff_seat()
+returns trigger language plpgsql security definer set search_path = public
+as $$
+begin
+  delete from public.group_members where user_id = new.user_id;
+  return new;
+end $$;
+drop trigger if exists hablo_teacher_seat on public.teachers;
+create trigger hablo_teacher_seat after insert on public.teachers for each row execute function public.free_staff_seat();
+drop trigger if exists hablo_volunteer_seat on public.volunteer_groups;
+create trigger hablo_volunteer_seat after insert on public.volunteer_groups for each row execute function public.free_staff_seat();
 
 -- Teachers can also register a learner by hand.
 create or replace function public.register_student(student uuid)
@@ -399,7 +460,13 @@ grant execute on function public.is_teacher(), public.staff_role(), public.can_f
   public.join_group(text), public.log_activity(), public.create_group(text, integer), public.register_student(uuid), public.claim_roll_number(), public.lessons_finished(uuid),
   public.add_volunteer(text, uuid), public.remove_volunteer(uuid, uuid), public.list_volunteers() to authenticated;
 -- Internal only (no direct calls from the app).
-revoke execute on function public.assign_roll_number(uuid) from public, anon, authenticated;
+revoke execute on function public.assign_roll_number(uuid), public.place_in_class(uuid), public.new_join_code(),
+  public.on_new_account(), public.free_staff_seat() from public, anon, authenticated;
+
+-- Learners who signed up before this: a class and a roll number each, oldest account first.
+select public.place_in_class(u.id) from auth.users u
+where not exists (select 1 from public.group_members m where m.user_id = u.id)
+order by u.created_at;
 
 -- =====================================================================
 -- Audio files: private bucket, one folder per learner

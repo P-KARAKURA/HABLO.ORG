@@ -4,6 +4,7 @@ import { go } from '../lib/useHashRoute'
 import { Button, Spinner } from '../components/ui'
 import AuthLayout from './AuthLayout'
 import { GOALS } from '../content/goals'
+import MyClass from '../components/MyClass'
 
 
 // First screen after a new account: choose a goal, then start the Starter course.
@@ -31,6 +32,9 @@ export default function Onboarding() {
             {g.label}
           </button>
         ))}
+      </div>
+      <div className="mt-6">
+        <MyClass />
       </div>
       <div className="mt-6 rounded-xl bg-white p-4 text-sm text-slate-700">
         You will start with <span className="font-semibold text-forest-900">Starter: Foundations</span>: two Aesop fables, then a short final test. Each lesson takes about 90 minutes, and you can stop and come back any time.

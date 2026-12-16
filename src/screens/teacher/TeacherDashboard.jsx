@@ -6,9 +6,9 @@ import { useCallback, useEffect, useMemo, useState } from 'react'
 import { courses, directQuestion, directSessions, stepsFor } from '../../content'
 import { useAuth } from '../../lib/auth'
 import { isUnitDone, percentDone, teacherCheck } from '../../lib/progressRules'
-import { addRating, CLASSES_FOR_REGISTRATION, deleteRating, LEVELS, loadClassroom, recordingUrl, registerStudent, saveReview, staffRole } from '../../lib/teacher'
+import { addRating, deleteRating, LEVELS, loadClassroom, recordingUrl, registerStudent, saveReview, staffRole } from '../../lib/teacher'
 import { ClassList, ClassPage } from './Classes'
-import { attendance, day, lessonsDone, scores, when } from './stats'
+import { attendance, day, scores, when } from './stats'
 import { Alert, Button, Card, Logo, Spinner } from '../../components/ui'
 
 const STATE_LABEL = {
@@ -299,7 +299,6 @@ function ClassInfo({ student, data, role, reload }) {
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState(null)
   const group = data.groups.find((g) => g.id === student.groupId)
-  const lessons = lessonsDone(student)
   const register = async () => {
     setBusy(true)
     setError(null)
@@ -317,7 +316,7 @@ function ClassInfo({ student, data, role, reload }) {
       <h3 className="font-bold text-forest-900">Class and registration</h3>
       {error && <Alert>{error}</Alert>}
       {!group ? (
-        <p className="text-sm text-slate-600">Not in a class yet. Give this learner a class code to type on their Home or Profile page.</p>
+        <p className="text-sm text-slate-600">Not in a class yet. The learner is placed automatically the next time they open HABLOCLASS.</p>
       ) : (
         <>
           <p className="text-sm">
@@ -330,7 +329,7 @@ function ClassInfo({ student, data, role, reload }) {
             </p>
           ) : (
             <p className="text-sm text-slate-600">
-              Not registered yet: {lessons} of {CLASSES_FOR_REGISTRATION} lessons done. The roll number comes automatically after {CLASSES_FOR_REGISTRATION} lessons.
+              No roll number yet. It is given automatically when the account is created; you can also give it now.
             </p>
           )}
           {!student.rollNumber && role === 'teacher' && (

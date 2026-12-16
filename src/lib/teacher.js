@@ -5,9 +5,6 @@
 import { useCallback, useEffect, useState } from 'react'
 import { getClient, hasServer } from './backend'
 
-// The first 3 classes (lessons) are done in the app; then the learner is registered with a roll number.
-export const CLASSES_FOR_REGISTRATION = 3
-
 // Lessons finished = the speaking test (last step of every lesson and test) is done. Same rule as the server.
 export const lessonsFinished = (progress) => Object.values(progress?.units ?? {}).filter((u) => u.done?.includes('speaking')).length
 
@@ -93,8 +90,9 @@ export async function joinGroup(code) {
   return data
 }
 
-// The learner's group and roll number. Also asks for the roll number once 3 lessons are done.
-export function useMyClass(userId, lessonsDone) {
+// The learner's class and roll number (given automatically when the account is created;
+// claim_roll_number also places accounts made before that was set up).
+export function useMyClass(userId) {
   const [mine, setMine] = useState({ loading: true, group: null, rollNumber: null })
   const reload = useCallback(async () => {
     if (!hasServer || !userId) return
@@ -106,7 +104,7 @@ export function useMyClass(userId, lessonsDone) {
   }, [userId])
   useEffect(() => {
     reload()
-  }, [reload, lessonsDone])
+  }, [reload])
   return { ...mine, reload }
 }
 

@@ -32,7 +32,7 @@ export function ClassList({ data, role, reload }) {
           <h2 className="text-2xl font-bold text-forest-900">Classes</h2>
           <p className="text-sm text-slate-600">
             {role === 'teacher'
-              ? 'Each class has up to 25 learners. Learners join with the class code. When a class is full, open a new one.'
+              ? 'Each class has up to 25 learners. New accounts are placed automatically with a roll number; a new class opens by itself when the last one is full.'
               : 'Your classes. Open a class to follow up each learner by roll number.'}
           </p>
         </div>
