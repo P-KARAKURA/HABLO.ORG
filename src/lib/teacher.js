@@ -36,11 +36,17 @@ function check({ data, error }, what) {
 let savedProfile = null
 export async function saveStudentProfile(user) {
   if (!hasServer || !user) return
-  const key = `${user.id}|${user.name}|${user.email}`
+  const key = `${user.id}|${user.name}|${user.email}|${user.phone}`
   if (savedProfile === key) return
   savedProfile = key
   const supabase = await client()
-  const { error } = await supabase.from('students').upsert({ user_id: user.id, name: user.name, email: user.email, updated_at: new Date().toISOString() })
+  const row = { user_id: user.id, name: user.name, email: user.email, phone: user.phone ?? null, updated_at: new Date().toISOString() }
+  let { error } = await supabase.from('students').upsert(row)
+  // Before the database has the phone column, save the rest anyway.
+  if (error && /phone/i.test(error.message)) {
+    delete row.phone
+    ;({ error } = await supabase.from('students').upsert(row))
+  }
   if (error) console.warn('HABLO: could not save the learner list entry', error.message)
 }
 
@@ -193,7 +199,7 @@ export async function loadClassroom(role) {
     return byUser.get(id)
   }
   const later = (a, b) => (!a || (b && b > a) ? b : a)
-  for (const s of students) Object.assign(entry(s.user_id), { name: s.name, email: s.email })
+  for (const s of students) Object.assign(entry(s.user_id), { name: s.name, email: s.email, phone: s.phone ?? null })
   for (const p of progress) {
     const e = entry(p.user_id)
     e.progress = p.data

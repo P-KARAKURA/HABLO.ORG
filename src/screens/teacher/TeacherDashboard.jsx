@@ -475,7 +475,7 @@ function LearnerPage({ student, data, role, reload }) {
           {student.rollNumber && <span className="font-mono text-lg text-slate-500">{student.rollNumber} · </span>}
           {student.name || 'No name yet'}
         </h2>
-        <p className="text-sm text-slate-500">{student.email}</p>
+        <p className="text-sm text-slate-500">{student.email}{student.phone && <> · 📞 <a href={`tel:${student.phone.replace(/\s/g, '')}`} className="text-forest-700 underline">{student.phone}</a></>}</p>
       </div>
       {saved && <Alert tone="ok">Saved. The learner sees the result the next time they open HABLOCLASS.</Alert>}
 

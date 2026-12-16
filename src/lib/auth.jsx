@@ -45,18 +45,18 @@ async function hashPassword(password, salt) {
   return [...new Uint8Array(digest)].map((b) => b.toString(16).padStart(2, '0')).join('')
 }
 
-const publicUser = (a) => a && { id: a.id, email: a.email, name: a.name, goal: a.goal ?? null, onboarded: Boolean(a.onboarded), provider: 'email' }
+const publicUser = (a) => a && { id: a.id, email: a.email, name: a.name, phone: a.phone ?? null, goal: a.goal ?? null, onboarded: Boolean(a.onboarded), provider: 'email' }
 
 const deviceAuth = {
   async current() {
     const id = localStorage.getItem(SESSION)
     return publicUser(Object.values(readAccounts()).find((a) => a.id === id))
   },
-  async signUp({ name, email, password }) {
+  async signUp({ name, email, password, phone }) {
     const accounts = readAccounts()
     if (accounts[email]) throw new AuthError('An account with this email already exists. Log in instead.')
     const salt = crypto.randomUUID()
-    const account = { id: crypto.randomUUID(), name, email, salt, hash: await hashPassword(password, salt), createdAt: new Date().toISOString() }
+    const account = { id: crypto.randomUUID(), name, email, phone, salt, hash: await hashPassword(password, salt), createdAt: new Date().toISOString() }
     writeAccounts({ ...accounts, [email]: account })
     localStorage.setItem(SESSION, account.id)
     return { user: publicUser(account) }
@@ -98,6 +98,7 @@ const fromSupabase = (u) =>
     id: u.id,
     email: u.email,
     name: u.user_metadata?.full_name || u.user_metadata?.name || u.email?.split('@')[0],
+    phone: u.user_metadata?.phone ?? null,
     goal: u.user_metadata?.goal ?? null,
     onboarded: Boolean(u.user_metadata?.onboarded),
     provider: u.app_metadata?.provider ?? 'email',
@@ -111,9 +112,9 @@ const serverAuth = {
     const { data } = await supabase.auth.getSession()
     return fromSupabase(data.session?.user)
   },
-  async signUp({ name, email, password }) {
+  async signUp({ name, email, password, phone }) {
     const supabase = await getClient()
-    const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { full_name: name }, emailRedirectTo: homeUrl() } })
+    const { data, error } = await supabase.auth.signUp({ email, password, options: { data: { full_name: name, phone }, emailRedirectTo: homeUrl() } })
     if (error) throw friendly(error)
     // If email confirmation is on, there is no session until the learner clicks the link.
     return { user: fromSupabase(data.session?.user), needsConfirmation: !data.session }
@@ -183,6 +184,7 @@ const serverAuth = {
     const supabase = await getClient()
     const data = {}
     if ('name' in changes) data.full_name = changes.name
+    if ('phone' in changes) data.phone = changes.phone
     if ('goal' in changes) data.goal = changes.goal
     if ('onboarded' in changes) data.onboarded = changes.onboarded
     const res = await supabase.auth.updateUser({ data })

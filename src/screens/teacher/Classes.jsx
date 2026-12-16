@@ -180,7 +180,7 @@ export function ClassPage({ groupId, data, role, reload }) {
                     <p className="text-sm text-slate-600">
                       {r.lessons} lessons · {r.att.days} days / {r.att.minutes} min (30 days) · speaking {fmt(r.score.speaking)} · writing {fmt(r.score.writing)}
                     </p>
-                    <p className="text-xs text-slate-500">Last seen: {when(r.att.lastSeen)}</p>
+                    <p className="text-xs text-slate-500">Last seen: {when(r.att.lastSeen)}{r.phone && ` · 📞 ${r.phone}`}</p>
                   </a>
                 </li>
               ))}
@@ -191,6 +191,7 @@ export function ClassPage({ groupId, data, role, reload }) {
                   <tr>
                     <th className="px-3 py-2">Roll no.</th>
                     <th className="px-3 py-2">Learner</th>
+                    <th className="px-3 py-2">Phone</th>
                     <th className="px-3 py-2">Lessons</th>
                     <th className="px-3 py-2">Days (30)</th>
                     <th className="px-3 py-2">Minutes (30)</th>
@@ -204,6 +205,7 @@ export function ClassPage({ groupId, data, role, reload }) {
                     <tr key={r.id} className="hover:bg-forest-50">
                       <td className="px-3 py-2 font-mono">{r.rollNumber ?? <span className="text-slate-400">not yet</span>}</td>
                       <td className="px-3 py-2"><a href={`#/teacher/learner/${r.id}`} className="font-semibold text-forest-700 underline">{r.name || r.email}</a></td>
+                      <td className="px-3 py-2 whitespace-nowrap">{r.phone ?? '–'}</td>
                       <td className="px-3 py-2">{r.lessons}</td>
                       <td className="px-3 py-2">{r.att.days}</td>
                       <td className="px-3 py-2">{r.att.minutes}</td>

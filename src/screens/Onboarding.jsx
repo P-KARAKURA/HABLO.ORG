@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import { useAuth } from '../lib/auth'
 import { go } from '../lib/useHashRoute'
-import { Button, Spinner } from '../components/ui'
+import { Button, Spinner, TextField } from '../components/ui'
 import AuthLayout from './AuthLayout'
 import { GOALS } from '../content/goals'
 import MyClass from '../components/MyClass'
+import { cleanPhone, isPhone, PHONE_ERROR } from '../lib/phone'
 
 
 // First screen after a new account: choose a goal, then start the Starter course.
@@ -12,10 +13,15 @@ export default function Onboarding() {
   const { user, updateProfile } = useAuth()
   const [goal, setGoal] = useState(user.goal)
   const [busy, setBusy] = useState(false)
+  // Accounts made with Google have no phone number yet: ask for it here.
+  const needsPhone = !user.phone
+  const [phone, setPhone] = useState('')
+  const [phoneError, setPhoneError] = useState(null)
 
   const finish = async () => {
+    if (needsPhone && !isPhone(phone)) return setPhoneError(PHONE_ERROR)
     setBusy(true)
-    await updateProfile({ goal, onboarded: true })
+    await updateProfile({ goal, onboarded: true, ...(needsPhone && { phone: cleanPhone(phone) }) })
     go('/')
   }
 
@@ -33,6 +39,9 @@ export default function Onboarding() {
           </button>
         ))}
       </div>
+      {needsPhone && (
+        <TextField className="mt-6" label="Your phone number" type="tel" inputMode="tel" autoComplete="tel" placeholder="+250 7xx xxx xxx" value={phone} onChange={(e) => { setPhone(e.target.value); setPhoneError(null) }} error={phoneError} />
+      )}
       <div className="mt-6">
         <MyClass />
       </div>

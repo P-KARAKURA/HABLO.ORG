@@ -53,7 +53,7 @@ function LiveCall({ kind, sessionId, ready, readyHint, written }) {
   const { user } = useAuth()
   const { reviews } = useProgress()
   const { requests, reload } = useMyRequests(user.id)
-  const [phone, setPhone] = useState('')
+  const [phone, setPhone] = useState(user.phone ?? '')
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState(null)
   const review = reviews[sessionId]

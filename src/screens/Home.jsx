@@ -49,6 +49,11 @@ export default function Home() {
       {!next && courses.map((c) => <TeacherCheck key={c.id} course={c} />)}
       {hasServer && <DirectCards />}
       <MyClass />
+      {hasServer && !user.phone && (
+        <a href="#/profile" className="block rounded-2xl bg-gold-100 p-4 text-sm text-gold-700">
+          📞 <span className="font-semibold">Add your phone number</span> in your profile, so your teacher can call you.
+        </a>
+      )}
 
       <section className="grid grid-cols-3 gap-3">
         <Card className="text-center">

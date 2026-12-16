@@ -3,12 +3,13 @@ import { MIN_PASSWORD, useAuth } from '../lib/auth'
 import { Alert, Button, Spinner, TextField } from '../components/ui'
 import AuthLayout from './AuthLayout'
 import GoogleButton from './GoogleButton'
+import { cleanPhone, isPhone, PHONE_ERROR } from '../lib/phone'
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
 export default function SignUp() {
   const { signUp, hasServer } = useAuth()
-  const [form, setForm] = useState({ name: '', email: '', password: '' })
+  const [form, setForm] = useState({ name: '', email: '', phone: '', password: '' })
   const [show, setShow] = useState(false)
   const [errors, setErrors] = useState({})
   const [error, setError] = useState(null)
@@ -23,13 +24,14 @@ export default function SignUp() {
     const errs = {}
     if (form.name.trim().length < 2) errs.name = 'Write your name.'
     if (!EMAIL.test(email)) errs.email = 'Write a correct email address.'
+    if (!isPhone(form.phone)) errs.phone = PHONE_ERROR
     if (form.password.length < MIN_PASSWORD) errs.password = `Use at least ${MIN_PASSWORD} letters or numbers.`
     setErrors(errs)
     if (Object.keys(errs).length) return
     setBusy(true)
     setError(null)
     try {
-      const res = await signUp({ name: form.name.trim(), email, password: form.password })
+      const res = await signUp({ name: form.name.trim(), email, phone: cleanPhone(form.phone), password: form.password })
       if (res.needsConfirmation) setSent(true)
     } catch (err) {
       setError(err.message)
@@ -53,6 +55,7 @@ export default function SignUp() {
         {error && <Alert>{error}</Alert>}
         <TextField label="Your name" autoComplete="name" value={form.name} onChange={set('name')} error={errors.name} />
         <TextField label="Email" type="email" inputMode="email" autoComplete="email" autoCapitalize="none" value={form.email} onChange={set('email')} error={errors.email} />
+        <TextField label="Phone number" type="tel" inputMode="tel" autoComplete="tel" placeholder="+250 7xx xxx xxx" value={form.phone} onChange={set('phone')} error={errors.phone} />
         <div>
           <TextField label="Password" type={show ? 'text' : 'password'} autoComplete="new-password" value={form.password} onChange={set('password')} error={errors.password} />
           <button type="button" onClick={() => setShow((s) => !s)} className="mt-1 text-sm text-forest-700">{show ? 'Hide password' : 'Show password'}</button>

@@ -21,6 +21,8 @@ create table if not exists public.students (
   email text,
   updated_at timestamptz not null default now()
 );
+-- Phone number, asked at sign-up (or on the first screen for Google accounts).
+alter table public.students add column if not exists phone text check (char_length(phone) <= 30);
 
 -- Class groups of 25. Learners join with the group's code.
 create table if not exists public.class_groups (

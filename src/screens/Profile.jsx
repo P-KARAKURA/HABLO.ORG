@@ -6,12 +6,15 @@ import { GOALS } from '../content/goals'
 import { platform } from '../lib/platform'
 import { staffRole } from '../lib/teacher'
 import MyClass from '../components/MyClass'
+import { cleanPhone, isPhone, PHONE_ERROR } from '../lib/phone'
 
 export default function Profile() {
   const { user, updateProfile, signOut, hasServer } = useAuth()
   const { reset } = useProgress()
   const [name, setName] = useState(user.name)
   const [goal, setGoal] = useState(user.goal)
+  const [phone, setPhone] = useState(user.phone ?? '')
+  const [phoneError, setPhoneError] = useState(null)
   const [saved, setSaved] = useState(false)
   const [confirmReset, setConfirmReset] = useState(false)
   const [teacher, setTeacher] = useState(false)
@@ -22,7 +25,8 @@ export default function Profile() {
   }, [user.id])
 
   const save = async () => {
-    await updateProfile({ name: name.trim() || user.name, goal })
+    if (!isPhone(phone)) return setPhoneError(PHONE_ERROR)
+    await updateProfile({ name: name.trim() || user.name, goal, phone: cleanPhone(phone) })
     setSaved(true)
   }
 
@@ -49,6 +53,7 @@ export default function Profile() {
         <h2 className="font-bold text-forest-900">My details</h2>
         {saved && <Alert tone="ok">Saved.</Alert>}
         <TextField label="Name" value={name} onChange={(e) => { setName(e.target.value); setSaved(false) }} />
+        <TextField label="Phone number" type="tel" inputMode="tel" autoComplete="tel" value={phone} onChange={(e) => { setPhone(e.target.value); setPhoneError(null); setSaved(false) }} error={phoneError} />
         <div>
           <p className="mb-2 text-sm font-semibold text-forest-900">My goal</p>
           <div className="grid grid-cols-2 gap-2">
