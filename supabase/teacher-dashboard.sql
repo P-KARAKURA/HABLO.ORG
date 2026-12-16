@@ -226,6 +226,22 @@ create policy "Teachers change checks" on public.course_reviews for update to au
 drop policy if exists "Teachers read progress" on public.progress;
 create policy "Teachers read progress" on public.progress for select to authenticated using (public.can_follow(user_id));
 
+-- Newer Supabase projects do not give the app's signed-in role access to new tables automatically
+-- ("permission denied for table ..."). Give exactly what the app needs; row-level security above
+-- still decides which rows each person sees.
+grant select, insert, update on public.students to authenticated;
+grant select on public.class_groups to authenticated;
+grant update (name, capacity) on public.class_groups to authenticated;
+grant select, delete on public.group_members to authenticated;
+grant select on public.volunteer_groups to authenticated;
+grant select on public.activity to authenticated;
+grant select, insert on public.speaking_submissions to authenticated;
+grant select, insert, delete on public.ratings to authenticated;
+grant select, insert, update on public.course_reviews to authenticated;
+grant select, insert on public.session_requests to authenticated;
+grant select, insert, update on public.progress to authenticated;
+revoke all on public.teachers from anon, authenticated;
+
 -- =====================================================================
 -- Actions (run on the server so the rules cannot be skipped)
 -- =====================================================================
