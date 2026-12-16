@@ -694,7 +694,7 @@ export default function TeacherDashboard({ params = [] }) {
       <header className="sticky top-0 z-10 bg-forest-900 text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-2 px-4 py-3">
           <a href="#/teacher" className="flex items-center gap-3">
-            <Logo className="text-xl" />
+            <Logo className="text-2xl" />
             <span className="text-sm text-gold-500">{role === 'volunteer' ? 'Facilitator dashboard' : 'Teacher dashboard'}</span>
           </a>
           <div className="flex items-center gap-3 text-sm">

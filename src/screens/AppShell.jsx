@@ -20,8 +20,8 @@ export default function AppShell({ page, children }) {
   return (
     <div className="mx-auto flex min-h-dvh max-w-md flex-col bg-forest-50">
       <header className="print:hidden sticky top-[env(safe-area-inset-top)] z-10 flex items-center justify-between bg-forest-900 px-4 py-3 text-white">
-        <a href="#/"><Logo className="text-xl" /></a>
-        <span className="text-xs text-forest-100">Speak, Connect and Grow.</span>
+        <a href="#/" aria-label="HABLOCLASS home"><Logo className="text-2xl" /></a>
+        <span className="hidden text-xs text-forest-100 min-[400px]:inline">Speak, Connect and Grow.</span>
       </header>
       {/* No copy and paste in lessons and tests: learners type and speak their own answers. */}
       <main className="flex-1 p-4 pb-24 select-none" onCopy={block} onCut={block} onPaste={block} onContextMenu={block} onDragStart={block} onDrop={block}>

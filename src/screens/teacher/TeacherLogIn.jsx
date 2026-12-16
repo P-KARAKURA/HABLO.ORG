@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { useAuth } from '../../lib/auth'
-import { Alert, Button, Logo, Spinner, TextField } from '../../components/ui'
+import { Alert, Button, FullLogo, Spinner, TextField } from '../../components/ui'
 import GoogleButton from '../GoogleButton'
 
 // After Google sign-in, the website comes back to its home page; this brings teachers back to the dashboard.
@@ -30,7 +30,7 @@ export default function TeacherLogIn() {
     <div className="min-h-dvh bg-forest-900 px-4 py-10">
       <div className="mx-auto max-w-sm space-y-6">
         <div className="text-center">
-          <Logo className="text-3xl" />
+          <FullLogo className="mx-auto w-64 max-w-[75vw]" />
           <p className="mt-2 text-gold-500">Teacher dashboard</p>
         </div>
         <div className="rounded-2xl bg-white p-5">
